@@ -82,23 +82,29 @@ function montaBlocos(){
     const a=VZ?VZ[i][0]:RR[i], b=VZ?VZ[i][1]:RR[i+1];
     const w=txt.split(' ');const gr=[];for(let k=0;k<w.length;k+=3)gr.push(w.slice(k,k+3));
     const pes=gr.map(g=>g.join(' ').length+4);const tot=pes.reduce((x,y)=>x+y,0);
-    let t0=a;gr.forEach((g,k)=>{const d=(b-a)*pes[k]/tot;BLOCOS.push({a:t0,b:k==gr.length-1?Math.max(t0+d,RR[i+1]-.05):t0+d,w:g,dest});t0+=d;});
+    let t0=a;gr.forEach((g,k)=>{const d=(b-a)*pes[k]/tot;const fim=k==gr.length-1?Math.max(t0+d,RR[i+1]-.05):t0+d;
+      // tempo de cada palavra dentro do bloco (proporcional às letras): a palavra falada acende na legenda
+      const pw=g.map(x=>x.replace(/[^\wçãéíóúâêôõ]/gi,'').length+2),tw=pw.reduce((x,y)=>x+y,0);let ta=t0;const wt=pw.map(v=>{const o=[ta,ta+(fim-t0)*v/tw];ta=o[1];return o;});
+      BLOCOS.push({a:t0,b:fim,w:g,dest,wt});t0+=d;});
   });
 }
 function legenda(t,y=1610){
   const b=BLOCOS.find(o=>t>=o.a&&t<o.b);if(!b)return;
-  const q=back(p(t,b.a,b.a+.12));X.save();X.translate(W/2,y);X.scale(lerp(.85,1,q),lerp(.85,1,q));palavras(b,90);X.restore();
+  const q=back(p(t,b.a,b.a+.12));X.save();X.translate(W/2,y);X.scale(lerp(.85,1,q),lerp(.85,1,q));palavras(b,90,t);X.restore();
 }
-function palavras(b,size){
+function palavras(b,size,t){
   X.font=`900 ${size}px ${F}`;let esp=size*.28;const ws=b.w.map(w=>w.toUpperCase());let lar=ws.map(w=>X.measureText(w).width);
   let tot=lar.reduce((a,c)=>a+c,0)+esp*(ws.length-1);
   if(tot>940){size=size*940/tot;X.font=`900 ${size}px ${F}`;esp=size*.28;lar=ws.map(w=>X.measureText(w).width);tot=lar.reduce((a,c)=>a+c,0)+esp*(ws.length-1);}
   let x=-tot/2;const lim=s=>s.toLowerCase().replace(/[^a-zçãéíóúâêôõº0-9]/g,'');
   ws.forEach((w,i)=>{const d=lim(b.w[i]).startsWith(lim(b.dest))&&lim(b.dest).length>2;
+    if(d)x+=size*.1; // folga para a caixa da palavra-chave não encostar nas vizinhas
     if(d){X.save();X.translate(x+lar[i]/2,0);X.rotate(-.025);X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=18;rr(-lar[i]/2-size*.16,-size*.62,lar[i]+size*.32,size*1.22,size*.2,K.am);X.restore();
       txt(w,x+lar[i]/2,size*.03,size,K.noite);}
-    else txt(w,x+lar[i]/2,0,size,K.giz,{borda:size*.2});
-    x+=lar[i]+esp;});
+    else{ // palavra falada agora: acende em amarelo com um pulo curto; as outras ficam brancas
+      const wt=b.wt&&b.wt[i],ativa=wt&&t!==undefined&&t>=wt[0]&&t<wt[1],pulo=ativa?1+.14*(1-ease(p(t,wt[0],wt[0]+.14))):1;
+      X.save();X.translate(x+lar[i]/2,0);X.scale(pulo,pulo);txt(w,0,0,size,ativa?K.am:K.giz,{borda:size*.2});X.restore();}
+    x+=lar[i]+esp+(d?size*.1:0);});
 }
 // ---------- v3: elementos extras para as cenas ----------
 // tarja de nome (lower third) que entra pela esquerda

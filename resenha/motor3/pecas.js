@@ -91,6 +91,50 @@ function cenaCTA(t,l,u){
   const g=p(u,.46,.56);if(g>0){X.save();X.globalAlpha=cl(g*2);X.translate(W/2,1050);X.scale(back(g),back(g));rr(-380,-52,760,104,52,K.verdao);txt('É DE GRAÇA · NÃO PRECISA DE CARTÃO',0,3,38,K.giz,{peso:900});X.restore();}
   if(c.tipo==='seguir'||c.tipo==='todos'){const b=p(u,.62,.72);if(b>0){X.save();X.translate(W/2,1220);X.scale(back(b)*(1+.04*Math.sin(t*8)),back(b)*(1+.04*Math.sin(t*8)));rr(-230,-62,460,124,62,'#FF0000');txt('INSCREVER-SE',0,4,48,'#fff');X.restore();}}
   rodape();}
+// ---------- v3.1: peças de transmissão esportiva ----------
+// tabela(): classificação animada. linhas = [{pos,cod,nome,pts,dest}] (dest: 1 destaca a linha do time em foco).
+// zona = posição a partir da qual é rebaixamento (padrão 17): a linha do Z4 acende em vermelho quando q chega a 1.
+// Cada linha entra em cascata; troca=[codA,codB] faz os dois times trocarem de lugar com animação (qT de 0 a 1).
+function tabela(linhas,y,q,{zona=17,qZ=0,qT=0,troca=null,alt=96,larg=920,x=80}={}){
+  if(q<=0)return;const n=linhas.length;X.save();
+  plateCard(x-24,y-70,larg+48,n*alt+120,q);
+  X.globalAlpha=cl(q*2);txt('CLASSIFICAÇÃO',W/2,y-22,38,K.am,{esp:6,borda:6});
+  const posY=i=>y+34+i*alt;
+  linhas.forEach((r,i)=>{
+    const e=ease(p(q,.12+i*.045,.4+i*.045));if(e<=0)return;
+    let yy=posY(i);
+    if(troca&&qT>0){const ia=linhas.findIndex(l=>l.cod===troca[0]),ib=linhas.findIndex(l=>l.cod===troca[1]);
+      if(i===ia)yy=lerp(posY(ia),posY(ib),ease(qT));else if(i===ib)yy=lerp(posY(ib),posY(ia),ease(qT));}
+    const zr=(r.pos>=zona);X.save();X.globalAlpha=e;X.translate(lerp(-120,0,e),0);
+    rr(x,yy,larg,alt-12,22,r.dest?'rgba(255,210,31,.22)':(zr&&qZ>0?`rgba(255,65,51,${.22*qZ})`:'rgba(242,241,234,.08)'));
+    if(r.dest){X.lineWidth=4;X.strokeStyle=K.am;X.beginPath();X.roundRect(x,yy,larg,alt-12,22);X.stroke();}
+    txt(String(r.pos),x+54,yy+(alt-12)/2+4,46,zr&&qZ>0?K.ver:K.giz,{borda:6});
+    escudo(r.cod,x+150,yy+(alt-12)/2,64,1,true);
+    txt(r.nome,x+210,yy+(alt-12)/2+3,40,K.giz,{al:'left',peso:800,borda:6});
+    txt(String(r.pts),x+larg-44,yy+(alt-12)/2+4,52,r.dest?K.am:K.giz,{al:'right',borda:6});
+    X.restore();});
+  if(qZ>0){const iz=linhas.findIndex(r=>r.pos>=zona);if(iz>0){const ly=posY(iz)-6,w=larg*ease(qZ);
+    X.save();X.shadowColor=K.ver;X.shadowBlur=26;X.fillStyle=K.ver;X.fillRect(x,ly-3,w,6);X.restore();
+    if(qZ>.5){X.save();X.globalAlpha=cl((qZ-.5)*3);rr(x+larg*.62-52,ly-22,104,44,22,K.ver);txt('Z4',x+larg*.62,ly+2,32,K.giz,{esp:3});X.restore();}}}
+  X.restore();
+}
+// placarTV(): placar fixo no estilo de transmissão (canto superior): escudo, sigla, gols e tempo. q entra deslizando.
+function placarTV(a,b,sa,sb,ga,gb,tempo,q,y=250){
+  if(q<=0)return;const e=ease(q);X.save();X.translate(lerp(-800,0,e),0);
+  rr(40,y,760,104,18,'rgba(12,16,19,.92)');X.fillStyle=K.am;X.fillRect(40,y,10,104);
+  escudo(a,112,y+52,58,1,true);txt(sa,186,y+56,38,K.giz,{al:'left',peso:900,borda:4});
+  txt(String(ga),372,y+56,56,K.giz,{borda:4});txt('-',422,y+54,40,'rgba(242,241,234,.6)');txt(String(gb),472,y+56,56,K.giz,{borda:4});
+  txt(sb,526,y+56,38,K.giz,{al:'left',peso:900,borda:4});escudo(b,730,y+52,58,1,true);
+  rr(40,y+104,320,44,0,K.am);txt(tempo,200,y+128,30,K.noite,{peso:900,esp:2});X.restore();
+}
+// barraComparar(): duas barras que crescem lado a lado (ex.: pontos, gols, posse). Valores absolutos; max define a escala.
+function barraComparar(y,rotA,rotB,va,vb,max,q,corA=K.azul,corB=K.ver,unid=''){
+  if(q<=0)return;const e=ease(q);X.save();X.globalAlpha=cl(q*2);
+  const lw=420;rr(80,y,lw,70,35,'rgba(242,241,234,.1)');rr(80+lw,y,lw,70,35,'rgba(242,241,234,.1)');
+  rr(80+lw-Math.max(60,lw*va/max*e),y,Math.max(60,lw*va/max*e),70,35,corA);rr(80+lw,y,Math.max(60,lw*vb/max*e),70,35,corB);
+  txt(contar(va,q)+unid,80+lw-24,y+37,44,K.giz,{al:'right',borda:6});txt(contar(vb,q)+unid,80+lw+24,y+37,44,K.giz,{al:'left',borda:6});
+  txt(rotA,80+lw/2,y-34,34,K.giz,{peso:800,borda:6});txt(rotB,80+lw*1.5,y-34,34,K.giz,{peso:800,borda:6});X.restore();
+}
 function iniciarPecas(lista){
   if(window.CTA_FINAL&&typeof CENAS!=='undefined'){CENAS.push(cenaCTA);LEG.push([CTA_FINAL.fala,{seguir:'segue',curtir:'like',compartilhar:'manda'}[CTA_FINAL.tipo]||'graça']);}
   window.DUR=RR[RR.length-1];montaBlocos();

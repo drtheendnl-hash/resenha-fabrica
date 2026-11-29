@@ -58,3 +58,14 @@ Escreva no kit uma fala ligada ao roteiro, variando o pedido entre os vídeos:
 
 `tipo`: `seguir`, `curtir`, `compartilhar` ou `todos`. Sem `cta` no kit entra um texto padrão (alternado pelo id);
 `"cta": False` desliga. Kits com cena própria sem `iniciarPecas` (rfc030, rfc031) não recebem o CTA.
+
+## v3.1 (29/11/2026) — acabamento de transmissão esportiva
+
+Saiu da análise de retenção do canal (relatório de 29/11): o gancho e o visual decidem se o público continua no Short.
+
+- **Legenda palavra a palavra** (`base.js`): a palavra falada acende em amarelo com um pulo curto; a palavra-chave continua na caixa amarela. O tempo de cada palavra é proporcional às letras dentro do bloco (não há marcas de tempo reais da voz).
+- **`tabela(linhas, y, q, {qZ, qT, troca})`** (`pecas.js`): classificação animada, linhas em cascata, linha do Z4 que acende em vermelho (`qZ` de 0 a 1) e troca de posição animada entre dois times (`troca:[codA,codB]`, `qT`). `linhas = [{pos,cod,nome,pts,dest}]`. Usar só dados conferidos com fonte.
+- **`placarTV(a,b,siglaA,siglaB,golsA,golsB,tempo,q)`**: placar fixo no canto, estilo de transmissão.
+- **`barraComparar(y,rotA,rotB,valA,valB,max,q)`**: duas barras que crescem lado a lado.
+
+Fundo visual: continua valendo "sem trecho de transmissão" e "foto só do Commons com licença conferida". Vídeo ou imagem tirados da internet, mesmo de 2 segundos, não entram: o Content ID reconhece trechos curtos e o canal fica sujeito a bloqueio ou strike.
