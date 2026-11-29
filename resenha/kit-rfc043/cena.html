@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc043 — motor v3.1: Palmeiras campeão da Libertadores e a agenda da semana (publicação prevista: 30/11/2026)
+// Fontes (conferidas em 29/11/2026): Metrópoles e Nosso Palestra (título 1x0 no Estudiantes, final da Copa do Brasil e Intercontinental),
+// Flashscore e Metrópoles (tabela da 38ª rodada: Palmeiras x Coritiba, 02/12, 21h30, Nubank Parque).
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,5];
+const FOTOS=[];
+const ACENTO=[K.verdao,K.am,K.azul,K.ouro,K.ver,K.verdao];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["O Palmeiras acabou de ser campeão da Libertadores, e a semana de decisões está só começando.", "campeão"], ["No sábado, em Montevidéu, o Verdão venceu o Estudiantes por um a zero e levou o quarto título da Libertadores.", "quarto"], ["Na quarta-feira, às vinte e uma e trinta, tem Coritiba, no Nubank Parque, pela última rodada do Brasileirão.", "Coritiba"], ["No domingo, seis de dezembro, às dezesseis horas, é a final da Copa do Brasil contra o Grêmio, no Mané Garrincha.", "final"], ["E na quarta seguinte, dia nove, o Palmeiras estreia na Copa Intercontinental contra o Toluca, em Doha.", "estreia"], ["Qual título vem agora? Comenta.", "título"]];
+function jogoCard(y,rot,a,b,na,nb,q,meio){if(q<=0)return;X.save();plateCard(70,y,940,360,q);X.globalAlpha=cl(q*2);
+txt(rot,540,y+52,40,K.am,{peso:900,esp:3,borda:8});escudo(a,260,y+205,150,q,true);escudo(b,820,y+205,150,q,true);
+txt(meio||'X',540,y+205,meio?110:96,meio?K.giz:'rgba(242,241,234,.65)',{borda:10});txt(na,260,y+315,34,K.giz,{peso:800,borda:8});txt(nb,820,y+315,34,K.giz,{peso:800,borda:8});X.restore();}
+
+// c0 — gancho
+function c0(t,l,u){fundo(t,'rgba(0,160,70,.4)');selo(1,'CAMPEÃO DA LIBERTADORES',K.verdao,170);
+escudo('pal',540,520,330,1,true);
+texto('E A SEMANA',860,1,120,K.giz,0);texto('NÃO ACABOU',1010,1,128,K.am,0);
+emoji('🏆',900,520,150,p(u,.3,.45),.15);rodape();}
+
+// c1 — a final em Montevidéu
+function c1(t,l,u){fundo(t,'rgba(0,160,70,.35)');selo(p(u,0,.05),'SÁBADO · MONTEVIDÉU',K.verdao,170);
+jogoCard(330,'LIBERTADORES · FINAL','pal','est','PALMEIRAS','ESTUDIANTES',p(u,.05,.2),'1 X 0');
+texto('QUARTO TÍTULO',900,p(u,.45,.58),110,K.am,24);
+emoji('🏆',540,1130,200,p(u,.6,.75));rodape();}
+
+// c2 — Brasileirão
+function c2(t,l,u){fundo(t,'rgba(40,110,255,.3)');selo(p(u,0,.05),'BRASILEIRÃO · ÚLTIMA RODADA',K.azul,170);
+jogoCard(330,'QUARTA 02/12 · 21H30','pal','cur','PALMEIRAS','CORITIBA',p(u,.05,.2));
+texto('NUBANK PARQUE',880,p(u,.4,.55),100,K.giz,24);texto('FECHA O BRASILEIRÃO',1010,p(u,.5,.65),64,K.am,20);rodape();}
+
+// c3 — final da Copa do Brasil
+function c3(t,l,u){fundo(t,'rgba(255,200,0,.3)');selo(p(u,0,.05),'FINAL DA COPA DO BRASIL',K.ouro,170);
+jogoCard(330,'DOMINGO 06/12 · 16H','pal','gre','PALMEIRAS','GRÊMIO',p(u,.05,.2));
+texto('JOGO ÚNICO',880,p(u,.4,.55),110,K.am,24);texto('MANÉ GARRINCHA · BRASÍLIA',1010,p(u,.5,.65),58,K.giz,20);rodape();}
+
+// c4 — Copa Intercontinental
+function c4(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(p(u,0,.05),'COPA INTERCONTINENTAL',K.ver,170);
+jogoCard(330,'QUARTA 09/12 · 14H','pal','tol','PALMEIRAS','TOLUCA',p(u,.05,.2));
+texto('ESTREIA EM DOHA',880,p(u,.4,.55),100,K.giz,24);texto('CATAR',1010,p(u,.5,.65),90,K.am,20);rodape();}
+
+// c5 — pergunta final
+function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+texto('QUAL TÍTULO',470,p(u,.04,.14),110,K.giz,24);texto('VEM AGORA?',620,p(u,.1,.2),128,K.am,24);
+botao(310,980,420,130,'COPA DO BRASIL',K.verdao,p(u,.45,.58),.03*Math.sin(t*8));
+botao(770,980,420,130,'INTERCONTINENTAL',K.azul,p(u,.52,.64),.03*Math.sin(t*8+2));
+texto('COMENTA ↓',1260,p(u,.8,.9),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(['pal','gre','est','cur','tol']);
+</script></body></html>
