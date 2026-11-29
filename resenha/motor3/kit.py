@@ -136,6 +136,7 @@ def clipes(cfg, p, cred):
     cred_lib = json.loads((lib / "creditos.json").read_text()) if (lib / "creditos.json").exists() else {}
     usados, mapa, origem = set(IDS_RUINS), {}, {}
     usados_mx = set()
+    usados_bc = set()
     usados |= {c.get("pixabay_id") for n, c in cred_lib.items() if n[:-4] in BLOQUEADOS}
     id_lib = {n[:-4]: c.get("pixabay_id") for n, c in cred_lib.items()}
     for cena, info in cfg["clipes"].items():
@@ -162,6 +163,16 @@ def clipes(cfg, p, cred):
                 n = mixkit(r.split(":", 1)[1], p, usados_mx, cred)
                 if n:
                     nomes.append(n); origem[n] = "Mixkit (licença livre)"
+                continue
+            if r.split(":", 1)[0] in ("commons", "pexels"):  # bancos novos (bancos.py): licença conferida por código, crédito no creditos.md
+                try:
+                    import bancos
+                    fonte, q = r.split(":", 1)
+                    n = (bancos.commons_video if fonte == "commons" else bancos.pexels_video)(q, p, cred, usados_bc)
+                except Exception as e:  # noqa: BLE001
+                    print("  banco falhou", r, e); n = None
+                if n:
+                    nomes.append(n); origem[n] = f"{r.split(':', 1)[0].capitalize()} (licença conferida)"
                 continue
             if r in BLOQUEADOS or r not in BIBLIOTECA or not (lib / f"{r}.mp4").exists() or id_lib.get(r) in usados:
                 continue  # inclui: o mesmo clipe já baixado do Pixabay nesta cena ou em outra
@@ -233,6 +244,14 @@ def assets(cfg, kit_dir):
             if ok:
                 break
         print(f"escudo {cod} ({titulo}):", "ok" if ok else "FALHOU (a cena mostra a sigla)")
+    # fotos de bancos de licença segura (Commons, Openverse, Pexels): {"nome": {"fonte": "commons", "q": "busca"}} → fotos/<nome>.jpg
+    for nome, info in cfg.get("fotos_banco", {}).items():
+        try:
+            import bancos
+            r = bancos.foto(info.get("fonte", "commons"), info["q"], fotos, nome, cred)
+        except Exception as e:  # noqa: BLE001
+            print("  foto_banco falhou", nome, e); r = None
+        print(f"foto {nome} ({info['q']}):", "ok" if r else "NADA ENCONTRADO (a cena segue sem a foto)")
     clipes(cfg, p, cred)
     cred.append("- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.")
     (p / "creditos.md").write_text("\n".join(cred) + "\n", encoding="utf-8")

@@ -2,6 +2,11 @@
 //   <script src="../base.js"></script><script src="../pecas.js"></script>
 // No fim da cena: iniciarPecas(['fla','pal', ...]) carrega fotos/<nome>.png|.jpg em FT e libera o render.
 const FT={};
+// foto de banco licenciado como fundo da cena (cobre a tela, zoom lento, escurecida para o texto ler bem); sem a foto, não desenha nada
+function fundoFoto(n,u,esc=.55){
+  const im=FT[n];if(!im)return false;const k=Math.max(W/im.width,H/im.height)*(1.04+.06*u),w=im.width*k,h=im.height*k;
+  X.save();X.drawImage(im,(W-w)/2,(H-h)/2,w,h);X.fillStyle=`rgba(8,11,14,${esc})`;X.fillRect(0,0,W,H);
+  const v=X.createLinearGradient(0,0,0,H);v.addColorStop(0,'rgba(8,11,14,.55)');v.addColorStop(.3,'rgba(8,11,14,0)');v.addColorStop(.7,'rgba(8,11,14,0)');v.addColorStop(1,'rgba(8,11,14,.65)');X.fillStyle=v;X.fillRect(0,0,W,H);X.restore();return true;}
 function escudo(n,x,y,h,q=1,plate=true,alpha=1){
   if(q<=0)return;const im=FT[n];const s=back(q);X.save();X.translate(x,y);X.scale(s,s);X.globalAlpha=alpha;
   if(plate){X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=30;X.beginPath();X.arc(0,0,h*.6,0,7);X.fillStyle='rgba(242,241,234,.96)';X.fill();X.shadowBlur=0;}
