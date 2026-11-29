@@ -107,12 +107,35 @@ def pixabay(chave, busca, usados):
     return bons[0][1] if bons else None
 
 
+# Mixkit (Stock Video Free License: uso comercial e YouTube liberados, atribuição não exigida). Os clipes NÃO ficam no repositório:
+# são baixados na hora do render, pelo endereço público do próprio Mixkit. Escolhidos à mão em 29/11/2026 (sem crianças, sem marca).
+MIXKIT = {
+"estadio": [(4262, "estádio visto de cima")],
+"gol": [(43499, "lance de gol"), (43495, "pênalti visto de trás do gol"), (43494, "pênalti em close"), (43492, "cobrança de pênalti")],
+"bola": [(101290, "bola na grama sintética"), (101291, "bola rolando"), (101276, "bola no ar no treino")],
+"jogo": [(43484, "um contra um"), (43481, "jogo entre dois times"), (43482, "jogo semiprofissional"), (43485, "jogo semiprofissional 2"), (43483, "um contra um 2"), (41372, "jogo visto de cima")],
+"torcida": [(43479, "time comemorando em roda")],
+}
+
+def mixkit(cat, p, usados, cred):
+    """Próximo clipe livre da categoria (estadio, gol, bola, jogo, torcida) que ainda não foi usado neste vídeo; baixa em 720p."""
+    for cid, desc in MIXKIT.get(cat, []):
+        if cid in usados:
+            continue
+        nome = f"mx{cid}"
+        if (p / f"{nome}.mp4").exists() or baixar(f"https://assets.mixkit.co/videos/{cid}/{cid}-720.mp4", p / f"{nome}.mp4"):
+            usados.add(cid)
+            cred.append(f"- Clipe {nome}: Mixkit #{cid} ({desc}) — Mixkit Stock Video Free License")
+            return nome
+    return None
+
 def clipes(cfg, p, cred):
     """Para cada cena com vídeo: tenta as buscas do Pixabay; o que faltar sai da biblioteca conferida (nunca dos BLOQUEADOS)."""
     chave = os.environ.get("PIXABAY_API_KEY", "")
     lib = W / "resenha" / "videos"
     cred_lib = json.loads((lib / "creditos.json").read_text()) if (lib / "creditos.json").exists() else {}
     usados, mapa, origem = set(IDS_RUINS), {}, {}
+    usados_mx = set()
     usados |= {c.get("pixabay_id") for n, c in cred_lib.items() if n[:-4] in BLOQUEADOS}
     id_lib = {n[:-4]: c.get("pixabay_id") for n, c in cred_lib.items()}
     for cena, info in cfg["clipes"].items():
@@ -135,6 +158,11 @@ def clipes(cfg, p, cred):
         for r in info.get("reserva", []):
             if len(nomes) >= max(2, len(info.get("buscas", []))):
                 break
+            if r.startswith("mixkit:"):
+                n = mixkit(r.split(":", 1)[1], p, usados_mx, cred)
+                if n:
+                    nomes.append(n); origem[n] = "Mixkit (licença livre)"
+                continue
             if r in BLOQUEADOS or r not in BIBLIOTECA or not (lib / f"{r}.mp4").exists() or id_lib.get(r) in usados:
                 continue  # inclui: o mesmo clipe já baixado do Pixabay nesta cena ou em outra
             usados.add(id_lib.get(r))
