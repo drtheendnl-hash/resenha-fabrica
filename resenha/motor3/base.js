@@ -75,7 +75,7 @@ function cartao(cx,cy,ang,esc,cor=K.ver){X.save();X.translate(cx,cy);X.rotate(an
 function emoji(e,x,y,size,q,ang=0){if(q<=0)return;X.save();X.translate(x,y);X.rotate(ang);X.scale(back(q),back(q));X.font=`${size}px "Noto Color Emoji", sans-serif`;X.textAlign='center';X.textBaseline='middle';X.fillText(e,0,0);X.restore();}
 
 // ---------- legenda palavra a palavra ----------
-let BLOCOS=[];
+let BLOCOS=[];const LEG_X=490,LEG_MAX=860;
 function montaBlocos(){
   BLOCOS=[];
   LEG.forEach(([txt,dest],i)=>{
@@ -88,14 +88,17 @@ function montaBlocos(){
       BLOCOS.push({a:t0,b:fim,w:g,dest,wt});t0+=d;});
   });
 }
-function legenda(t,y=1610){
+// legenda na zona segura do Shorts: acima da área do título/canal (≈y>1540) e longe dos botões da direita (≈x>930)
+function legenda(t,y=1450){
   const b=BLOCOS.find(o=>t>=o.a&&t<o.b);if(!b)return;
-  const q=back(p(t,b.a,b.a+.12));X.save();X.translate(W/2,y);X.scale(lerp(.85,1,q),lerp(.85,1,q));palavras(b,90,t);X.restore();
+  const q=back(p(t,b.a,b.a+.12));X.save();X.translate(LEG_X,y);X.scale(lerp(.85,1,q),lerp(.85,1,q));palavras(b,88,t);X.restore();
 }
 function palavras(b,size,t){
   X.font=`900 ${size}px ${F}`;let esp=size*.28;const ws=b.w.map(w=>w.toUpperCase());let lar=ws.map(w=>X.measureText(w).width);
   let tot=lar.reduce((a,c)=>a+c,0)+esp*(ws.length-1);
-  if(tot>940){size=size*940/tot;X.font=`900 ${size}px ${F}`;esp=size*.28;lar=ws.map(w=>X.measureText(w).width);tot=lar.reduce((a,c)=>a+c,0)+esp*(ws.length-1);}
+  if(tot>LEG_MAX){size=size*LEG_MAX/tot;X.font=`900 ${size}px ${F}`;esp=size*.28;lar=ws.map(w=>X.measureText(w).width);tot=lar.reduce((a,c)=>a+c,0)+esp*(ws.length-1);}
+  // faixa escura translúcida atrás: leitura garantida sobre qualquer fundo, mesmo no sol do celular
+  rr(-tot/2-34,-size*.74,tot+68,size*1.48,size*.4,'rgba(10,13,16,.66)');
   let x=-tot/2;const lim=s=>s.toLowerCase().replace(/[^a-zçãéíóúâêôõº0-9]/g,'');
   ws.forEach((w,i)=>{const d=lim(b.w[i]).startsWith(lim(b.dest))&&lim(b.dest).length>2;
     if(d)x+=size*.1; // folga para a caixa da palavra-chave não encostar nas vizinhas
@@ -172,7 +175,7 @@ window.draw=function(t){
   const pin=window.PUNCH===false?0:.07*(1-ease(cl(l/.35))),sh=tremor(t),tem=sh[0]||sh[1];
   const esc=1+pin+(tem?.035:0);
   X.save();X.clearRect(0,0,W,H);X.translate(W/2+sh[0],H/2+sh[1]);X.scale(esc,esc);X.translate(-W/2,-H/2);CENAS[i](t,l,u);X.restore();
-  if(!(window.SEM_LEGENDA_FINAL&&i===n-1))legenda(t,window.LEG_Y?LEG_Y(i):1610);
+  if(!(window.SEM_LEGENDA_FINAL&&i===n-1))legenda(t,window.LEG_Y?LEG_Y(i):1450);
   acabamento(t);
   for(let k=1;k<n;k++){const q=(t-(RR[k]-TR/2))/TR;if(q<0||q>1)continue;const e=estiloTrans(k);
     if(e==='faixa')faixa(q,acento(k),k%2?1:-1);else if(e==='flash')flash(q);else if(e==='glitch')glitch(q,k);}
