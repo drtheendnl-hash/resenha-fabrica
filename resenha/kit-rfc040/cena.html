@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc040 — motor v3 + pecas.js: o que o Inter precisa para escapar do Z4
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,3];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.ouro,K.ver,K.verdao];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["O Internacional está no Z4 e a conta ficou apertada.", "Z4"], ["São trinta e oito pontos, três a menos que Corinthians, Grêmio e Mirassol.", "trinta"], ["Faltam só dois jogos: hoje, em casa, contra o Bragantino, e quarta, fora, contra o Cruzeiro.", "dois"], ["Mesmo ganhando os dois, o Inter ainda depende de tropeço dos rivais, segundo a ESPN.", "depende"], ["Os modelos de probabilidade apontam mais de noventa por cento de risco de queda.", "noventa"], ["Dá para o Inter escapar? Comenta.", "escapar"]];
+function DUR_(i){return RR[i+1]-RR[i];}
+
+function c0(t,l,u){fundo(t,'rgba(255,65,51,.4)');selo(p(u,0,.04),'ALERTA VERMELHO',K.ver,170);
+escudo('int',W/2,620,380,p(u,.1,.24));
+const c=p(u,.36,.5);if(c>0){carimbo('NO Z4',W/2,1000,c,K.ver,170,-.05);}
+const q=p(u,.56,.74);if(q>0){X.save();X.globalAlpha=cl(q*2);txt('38 PONTOS',W/2,1250,110,K.am,{borda:16});X.restore();}rodape();}
+function barra2(y,rot,val,q,cor,sub){if(q<=0)return;X.save();X.globalAlpha=cl(q*2);txt(rot,120,y-62,50,K.giz,{al:'left',borda:8});rr(120,y-12,840,86,43,'rgba(242,241,234,.12)');
+rr(120,y-12,Math.max(70,840*(val/45)*ease(q)),86,43,cor);txt(String(contar(val,q)),940,y-62,64,cor,{al:'right',borda:8});if(sub)txt(sub,120,y+112,34,'rgba(242,241,234,.75)',{al:'left',peso:800});X.restore();}
+function c1(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(p(u,0,.05),'A DISTÂNCIA',K.am,170);
+barra2(520,'INTER',38,p(u,.14,.3),K.ver,'');barra2(790,'CORINTHIANS · GRÊMIO · MIRASSOL',41,p(u,.34,.5),K.azul,'');
+const q=p(u,.6,.78);if(q>0){X.save();X.translate(W/2,1170);X.scale(back(q),back(q));txt('-3',0,0,300,K.ver,{borda:22});X.restore();txt('PONTOS DE DIFERENÇA',W/2,1370,60,K.giz,{borda:10});}rodape();}
+function jogo2(y,rot,a,b,na,nb,q){if(q<=0)return;X.save();plateCard(70,y,940,400,q);X.globalAlpha=cl(q*2);txt(rot,540,y+55,44,K.am,{peso:900,esp:3,borda:8});escudo(a,260,y+225,160,q,true);escudo(b,820,y+225,160,q,true);txt('X',540,y+225,100,'rgba(242,241,234,.65)',{borda:10});txt(na,260,y+350,36,K.giz,{peso:800,borda:8});txt(nb,820,y+350,36,K.giz,{peso:800,borda:8});X.restore();}
+function c2(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(p(u,0,.05),'FALTAM 2 JOGOS',K.azul,170);
+jogo2(330,'HOJE · EM CASA','int','rbb','INTER','BRAGANTINO',p(u,.12,.26));jogo2(790,'QUARTA 02/12 · FORA','cru','int','CRUZEIRO','INTER',p(u,.44,.58));rodape();}
+function c3(t,l,u){fundo(t,'rgba(232,185,49,.3)');selo(p(u,0,.05),'MESMO GANHANDO OS DOIS',K.ouro,170);
+texto('38 + 6 = 44',560,p(u,.1,.24),130,K.am,24);
+const c=p(u,.4,.54);if(c>0){carimbo('AINDA DEPENDE',W/2,860,c,K.ver,130,-.04);carimbo('DE TROPEÇO DOS RIVAIS',W/2,1000,c,K.giz,70,-.04);}
+texto('SEGUNDO A ESPN',1200,p(u,.7,.82),52,'rgba(242,241,234,.85)',12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,65,51,.4)');selo(p(u,0,.05),'MODELOS DE PROBABILIDADE',K.ver,170);
+const q=p(u,.14,.34);if(q>0){X.save();X.translate(W/2,720);X.scale(back(q),back(q));txt('+90%',0,0,330,K.ver,{borda:24});X.restore();}
+texto('RISCO DE QUEDA',1010,p(u,.44,.56),100,K.giz,24);texto('ESTIMATIVA, NÃO É CERTEZA',1190,p(u,.7,.82),44,'rgba(242,241,234,.8)',12);rodape();}
+function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+texto('DÁ PARA O',400,p(u,.04,.14),90,K.giz,24);texto('INTER ESCAPAR?',520,p(u,.1,.2),100,K.am,24);
+escudo('int',W/2,860,260,p(u,.26,.38));
+botao(310,1180,360,130,'ESCAPA',K.verdao,p(u,.46,.56),.03*Math.sin(t*8));
+botao(770,1180,360,130,'CAI',K.ver,p(u,.52,.62),.03*Math.sin(t*8+2));
+texto('COMENTA ↓',1420,p(u,.8,.9),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(['int','rbb','cru']);
+</script></body></html>
