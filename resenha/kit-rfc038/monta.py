@@ -40,9 +40,7 @@ CFG = {
      ]
     }
    ],
-   "reserva": [
-    "chute_2"
-   ]
+   "reserva": ["mixkit:gol", "mixkit:jogo"]
   }
  },
  "efeitos": [
@@ -157,7 +155,7 @@ CFG = {
  ],
  "publicar": {
   "titulo": "O GOLEIRO que fez 131 GOLS 🧤⚽🤯 #rogerioceni #curiosidades",
-  "descricao": "Rogério Ceni é o goleiro com mais gols da história. Pela contagem mais usada, foram 131 gols na carreira: 69 de pênalti e quase todo o resto de falta. O Guinness registra 129 (as contagens variam).\n\nComenta: teve batedor melhor que o Ceni? 👇\n\nFontes: Guinness World Records, Wikipédia (lista de gols de Rogério Ceni), Lance e Placar.\n\nRoteiro e narração com apoio de IA; gráficos gerados por código; clipes ilustrativos do Pixabay.",
+  "descricao": "Rogério Ceni é o goleiro com mais gols da história. Pela contagem mais usada, foram 131 gols na carreira: 69 de pênalti e quase todo o resto de falta. O Guinness registra 129 (as contagens variam).\n\nComenta: teve batedor melhor que o Ceni? 👇\n\nFontes: Guinness World Records, Wikipédia (lista de gols de Rogério Ceni), Lance e Placar.\n\nRoteiro e narração com apoio de IA; gráficos gerados por código; clipes ilustrativos do Pixabay e do Mixkit.",
   "tags": [
    "rogério ceni",
    "goleiro artilheiro",
