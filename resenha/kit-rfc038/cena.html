@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc038 — motor v3 + pecas.js
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.ver,K.azul,K.ouro,K.am,K.azul];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["Um goleiro fez mais de cem gols. E não foi pouco, não.", "cem"], ["Rogério Ceni marcou cento e trinta e um gols na carreira, segundo a contagem mais usada.", "trinta"], ["Sessenta e nove foram de pênalti, e quase todo o resto foi de falta.", "pênalti"], ["O Guinness registra cento e vinte e nove, porque as contagens variam.", "Guinness"], ["De um jeito ou de outro, ele é o goleiro com mais gols da história.", "história"], ["Teve batedor melhor que o Ceni? Comenta.", "Ceni"]];
+function DUR_(i){return RR[i+1]-RR[i];}
+
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(p(u,0,.04),'CURIOSIDADE',K.am,170);
+texto('UM GOLEIRO',520,p(u,.26,.36),90,K.giz,24);texto('COM MAIS DE 100 GOLS',650,p(u,.4,.5),78,K.am,24);
+const q=p(u,.66,.74);if(q>0){X.save();X.translate(W/2,900);X.scale(back(q),back(q));X.font='200px "Noto Color Emoji", sans-serif';X.textAlign='center';X.textBaseline='middle';X.fillText('🧤⚽',0,0);X.restore();}rodape();}
+function c1(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(p(u,0,.05),'O RECORDISTA',K.ver,170);faixaNome('ROGÉRIO CENI','GOLEIRO',460,p(u,.12,.22),K.ver);
+const q=p(u,.3,.62);if(q>0){X.save();X.translate(W/2,800);const s=u>.62&&u<.7?1.08:1;X.scale(s,s);txt(String(contar(131,q)),0,0,330,K.am,{borda:24});X.restore();txt('GOLS',W/2,1010,90,K.giz,{borda:12});}
+const n=p(u,.74,.84);if(n>0){X.save();X.globalAlpha=cl(n*2);txt('PELA CONTAGEM MAIS USADA',W/2,1130,40,'rgba(242,241,234,.8)',{peso:800,esp:2,borda:6});X.restore();}rodape();}
+function barra(y,rot,val,max,q,cor,txtv){if(q<=0)return;X.save();X.globalAlpha=cl(q*2);txt(rot,120,y-60,52,K.giz,{al:'left',borda:8});rr(120,y-10,840,80,40,'rgba(242,241,234,.12)');
+rr(120,y-10,Math.max(60,840*(val/max)*ease(q)),80,40,cor);txt(txtv,940,y-60,56,cor,{al:'right',borda:8});X.restore();}
+function c2(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(p(u,0,.05),'COMO ELE FEZ',K.azul,170);
+barra(560,'⚽ PÊNALTI',69,131,p(u,.24,.36),K.am,String(contar(69,p(u,.24,.36))));barra(820,'🎯 FALTA',61,131,p(u,.54,.66),K.gram,'');texto('QUASE TODO O RESTO',960,p(u,.6,.7),56,K.gram,12);rodape();}
+function c3(t,l,u){fundo(t,'rgba(232,185,49,.3)');selo(p(u,0,.05),'GUINNESS WORLD RECORDS',K.ouro,170);
+const q=p(u,.06,.18);if(q>0){X.save();X.translate(W/2,620);X.scale(back(q),back(q));X.beginPath();X.arc(0,0,200,0,7);X.fillStyle='#111';X.fill();X.lineWidth=12;X.strokeStyle=K.ouro;X.stroke();
+txt(String(contar(129,q)),0,-10,150,K.ouro);txt('GOLS',0,95,46,K.giz,{peso:800,esp:4});X.restore();}
+texto('AS CONTAGENS VARIAM',960,p(u,.46,.56),62,K.giz,20);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(p(u,0,.05),'DE UM JEITO OU DE OUTRO',K.am,170);
+const q=p(u,.44,.52);if(q>0){X.save();X.translate(W/2,600);X.scale(back(q),back(q));X.font='240px "Noto Color Emoji", sans-serif';X.textAlign='center';X.textBaseline='middle';X.fillText('🏆',0,0);X.restore();}
+const c=p(u,.46,.56);if(c>0){carimbo('O GOLEIRO COM MAIS',W/2,900,c,K.giz,80,-.03);carimbo('GOLS DA HISTÓRIA',W/2,1010,c,K.am,92,-.03);}rodape();}
+function c5(t,l,u){
+fundo(t,'rgba(47,107,255,.3)');
+texto('TEVE BATEDOR',620,p(u,.04,.14),78,K.giz,20);
+texto('MELHOR QUE O CENI?',740,p(u,.1,.22),96,K.am,24);
+botao(310,1000,360,130,'TEVE',K.verdao,p(u,.42,.52),.03*Math.sin(t*8));
+botao(770,1000,360,130,'NÃO TEVE',K.fla,p(u,.5,.6),.03*Math.sin(t*8+2));
+texto('COMENTA ↓',1200,p(u,.8,.9),58,K.am,16);
+rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas([]);
+</script></body></html>
