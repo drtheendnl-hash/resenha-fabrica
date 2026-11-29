@@ -1,0 +1,114 @@
+name: Resenha FC · Short (motor v3)
+# Só manual. Monta o Short de um kit (resenha/kit-<id>) pelo motor v3: clipes por cena (Pixabay com filtro de tags),
+# transições, efeitos, ambiente de estádio. Guarda numa Release e na branch resenha/<id> com status "aguardando".
+# NADA vai ao YouTube: só sobe quando o Jonatan aprova e o status vira "pronto" em resenha/publicar/<id>.json
+# (aí o workflow "Resenha FC — publicar" dessa branch envia). Detalhes: resenha/motor3/LEIAME.md
+on:
+  workflow_dispatch:
+    inputs:
+      kit:
+        description: "Id do kit (pasta resenha/kit-<id>)"
+        required: true
+        default: rfc030
+      estilo:
+        description: "Trilha: tensa, epica ou meme"
+        required: true
+        default: tensa
+      voz:
+        description: "auto = Gemini Cruz e, se falhar, o Short inteiro com o Antonio; gemini = só Gemini; edge = só Antonio"
+        type: choice
+        options: [auto, gemini, edge]
+        default: auto
+      base:
+        description: "Branch com escudos, biblioteca de clipes e a esteira de publicação"
+        required: true
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resenha-v3-${{ inputs.kit }}
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      KIT: ${{ inputs.kit }}
+      P: work/resenha/motor3/${{ inputs.kit }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.base }}
+          path: work
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar ferramentas
+        run: |
+          test -f "main/resenha/kit-$KIT/monta.py" || { echo "::error::kit resenha/kit-$KIT não existe"; exit 1; }
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter fonts-noto-color-emoji > /dev/null
+          pip install -q edge-tts numpy scipy Pillow
+          cd main/resenha/motor3 && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - name: Preparar pasta, escudos e clipes (Pixabay por cena)
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          python main/resenha/kit-$KIT/monta.py preparar
+          python main/resenha/kit-$KIT/monta.py assets
+      - name: Narração (Gemini Cruz; se falhar, voz Antonio)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VOZ_MODO: ${{ inputs.voz }}
+          GEMINI_TTS_ESTILO: "Say in a firm, fast-paced football talk-show tone, stressing the teams and the numbers"
+        run: python main/resenha/kit-$KIT/monta.py narra
+      - name: Tempos, cortes com transição e efeitos
+        run: |
+          python main/resenha/motor3/prep.py $P work/resenha/narracao/$KIT
+          python main/resenha/kit-$KIT/monta.py plano
+          python main/resenha/motor3/fundo.py $P
+      - name: Render dos gráficos sobre o vídeo
+        run: node main/resenha/motor3/render.mjs "$GITHUB_WORKSPACE/$P"
+      - name: Mixagem (estéreo) e vídeo final
+        run: |
+          python main/resenha/motor3/mix.py $P "${{ inputs.estilo }}"
+          ffmpeg -loglevel error -y -i $P/video_mudo.mp4 -i $P/mix_final.wav -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -shortest $P/final.mp4
+          echo "duração: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $P/final.mp4) s"
+          python main/resenha/kit-$KIT/monta.py previa
+          python main/resenha/kit-$KIT/monta.py pacote
+      - name: Guardar na branch resenha/<id> (status aguardando, sem publicar)
+        run: |
+          cd work
+          git checkout -b "resenha/$KIT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p resenha/publicar
+          cp "resenha/motor3/$KIT/final.mp4" "resenha/publicar/$KIT.mp4"
+          cp "resenha/motor3/$KIT/previa.jpg" "resenha/publicar/$KIT-previa.jpg"
+          cp "resenha/motor3/$KIT/creditos.md" "resenha/publicar/$KIT-creditos.md"
+          [ -f "resenha/motor3/$KIT/conferencia.jpg" ] && cp "resenha/motor3/$KIT/conferencia.jpg" "resenha/publicar/$KIT-conferencia.jpg"
+          git add -f resenha/publicar/$KIT.mp4 resenha/publicar/$KIT-previa.jpg resenha/publicar/$KIT-creditos.md resenha/publicar/$KIT.json
+          [ -f "resenha/publicar/$KIT-conferencia.jpg" ] && git add -f "resenha/publicar/$KIT-conferencia.jpg"
+          git commit -m "Resenha FC: Short $KIT (motor v3) aguardando aprovação [skip ci]" || echo "nada novo"
+          git push --force origin "HEAD:resenha/$KIT"
+      - name: Entregar na Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="short-$KIT-${{ github.run_number }}"
+          extra=""; [ -f "$P/conferencia.jpg" ] && extra="$P/conferencia.jpg#$KIT-conferencia.jpg"
+          gh release create "$tag" --repo "${{ github.repository }}" --target "${{ github.sha }}" --prerelease \
+            --title "Short $KIT · motor v3 (para aprovação)" \
+            --notes "Não foi enviado ao YouTube. Para publicar: status \"pronto\" em resenha/publicar/$KIT.json na branch resenha/$KIT." \
+            "$P/final.mp4#$KIT.mp4" "$P/previa.jpg#$KIT-previa.jpg" "$P/creditos.md" $extra
+          echo "### Short pronto: ${{ github.server_url }}/${{ github.repository }}/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"

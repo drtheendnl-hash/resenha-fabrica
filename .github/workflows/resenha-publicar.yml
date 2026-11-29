@@ -1,0 +1,30 @@
+name: Resenha FC — publicar
+# Sobe o Short ao canal assim que um resenha/publicar/<id>.json com status "pronto" chega numa branch resenha/*.
+on:
+  push:
+    branches: ['resenha/**']
+    paths: ['resenha/publicar/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: resenha-publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install google-api-python-client google-auth
+      - run: python resenha/publicar.py
+        env:
+          RFC_YT_CLIENT_ID: ${{ secrets.RFC_YT_CLIENT_ID }}
+          RFC_YT_CLIENT_SECRET: ${{ secrets.RFC_YT_CLIENT_SECRET }}
+          RFC_YT_REFRESH_TOKEN: ${{ secrets.RFC_YT_REFRESH_TOKEN }}
+      - name: Registrar link na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add resenha/publicar/*.json
+          git commit -m "Resenha FC: publicado [skip ci]" || echo "nada novo"
+          git push
