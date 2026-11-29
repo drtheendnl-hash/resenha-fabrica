@@ -20,11 +20,11 @@ escudo('cor',230,690,230,p(u,.2,.3));escudo('gre',540,690,230,p(u,.28,.38));escu
 const q=p(u,.5,.7);if(q>0){X.save();X.translate(W/2,1060);const s=u>.7&&u<.78?1.07:1;X.scale(s,s);txt(String(contar(41,q)),0,0,300,K.am,{borda:22});X.restore();txt('PONTOS CADA UM',W/2,1250,74,K.giz,{borda:12});}
 rodape();}
 function linha(y,pos,cod,nome,q,zona){if(q<=0)return;X.save();plateCard(70,y,940,190,q,zona?'rgba(80,16,12,.9)':'rgba(12,16,19,.84)');X.globalAlpha=cl(q*2);
-txt(pos,190,y+98,84,zona?K.ver:K.am,{borda:10});escudo(cod,400,y+95,130,q,true);txt(nome,520,y+95,54,K.giz,{al:'left',borda:8});txt('41',960,y+95,84,K.am,{al:'right',borda:10});X.restore();}
+txt(pos,190,y+98,84,zona?K.ver:K.am,{borda:10});escudo(cod,400,y+95,130,q,true);txt(nome,510,y+95,46,K.giz,{al:'left',borda:8});txt('41',960,y+95,84,K.am,{al:'right',borda:10});X.restore();}
 function c1(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(p(u,0,.05),'ANTES DA RODADA 37',K.am,170);
 linha(380,'15º','cor','CORINTHIANS',p(u,.14,.24),false);linha(610,'16º','gre','GRÊMIO',p(u,.3,.4),false);linha(840,'17º','mir','MIRASSOL',p(u,.46,.56),true);
 etiqueta('17º JÁ ESTÁ NO Z4',1150,p(u,.66,.76),K.ver,50);texto('MESMOS PONTOS, POSIÇÕES DIFERENTES',1300,p(u,.8,.9),40,'rgba(242,241,234,.8)',12);rodape();}
-function rebx(y,pos,nome,pts,q){if(q<=0)return;X.save();plateCard(70,y,940,170,q,'rgba(80,16,12,.9)');X.globalAlpha=cl(q*2);txt(pos,200,y+88,80,K.ver,{borda:10});txt(nome,330,y+88,60,K.giz,{al:'left',borda:8});txt(pts,960,y+88,60,K.am,{al:'right',borda:8});X.restore();}
+function rebx(y,pos,nome,pts,q){if(q<=0)return;X.save();plateCard(70,y,940,170,q,'rgba(80,16,12,.9)');X.globalAlpha=cl(q*2);txt(pos,200,y+88,80,K.ver,{borda:10});txt(nome,330,y+88,48,K.giz,{al:'left',borda:8});txt(pts,960,y+88,50,K.am,{al:'right',borda:8});X.restore();}
 function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(p(u,0,.05),'JÁ REBAIXADOS',K.ver,170);
 rebx(400,'19º','REMO','32 PTS',p(u,.14,.26));rebx(610,'20º','CHAPECOENSE','24 PTS',p(u,.3,.42));
 const q=p(u,.56,.7);if(q>0){X.save();X.translate(W/2,960);X.scale(back(q),back(q));txt('2',0,0,360,K.am,{borda:24});X.restore();txt('VAGAS NO Z4 EM ABERTO',W/2,1200,66,K.giz,{borda:12});}rodape();}
