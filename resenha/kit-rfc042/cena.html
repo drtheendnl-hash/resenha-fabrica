@@ -13,7 +13,7 @@ const FOTOS=[];
 const ACENTO=[K.am,K.azul,K.verdao,K.am,K.ver,K.verdao];
 const TRANS=['flash','faixa','faixa','glitch','faixa'];
 const LEG=[["Tiro de meta: a bola precisa sair da área antes de alguém tocar nela? Não precisa.", "precisa"], ["Pela regra, a bola entra em jogo assim que é chutada e se move claramente.", "claramente"], ["Por isso o goleiro pode tocar curto para o zagueiro, ali mesmo, dentro da área.", "curto"], ["Os adversários precisam estar fora da área até a bola entrar em jogo.", "fora"], ["Se um rival ainda estava lá e toca na bola antes de outro jogador, o tiro é repetido.", "repetido"], ["Você sabia dessa regra? Comenta.", "sabia"]];
-const Y0=270,CH=700; // cartão do campo: 270..970
+const Y0=270,CH=660; // cartão do campo: 270..930
 const GK=[485,Y0+108], BOLA=[588,Y0+108];
 function goleiro(q){jogador(GK[0],GK[1],K.am,K.noite,'',q,44);}
 function adv(x,y,q,nome){jogador(x,y,K.ver,K.giz,nome||'',q,44);}
@@ -42,7 +42,7 @@ const zag=[360,Y0+280];jogador(zag[0],zag[1],K.azul,K.giz,'ZAGUEIRO',p(u,.0,.1),
 const k=p(u,.3,.55),e=ease(k);
 seta(BOLA[0],BOLA[1],zag[0]+40,zag[1]-30,p(u,.25,.45),K.am,12);
 bola(lerp(BOLA[0],zag[0]+40,e),lerp(BOLA[1],zag[1]-30,e),32,k*7);
-veredito(true,540,1135,p(u,.6,.75),'PODE!');rodape();}
+veredito(true,540,1100,p(u,.6,.75),'PODE!');rodape();}
 
 // c3 — rivais fora da área
 function c3(t,l,u){fundo(t,'rgba(255,200,0,.3)');selo(1,'RIVAIS FORA DA ÁREA',K.am,170);
@@ -59,14 +59,14 @@ campo(1,'ILUSTRAÇÃO DO LANCE',Y0,CH);goleiro(1);
 const k=p(u,.28,.5),e=ease(k),opp=[lerp(700,BOLA[0]+40,e),lerp(Y0+280,BOLA[1]+14,e)];
 adv(opp[0],opp[1],p(u,0,.1));bola(BOLA[0],BOLA[1],32,0);
 seta(700,Y0+280,BOLA[0]+70,BOLA[1]+30,p(u,.2,.4),K.ver,10);
-veredito(false,540,1135,p(u,.55,.7),'REPETE!');rodape();}
+veredito(false,540,1100,p(u,.55,.7),'REPETE!');rodape();}
 
 // c5 — pergunta final
-function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+function c5(t,l,u){if(!fundoFoto('bgq',u,.72))fundo(t,'rgba(0,160,70,.3)');
 texto('VOCÊ',470,p(u,.04,.14),120,K.giz,24);texto('SABIA?',640,p(u,.1,.2),200,K.am,24);
 botao(310,1020,360,130,'SABIA',K.verdao,p(u,.45,.58),.03*Math.sin(t*8));
 botao(770,1020,360,130,'NÃO SABIA',K.ver,p(u,.52,.64),.03*Math.sin(t*8+2));
 texto('COMENTA ↓',1260,p(u,.8,.9),64,K.am,16);rodape();}
 const CENAS=[c0,c1,c2,c3,c4,c5];
-iniciarPecas([]);
+iniciarPecas(['bgq']);
 </script></body></html>
