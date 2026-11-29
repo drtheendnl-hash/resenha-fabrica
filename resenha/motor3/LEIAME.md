@@ -1,0 +1,60 @@
+# Motor Resenha FC v3 (22/11/2026)
+
+Evolução do motor v2 (que vive na branch `resenha/rfc028`). O v2 continua igual; o v3 mora na `main`, em `resenha/motor3/`,
+e é usado pelo workflow **Resenha FC · Short (motor v3)** (`.github/workflows/resenha-v3.yml`).
+
+## O que mudou em relação ao v2
+
+| Área | v2 | v3 |
+|---|---|---|
+| Troca de cena | flash branco de 0,12 s | faixa diagonal na cor do time, flash de luz ou glitch (`TRANS` na cena) + punch-in de 7% |
+| Troca de clipe | corte seco (concat) | transição `xfade` de 0,28 s centrada no corte (deslize, zoom, desfoque, círculo…) |
+| Movimento | zoom in/out | zoom + pan lateral alternados, nitidez, vinheta e cor por time (`grade`: vermelho/verde/azul/neutro) |
+| Impactos | só som | tremor de tela nos impactos (`IMP`, preenchido sozinho pelo `plano`) |
+| Acabamento | — | barra de progresso no topo, grão de filme, legenda com a palavra-chave em caixa amarela |
+| Clipes | lista fixa por nome, sem conferência | busca por cena no Pixabay com filtro de tags (exige contexto de futebol, descarta outro esporte/animação/criança), sem repetir clipe, reserva da biblioteca conferida, **folha `conferencia.jpg`** |
+| Som | mono, efeitos secos | estéreo; ambiente de estádio; whoosh automático em toda troca de cena e de clipe; reverb nos efeitos; sidechain na trilha; `pausa` antes do impacto; efeitos novos (`impacto`, `torcida`, `ooh`, `subida`, `reverso`, `cartao`, `camera`, `coracao`, `apito3`) |
+| Kit | ~270 linhas copiadas a cada vídeo | `monta.py` só com o conteúdo (falas, clipes, efeitos, publicação); o resto está em `kit.py` |
+
+Biblioteca antiga (`work/resenha/videos`): `noite_2` (estante no deserto), `noite_3` (cúpula de prédio), `torcida_3` (mulher no notebook)
+e `gol_1` (crianças) estão **bloqueados** em `kit.py` — não têm a ver com futebol e chegaram a entrar no rfc029.
+
+## Como fazer um Short novo
+
+1. Copie `resenha/kit-rfc030/` para `resenha/kit-<id>/` e troque: `linhas` (uma fala por cena), `clipes` (buscas por cena com
+   vídeo de fundo — as cenas em `VIDSEG` no `cena.html`), `efeitos`, `escudos` (códigos de `resenha/escudos/*_w.png`) e `publicar`.
+2. No `cena.html`: `LEG` (mesmas falas + palavra-chave), uma função por cena, `ACENTO` (cor da transição) e `TRANS` (estilo).
+   Elementos prontos no `base.js`: `selo`, `carimbo`, `faixaNome` (tarja de nome), `relogio` (minuto do lance), `aspas` (citação),
+   `cartao`, `contar`, `emoji`, `legenda`.
+3. Actions → **Resenha FC · Short (motor v3)** → Run workflow com `kit = <id>`.
+4. O vídeo, a prévia e a `conferencia.jpg` saem numa Release e na branch `resenha/<id>` com `resenha/publicar/<id>.json` em
+   `"status": "aguardando"`. **Nada vai ao YouTube** até o Jonatan aprovar e o status virar `"pronto"` (o workflow
+   "Resenha FC — publicar" dessa branch envia).
+
+## Rodar à mão (mesma ordem do workflow)
+
+```
+python main/resenha/kit-<id>/monta.py preparar | assets | narra
+python main/resenha/motor3/prep.py work/resenha/motor3/<id> work/resenha/narracao/<id>
+python main/resenha/kit-<id>/monta.py plano
+python main/resenha/motor3/fundo.py work/resenha/motor3/<id>
+node main/resenha/motor3/render.mjs $PWD/work/resenha/motor3/<id> stills 1.5 6.2   # conferir quadros
+node main/resenha/motor3/render.mjs $PWD/work/resenha/motor3/<id>
+python main/resenha/motor3/mix.py work/resenha/motor3/<id> tensa
+```
+
+Regras que continuam: sem trecho de transmissão (Content ID); foto só do Commons com licença conferida; sem foto de
+jogador/técnico; todo fato com fonte no topo do `monta.py`; aviso de conteúdo sintético na publicação.
+
+## CTA no fim de todo Short (decisão de 23/11/2026)
+
+Todo Short novo feito com `pecas.js` termina sozinho com uma cena de CTA (curtir 👍 / seguir 🔔 / compartilhar 📲,
+selo "é de graça · não precisa de cartão" e, no "seguir", o botão INSCREVER-SE). A fala entra na narração.
+Escreva no kit uma fala ligada ao roteiro, variando o pedido entre os vídeos:
+
+```python
+"cta": {"tipo": "compartilhar", "fala": "Manda pro amigo que jura que gol de lateral vale. É de graça e ajuda o canal."},
+```
+
+`tipo`: `seguir`, `curtir`, `compartilhar` ou `todos`. Sem `cta` no kit entra um texto padrão (alternado pelo id);
+`"cta": False` desliga. Kits com cena própria sem `iniciarPecas` (rfc030, rfc031) não recebem o CTA.
