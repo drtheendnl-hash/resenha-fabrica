@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc042 — motor v3.1: regra do tiro de meta (Regra 16 das Regras do Jogo da IFAB)
+// Fonte: The FA, "Law 16 – The Goal Kick" (Laws of the Game 2026-27, IFAB), conferido em 29/11/2026.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.verdao,K.am,K.ver,K.verdao];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["Tiro de meta: a bola precisa sair da área antes de alguém tocar nela? Não precisa.", "precisa"], ["Pela regra, a bola entra em jogo assim que é chutada e se move claramente.", "claramente"], ["Por isso o goleiro pode tocar curto para o zagueiro, ali mesmo, dentro da área.", "curto"], ["Os adversários precisam estar fora da área até a bola entrar em jogo.", "fora"], ["Se um rival ainda estava lá e toca na bola antes de outro jogador, o tiro é repetido.", "repetido"], ["Você sabia dessa regra? Comenta.", "sabia"]];
+const Y0=270,CH=700; // cartão do campo: 270..970
+const GK=[485,Y0+108], BOLA=[588,Y0+108];
+function goleiro(q){jogador(GK[0],GK[1],K.am,K.noite,'',q,44);}
+function adv(x,y,q,nome){jogador(x,y,K.ver,K.giz,nome||'',q,44);}
+function cena_base(t,tom){fundo(t,tom);}
+
+// c0 — gancho: pergunta na tela no primeiro quadro, resposta no fim
+function c0(t,l,u){fundo(t,'rgba(255,200,0,.35)');selo(1,'REGRA DO JOGO',K.am,170);
+texto('TIRO DE META',520,1,150,K.giz,0);
+texto('A BOLA PRECISA',700,1,86,K.am,0);texto('SAIR DA ÁREA?',810,1,86,K.am,0);
+carimbo('NÃO!',W/2,1130,p(u,.6,.74),K.ver,250,-.06);rodape();}
+
+// c1 — bola em jogo ao ser chutada
+function c1(t,l,u){fundo(t,'rgba(40,110,255,.3)');selo(1,'REGRA 16 · IFAB',K.azul,170);
+campo(p(u,0,.1),'TIRO DE META',Y0,CH);
+goleiro(p(u,.05,.15));
+const k=p(u,.35,.6),e=ease(k),dest=[720,Y0+320];
+seta(BOLA[0],BOLA[1],dest[0],dest[1],p(u,.3,.5),K.am,12);
+bola(lerp(BOLA[0],dest[0],e),lerp(BOLA[1],dest[1],e),32,k*9);
+carimbo('EM JOGO!',480,1100,p(u,.55,.68),K.verdao,150,-.05);
+texto('CHUTOU E A BOLA SE MOVEU',1290,p(u,.7,.82),54,K.giz,12);rodape();}
+
+// c2 — toque curto para o zagueiro dentro da área
+function c2(t,l,u){fundo(t,'rgba(0,160,70,.3)');selo(1,'PODE TOCAR CURTO',K.verdao,170);
+campo(1,'ILUSTRAÇÃO DO LANCE',Y0,CH);
+const zag=[360,Y0+280];jogador(zag[0],zag[1],K.azul,K.giz,'ZAGUEIRO',p(u,.0,.1),44);goleiro(1);
+const k=p(u,.3,.55),e=ease(k);
+seta(BOLA[0],BOLA[1],zag[0]+40,zag[1]-30,p(u,.25,.45),K.am,12);
+bola(lerp(BOLA[0],zag[0]+40,e),lerp(BOLA[1],zag[1]-30,e),32,k*7);
+veredito(true,540,1135,p(u,.6,.75),'PODE!');rodape();}
+
+// c3 — rivais fora da área
+function c3(t,l,u){fundo(t,'rgba(255,200,0,.3)');selo(1,'RIVAIS FORA DA ÁREA',K.am,170);
+campo(1,'ILUSTRAÇÃO DO LANCE',Y0,CH);goleiro(1);bola(BOLA[0],BOLA[1],32,0);
+[[330,Y0+480],[540,Y0+520],[750,Y0+480]].forEach((v,i)=>adv(v[0],v[1],p(u,.1+i*.08,.25+i*.08)));
+const m=p(u,.45,.62);
+if(m>0){X.save();X.globalAlpha=cl(m*2);X.lineWidth=7;X.setLineDash([22,14]);X.strokeStyle=K.am;X.beginPath();X.moveTo(300,Y0+350);X.lineTo(780,Y0+350);X.stroke();X.restore();}
+texto('ATÉ A BOLA ENTRAR EM JOGO',1090,p(u,.55,.7),58,K.giz,12);
+texto('FICAM FORA DA ÁREA',1200,p(u,.62,.78),74,K.am,12);rodape();}
+
+// c4 — rival que ficou na área mexe na bola antes: repete
+function c4(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'SE O RIVAL TOCA ANTES',K.ver,170);
+campo(1,'ILUSTRAÇÃO DO LANCE',Y0,CH);goleiro(1);
+const k=p(u,.28,.5),e=ease(k),opp=[lerp(700,BOLA[0]+40,e),lerp(Y0+280,BOLA[1]+14,e)];
+adv(opp[0],opp[1],p(u,0,.1));bola(BOLA[0],BOLA[1],32,0);
+seta(700,Y0+280,BOLA[0]+70,BOLA[1]+30,p(u,.2,.4),K.ver,10);
+veredito(false,540,1135,p(u,.55,.7),'REPETE!');rodape();}
+
+// c5 — pergunta final
+function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+texto('VOCÊ',470,p(u,.04,.14),120,K.giz,24);texto('SABIA?',640,p(u,.1,.2),200,K.am,24);
+botao(310,1020,360,130,'SABIA',K.verdao,p(u,.45,.58),.03*Math.sin(t*8));
+botao(770,1020,360,130,'NÃO SABIA',K.ver,p(u,.52,.64),.03*Math.sin(t*8+2));
+texto('COMENTA ↓',1260,p(u,.8,.9),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas([]);
+</script></body></html>
