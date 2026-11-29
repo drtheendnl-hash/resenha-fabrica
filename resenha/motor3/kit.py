@@ -129,7 +129,7 @@ def mixkit(cat, p, usados, cred):
             return nome
     return None
 
-def clipes(cfg, p, cred):
+def clipes(cfg, p, cred, kit_dir=None):
     """Para cada cena com vídeo: tenta as buscas do Pixabay; o que faltar sai da biblioteca conferida (nunca dos BLOQUEADOS)."""
     chave = os.environ.get("PIXABAY_API_KEY", "")
     lib = W / "resenha" / "videos"
@@ -141,7 +141,20 @@ def clipes(cfg, p, cred):
     id_lib = {n[:-4]: c.get("pixabay_id") for n, c in cred_lib.items()}
     for cena, info in cfg["clipes"].items():
         nomes = []
-        for k, busca in enumerate(info.get("buscas", [])):
+        # clipes externos escolhidos pelo Jonatan (RISCO ACEITO por ele, ver LEIAME): arquivos em resenha/kit-<id>/externos/
+        for arq in (cfg.get("externos", {}).get(str(cena), []) if kit_dir else []):
+            src = pathlib.Path(kit_dir) / "externos" / arq
+            if not src.exists():
+                print(f"  AVISO: clipe externo não encontrado: {src}"); continue
+            nome = f"ex{len(nomes)}_{cena}"
+            try:
+                run("ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-t", "8", "-vf", "scale=-2:1280", "-an",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", str(p / f"{nome}.mp4"))
+            except Exception as e:  # noqa: BLE001
+                print("  clipe externo falhou", arq, e); continue
+            nomes.append(nome); origem[nome] = "EXTERNO (risco aceito)"
+            cred.append(f"- Clipe externo {nome}: arquivo '{arq}' fornecido pelo canal; uso por conta e risco do Resenha FC (não é de banco licenciado).")
+        for k, busca in enumerate(info.get("buscas", []) if not nomes else []):
             if not chave:
                 break
             try:
@@ -156,7 +169,7 @@ def clipes(cfg, p, cred):
             if (p / f"{nome}.mp4").exists() or baixar(h["videos"]["medium"]["url"], p / f"{nome}.mp4"):
                 usados.add(h["id"]); nomes.append(nome); origem[nome] = f"Pixabay #{h['id']} · busca '{busca['q']}'"
                 cred.append(f"- Clipe {nome}: Pixabay #{h['id']} ({h.get('user')}) {h.get('pageURL')} — Pixabay Content License")
-        for r in info.get("reserva", []):
+        for r in (info.get("reserva", []) if not nomes else []):
             if len(nomes) >= max(2, len(info.get("buscas", []))):
                 break
             if r.startswith("mixkit:"):
@@ -252,7 +265,7 @@ def assets(cfg, kit_dir):
         except Exception as e:  # noqa: BLE001
             print("  foto_banco falhou", nome, e); r = None
         print(f"foto {nome} ({info['q']}):", "ok" if r else "NADA ENCONTRADO (a cena segue sem a foto)")
-    clipes(cfg, p, cred)
+    clipes(cfg, p, cred, kit_dir)
     cred.append("- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.")
     (p / "creditos.md").write_text("\n".join(cred) + "\n", encoding="utf-8")
 
