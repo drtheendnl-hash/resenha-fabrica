@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc039 — motor v3 + pecas.js: Corinthians, Grêmio e Mirassol com 41 pontos
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,3];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.ver,K.azul,K.am,K.verdao];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["Corinthians, Grêmio e Mirassol têm os mesmos quarenta e um pontos na tabela.", "quarenta"], ["O Corinthians é o décimo quinto, o Grêmio o décimo sexto e o Mirassol o décimo sétimo.", "décimo"], ["Chapecoense e Remo já estão rebaixados, então só restam duas vagas no Z4.", "Z4"], ["Hoje, às dezoito e trinta, tem Corinthians contra Grêmio e Mirassol contra Athletico Paranaense.", "Hoje"], ["Faltam só dois jogos para cada um: o de hoje e a rodada final, na quarta.", "dois"], ["Quem escapa dessa? Comenta.", "escapa"]];
+function DUR_(i){return RR[i+1]-RR[i];}
+
+function c0(t,l,u){fundo(t,'rgba(255,65,51,.4)');selo(p(u,0,.04),'BRIGA CONTRA O Z4',K.ver,170);
+texto('TRÊS TIMES',400,p(u,.1,.2),86,K.giz,24);
+escudo('cor',230,690,230,p(u,.2,.3));escudo('gre',540,690,230,p(u,.28,.38));escudo('mir',850,690,230,p(u,.36,.46));
+const q=p(u,.5,.7);if(q>0){X.save();X.translate(W/2,1060);const s=u>.7&&u<.78?1.07:1;X.scale(s,s);txt(String(contar(41,q)),0,0,300,K.am,{borda:22});X.restore();txt('PONTOS CADA UM',W/2,1250,74,K.giz,{borda:12});}
+rodape();}
+function linha(y,pos,cod,nome,q,zona){if(q<=0)return;X.save();plateCard(70,y,940,190,q,zona?'rgba(80,16,12,.9)':'rgba(12,16,19,.84)');X.globalAlpha=cl(q*2);
+txt(pos,190,y+98,84,zona?K.ver:K.am,{borda:10});escudo(cod,400,y+95,130,q,true);txt(nome,520,y+95,54,K.giz,{al:'left',borda:8});txt('41',960,y+95,84,K.am,{al:'right',borda:10});X.restore();}
+function c1(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(p(u,0,.05),'ANTES DA RODADA 37',K.am,170);
+linha(380,'15º','cor','CORINTHIANS',p(u,.14,.24),false);linha(610,'16º','gre','GRÊMIO',p(u,.3,.4),false);linha(840,'17º','mir','MIRASSOL',p(u,.46,.56),true);
+etiqueta('17º JÁ ESTÁ NO Z4',1150,p(u,.66,.76),K.ver,50);texto('MESMOS PONTOS, POSIÇÕES DIFERENTES',1300,p(u,.8,.9),40,'rgba(242,241,234,.8)',12);rodape();}
+function rebx(y,pos,nome,pts,q){if(q<=0)return;X.save();plateCard(70,y,940,170,q,'rgba(80,16,12,.9)');X.globalAlpha=cl(q*2);txt(pos,200,y+88,80,K.ver,{borda:10});txt(nome,330,y+88,60,K.giz,{al:'left',borda:8});txt(pts,960,y+88,60,K.am,{al:'right',borda:8});X.restore();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(p(u,0,.05),'JÁ REBAIXADOS',K.ver,170);
+rebx(400,'19º','REMO','32 PTS',p(u,.14,.26));rebx(610,'20º','CHAPECOENSE','24 PTS',p(u,.3,.42));
+const q=p(u,.56,.7);if(q>0){X.save();X.translate(W/2,960);X.scale(back(q),back(q));txt('2',0,0,360,K.am,{borda:24});X.restore();txt('VAGAS NO Z4 EM ABERTO',W/2,1200,66,K.giz,{borda:12});}rodape();}
+function jogo(y,a,b,na,nb,q){if(q<=0)return;X.save();plateCard(70,y,940,380,q);X.globalAlpha=cl(q*2);escudo(a,260,y+160,170,q,true);escudo(b,820,y+160,170,q,true);txt('X',540,y+160,110,'rgba(242,241,234,.65)',{borda:10});txt(na,260,y+320,40,K.giz,{peso:800,borda:8});txt(nb,820,y+320,40,K.giz,{peso:800,borda:8});X.restore();}
+function c3(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(p(u,0,.05),'HOJE · 18H30',K.azul,170);
+jogo(330,'cor','gre','CORINTHIANS','GRÊMIO',p(u,.12,.26));jogo(760,'mir','cap','MIRASSOL','ATHLETICO-PR',p(u,.44,.58));
+texto('OS DOIS JOGOS NO MESMO HORÁRIO',1250,p(u,.74,.86),44,'rgba(242,241,234,.85)',12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(p(u,0,.05),'RESTAM',K.am,170);
+const q=p(u,.14,.3);if(q>0){X.save();X.translate(W/2,640);X.scale(back(q),back(q));txt('2 JOGOS',0,0,230,K.am,{borda:20});X.restore();}
+etiqueta('HOJE · 18H30',960,p(u,.42,.54),K.azul,56);etiqueta('QUARTA · 02/12 · RODADA FINAL',1110,p(u,.58,.7),K.ver,48);
+texto('PARA CADA UM DOS TRÊS',1300,p(u,.76,.88),52,K.giz,12);rodape();}
+function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+texto('QUEM ESCAPA',420,p(u,.04,.14),100,K.am,24);texto('DESSA?',540,p(u,.1,.2),100,K.giz,24);
+escudo('cor',230,880,200,p(u,.28,.38));escudo('gre',540,880,200,p(u,.34,.44));escudo('mir',850,880,200,p(u,.4,.5));
+botao(540,1160,560,130,'TODOS ESCAPAM?',K.verdao,p(u,.54,.64),.03*Math.sin(t*8));
+texto('COMENTA ↓',1380,p(u,.8,.9),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(['cor','gre','mir','cap']);
+</script></body></html>
