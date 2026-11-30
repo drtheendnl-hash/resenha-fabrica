@@ -136,6 +136,83 @@ def cta_png(l1, l2):
     return im
 
 
+EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+NOITE, VERMELHO, VERDAO, AZUL, GIZ = (12, 16, 19), (255, 65, 51), (11, 138, 75), (47, 107, 255), (242, 241, 234)
+
+
+def _texto_c(d, t, cx, cy, tam, cor, borda=0, larg_max=1000):
+    f = fonte(tam)
+    while d.textlength(t, font=f) > larg_max and tam > 24:
+        tam -= 2; f = fonte(tam)
+    w = d.textlength(t, font=f)
+    d.text((cx - w / 2, cy), t, font=f, fill=cor, stroke_width=borda, stroke_fill=(0, 0, 0))
+
+
+def cartao_camadas(c):
+    """Cena final padrão do canal (igual à cenaCTA do pecas.js): selo, 3 ícones, título, 'é de graça', INSCREVER-SE.
+    Devolve [(imagem RGBA 1080x1920, atraso em s)]. A primeira camada é o fundo opaco."""
+    W, H = CANVAS
+    tipo = c.get("tipo", "seguir"); cam = []
+    # fundo: noite + brilho vermelho + listras diagonais leves
+    bg = Image.new("RGBA", (W, H), NOITE + (255,)); y, x = np.mgrid[0:H, 0:W]
+    r = np.sqrt((x - W / 2) ** 2 + (y - H * .42) ** 2); a = np.clip(1 - r / 1100, 0, 1) ** 1.2 * .42
+    arr = np.array(bg).astype(np.float32)
+    for k, v in enumerate(VERMELHO): arr[..., k] = arr[..., k] * (1 - a) + v * a
+    bg = Image.fromarray(arr.astype(np.uint8)); d = ImageDraw.Draw(bg, "RGBA")
+    for i in range(-H, W + H, 80): d.line([(i, 0), (i - int(H * .6), H)], fill=GIZ + (15,), width=2)
+    _texto_c(d, "@resenhafc", W / 2, H - 100, 34, GIZ + (150,), 3)
+    cam.append((bg, 0.0))
+    # selo
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    f = fonte(54); t = "AJUDA O RESENHA FC"; w = d.textlength(t, font=f) + 4 * len(t) + 90
+    d.rounded_rectangle((W / 2 - w / 2, 170 - 46, W / 2 + w / 2, 170 + 46), 46, fill=VERMELHO)
+    x0 = W / 2 - (d.textlength(t, font=f) + 4 * len(t)) / 2
+    for ch in t: d.text((x0, 170 - 34), ch, font=f, fill=GIZ); x0 += d.textlength(ch, font=f) + 4
+    cam.append((im, .05))
+    # ícones
+    ef = ImageFont.truetype(EMOJI, 109)
+    for i, (k, xc, cor, em, nome) in enumerate((("curtir", 220, AZUL, "👍", "CURTE"), ("seguir", 540, VERMELHO, "🔔", "SEGUE"), ("compartilhar", 860, VERDAO, "📲", "COMPARTILHA"))):
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.ellipse((xc - 105, 560 - 105, xc + 105, 560 + 105), fill=cor)
+        e = Image.new("RGBA", (136, 128), (0, 0, 0, 0)); ImageDraw.Draw(e).text((0, 0), em, font=ef, embedded_color=True)
+        im.alpha_composite(e, (xc - 68, 560 - 64))
+        dest = tipo == "todos" or tipo == k
+        _texto_c(d, nome, xc, 560 + 128, 44, AMARELO if dest else GIZ, 8, 300)
+        cam.append((im, .12 + i * .1))
+    # título
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    _texto_c(d, {"seguir": "SEGUE O CANAL", "curtir": "DEIXA O LIKE", "compartilhar": "MANDA PRO PARÇA", "todos": "CURTE · SEGUE · COMPARTILHA"}[tipo], W / 2, 860, 96, AMARELO, 24, 1000)
+    cam.append((im, .5))
+    # é de graça
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((W / 2 - 380, 1050 - 52, W / 2 + 380, 1050 + 52), 52, fill=VERDAO)
+    _texto_c(d, "É DE GRAÇA · NÃO PRECISA DE CARTÃO", W / 2, 1050 - 24, 38, GIZ, 0, 720)
+    cam.append((im, .8))
+    # botão
+    if tipo in ("seguir", "todos"):
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((W / 2 - 230, 1220 - 62, W / 2 + 230, 1220 + 62), 62, fill=(255, 0, 0))
+        _texto_c(d, "INSCREVER-SE", W / 2, 1220 - 30, 48, (255, 255, 255), 0, 420)
+        cam.append((im, 1.1))
+    # pergunta que convida a comentar
+    if c.get("l1"):
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((50, 1430, 1030, 1660), 34, fill=(10, 14, 12, 215), outline=AMARELO, width=5)
+        _texto_c(d, c["l1"], W / 2, 1462, 62, BRANCO, 0, 920); _texto_c(d, c["l2"], W / 2, 1554, 54, AMARELO, 0, 920)
+        cam.append((im, c.get("atraso_pergunta", 2.4)))
+    return cam
+
+
+def pop(rng=None):
+    n = int(.14 * SR); t = np.arange(n) / SR
+    return (np.sin(2 * np.pi * np.cumsum(900 - 5000 * t) / SR) * np.exp(-t * 30))[:, None] * np.ones((1, 2)) * .5
+
+
+def ding():
+    n = int(.6 * SR); t = np.arange(n) / SR
+    return ((np.sin(2 * np.pi * 1320 * t) + .4 * np.sin(2 * np.pi * 2640 * t)) * np.exp(-t * 7))[:, None] * np.ones((1, 2)) * .35
+
+
 # ------------------------------------------------------------------ áudio
 def para_wav(src, dst):
     run("ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-ac", "2", "-ar", str(SR), "-c:a", "pcm_s16le", str(dst))
@@ -184,9 +261,14 @@ def misturar(cfg, total, p, baixados):
         x = {"torcida": torcida, "pancada": pancada}[e["tipo"]]()
         i = int(e["t"] * SR); mix[i:i + len(x)] += x[: len(mix) - i] * e.get("g", 1.0)
     c = cfg["cta"]
-    tts(c["fala"], p / "_cta.mp3")
-    x = para_wav(p / "_cta.mp3", p / "_cta.wav"); i = int(c["t"] * SR)
+    if not (p / "_cta.mp3").exists():
+        tts(c["fala"], p / "_cta.mp3")
+    x = para_wav(p / "_cta.mp3", p / "_cta.wav"); i = int((c["t"] + (.1 if c.get("cartao") else 0)) * SR)
     mix[i:i + len(x)] += x[: len(mix) - i] * 1.15
+    if c.get("cartao"):
+        for dt, fn, g, pan in ((.06, pop, 1, 0), (.3, pop, 1, -.3), (.5, pop, 1, .3), (.7, ding, 1, 0)):
+            y = fn() * g; j = int((c["t"] + dt) * SR); L, R = 1 - max(0, pan), 1 + min(0, pan)
+            y = y * np.array([L, R], np.float32); mix[j:j + len(y)] += y[: len(mix) - j]
     mix = np.tanh(mix * .9)
     wav = p / "mix.wav"
     with wave.open(str(wav), "wb") as w:
@@ -241,9 +323,14 @@ def montar(cfg, kit_dir, p):
         f = p / f"placar{k}.png"; placar_png(esc["esq"], esc["dir"], txt).save(f); ims.append((f, 0, 80, t, fim))
     for k, (ini, fim, txt, tam, y) in enumerate(cfg["legendas"]):
         f = p / f"leg{k}.png"; im = texto_png(txt, tam); im.save(f); ims.append((f, 50, int(y - im.height / 2), ini, fim))
-    c = cfg["cta"]
-    f = p / "cta.png"; cta_png(c["l1"], c["l2"]).save(f); ims.append((f, 50, 1612, c["t"], 999))
+    c = cfg["cta"]; cdur = 0.0
     f = p / "marca.png"; texto_png(cfg["marca"], 34, (255, 255, 255, 150), 3, 700).save(f); ims.append((f, 190, 1860, 0, 999))
+    if c.get("cartao"):   # cena final padrão do canal; a duração acompanha a fala
+        tts(c["fala"], p / "_cta.mp3"); cdur = max(dur(p / "_cta.mp3") + .9, c.get("dur_min", 4.0))
+        for k, (im, atraso) in enumerate(cartao_camadas(c)):
+            f = p / f"cartao{k}.png"; im.save(f); ims.append((f, 0, 0, c["t"] + atraso, 999))
+    else:
+        f = p / "cta.png"; cta_png(c["l1"], c["l2"]).save(f); ims.append((f, 50, 1612, c["t"], 999))
 
     # segmentos da fonte
     partes, total = [], 0.0
@@ -261,6 +348,9 @@ def montar(cfg, kit_dir, p):
             fator = s["saida"] / d
             fg.append(f"[0:v]trim=start={ini:.3f}:duration={d:.3f},setpts=(PTS-STARTPTS)*{fator:.5f},fps=30,{cam}[s{i}]")
         partes.append(f"[s{i}]"); total += s["saida"]
+    if cdur:   # trecho do cartão: o fundo do cartão cobre tudo; aqui só garante vídeo até o fim
+        fg.append(f"color=c=0x0C1013:s={BANDA_W}x{BANDA_H}:r=30:d={cdur:.3f},format=yuv420p,setsar=1[cartao]")
+        partes.append("[cartao]"); total += cdur
     fg.append("".join(partes) + f"concat=n={len(partes)}:v=1:a=0[corpo]")
     fg.append("[corpo]split[c1][c2]")
     fg.append(f"[c2]scale={CANVAS[0]}:{CANVAS[1]}:force_original_aspect_ratio=increase,crop={CANVAS[0]}:{CANVAS[1]},gblur=sigma=38,eq=brightness=-0.22[fundo]")
