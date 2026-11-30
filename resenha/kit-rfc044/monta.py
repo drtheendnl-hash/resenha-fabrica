@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+"""Short rfc044 — meme do gol do tetra: Ramón Sosa, Palmeiras 1 x 0 Estudiantes (rascunho de 30/11/2026).
+Fontes (conferidas em 30/11/2026):
+  - CONMEBOL (gol.conmebol.com): Palmeiras 1 x 0 Estudiantes, gol de Ramón Sosa no 2º tempo, Estádio Centenário (Montevidéu), 28/11/2026.
+  - Gazeta Esportiva: mesmo placar, gol de Sosa, quarto título da Libertadores (1999, 2020, 2021 e 2026).
+  Observação do revisor: as fontes divergem no minuto do gol (7' e 6' do 2º tempo); o vídeo e a descrição não citam minuto.
+Material do Jonatan (Drive): lance (35 MB, 60 s) e trilha de meme "Esse dia foi LOUCO! pt18" (mp3). Risco aceito por ele em 30/11/2026.
+Estilo: resenha/estilo-meme.md. Motor: resenha/motor3/meme.py. Uso (workflow resenha-meme.yml): python main/resenha/kit-rfc044/monta.py <meme|pacote>
+"""
+import json, pathlib, sys
+
+AQUI = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "motor3"))
+import kit  # noqa: E402
+
+CFG = json.loads(r'''{"id": "rfc044", "quando": "agora", "meme": {"id": "rfc044", "video": "GOL | PALMEIRAS X ESTUDIANTES", "audio": {"arq": "Esse dia foi LOUCO! 😳 pt18 #palmeiras #flamengo #engraçado #futebol (1).mp3", "ate": 15.4, "fade": 0.3, "ganho": 1.0}, "marca": "@resenhafc", "placar": {"esq": "pal", "dir": "est", "wiki": {"est": "Estudiantes de La Plata"}, "estados": [[0, "0 x 0"], [12.0, "1 x 0"]]}, "segmentos": [{"ini": 0.0, "dur": 10.7, "saida": 12.0, "pan": [[0, 0.45], [4.5, 0.42], [6.7, 0.34], [9.0, 0.32], [12.0, 0.38]]}, {"ini": 10.95, "dur": 0.8, "saida": 0.8, "pan": [[0, 0.5], [0.8, 0.5]]}, {"ini": 53.0, "dur": 1.3, "saida": 1.3, "pan": [[0, 0.55], [1.3, 0.6]]}, {"ini": 16.0, "dur": 5.0, "saida": 5.6, "pan": [[0, 0.55], [5.6, 0.5]]}], "legendas": [[1.55, 2.35, "PEGA AÍ!", 110, 1180], [3.5, 4.0, "mim", 96, 1180], [4.0, 4.5, "DÊ!", 128, 1180], [4.5, 5.2, "QUERO NÃO!", 120, 1180], [5.74, 6.4, "fica aí", 100, 1180], [6.4, 7.2, "na minha costa", 100, 1180], [7.2, 7.72, "DIRETO!", 128, 1180], [7.72, 8.22, "como é, amigo?", 96, 1180], [8.24, 8.64, "você é um", 100, 1180], [8.64, 9.4, "ROBÃO!", 140, 1180], [12.0, 12.8, "GOOOL!", 190, 1230], [13.0, 14.1, "EU TENTEI!", 140, 1180]], "sfx": [{"tipo": "pancada", "t": 12.0, "g": 0.9}, {"tipo": "torcida", "t": 12.1, "g": 1.0}], "cta": {"t": 15.7, "fala": "Que nota você dá pro gol do Sosa? Comenta aí e segue o Resenha FC.", "l1": "Que nota pro gol do Sosa?", "l2": "Comenta de 0 a 10 e segue o Resenha FC"}, "previa": [1.0, 6.0, 11.0, 12.1, 12.5, 13.5, 15.0, 18.0]}, "publicar": {"titulo": "O gol do tetra, versão resenha 😂 Palmeiras 1x0 Estudiantes #palmeiras", "descricao": "Palmeiras 1 a 0 no Estudiantes, gol de Ramón Sosa no segundo tempo da final da Libertadores, em Montevidéu (28/11/2026): o quarto título do Verdão (1999, 2020, 2021 e 2026).\n\nVídeo de humor: a fala é uma trilha de meme, não é do jogo e não é de nenhum jogador.\n\nQue nota você dá pro gol do Sosa? Comenta de 0 a 10 👇\n\nFontes: CONMEBOL e Gazeta Esportiva (28/11/2026).\nLance de transmissão e trilha de meme usados por conta e risco do canal; voz do final e gráficos com apoio de IA; escudos para fins informativos.", "tags": ["palmeiras", "libertadores", "estudiantes", "sosa", "tetra", "meme", "verdão", "resenha fc"], "comentario": "Que nota você dá pro gol do Sosa, de 0 a 10? Comenta 👇"}}''')
+
+if __name__ == "__main__":
+    et = sys.argv[1]
+    if et == "meme":
+        import meme
+        meme.montar(CFG["meme"], AQUI, kit.pasta(CFG))
+    elif et == "pacote":
+        kit.pacote(CFG)
+    else:
+        sys.exit("etapa: meme | pacote")

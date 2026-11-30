@@ -1,0 +1,80 @@
+name: Resenha FC · Short meme de lance (meme.py)
+# Só manual. Monta o Short rfc044-style: lance + áudio de meme + placar que muda no gol, tudo vindo da pasta do Drive.
+# Guarda na branch resenha/<id> com status "aguardando" e numa Release. NADA vai ao YouTube sem o status virar "pronto".
+on:
+  workflow_dispatch:
+    inputs:
+      kit:
+        description: "Id do kit (pasta resenha/kit-<id> com CFG[meme])"
+        required: true
+        default: rfc044
+      base:
+        description: "Branch com escudos e a esteira de publicação"
+        required: true
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resenha-meme-${{ inputs.kit }}
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KIT: ${{ inputs.kit }}
+      P: work/resenha/motor3/${{ inputs.kit }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.base }}
+          path: work
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar ferramentas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter > /dev/null
+          pip install -q edge-tts numpy scipy Pillow google-auth requests
+      - name: Montar o Short (lance + áudio do Drive)
+        env:
+          DRIVE_SA_JSON: ${{ secrets.DRIVE_SA_JSON }}
+          DRIVE_PASTA_ID: ${{ secrets.DRIVE_PASTA_ID }}
+        run: |
+          mkdir -p $P
+          python main/resenha/kit-$KIT/monta.py meme
+          python main/resenha/kit-$KIT/monta.py pacote
+      - name: Guardar na branch resenha/<id> (status aguardando, sem publicar)
+        run: |
+          cd work
+          git checkout -b "resenha/$KIT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p resenha/publicar
+          cp "resenha/motor3/$KIT/final.mp4" "resenha/publicar/$KIT.mp4"
+          cp "resenha/motor3/$KIT/previa.jpg" "resenha/publicar/$KIT-previa.jpg"
+          cp "resenha/motor3/$KIT/creditos.md" "resenha/publicar/$KIT-creditos.md"
+          [ -f "resenha/motor3/$KIT/conferencia.jpg" ] && cp "resenha/motor3/$KIT/conferencia.jpg" "resenha/publicar/$KIT-conferencia.jpg"
+          git add -f resenha/publicar/$KIT.mp4 resenha/publicar/$KIT-previa.jpg resenha/publicar/$KIT-creditos.md resenha/publicar/$KIT.json
+          [ -f "resenha/publicar/$KIT-conferencia.jpg" ] && git add -f "resenha/publicar/$KIT-conferencia.jpg"
+          git commit -m "Resenha FC: Short $KIT (motor v3) aguardando aprovação [skip ci]" || echo "nada novo"
+          git push --force origin "HEAD:resenha/$KIT"
+      - name: Entregar na Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="short-$KIT-${{ github.run_number }}"
+          extra=""; [ -f "$P/conferencia.jpg" ] && extra="$P/conferencia.jpg#$KIT-conferencia.jpg"
+          gh release create "$tag" --repo "${{ github.repository }}" --target "${{ github.sha }}" --prerelease \
+            --title "Short $KIT · motor v3 (para aprovação)" \
+            --notes "Não foi enviado ao YouTube. Para publicar: status \"pronto\" em resenha/publicar/$KIT.json na branch resenha/$KIT." \
+            "$P/final.mp4#$KIT.mp4" "$P/previa.jpg#$KIT-previa.jpg" "$P/creditos.md" $extra
+          echo "### Short pronto: ${{ github.server_url }}/${{ github.repository }}/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
