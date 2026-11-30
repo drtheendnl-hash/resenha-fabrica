@@ -1,117 +1,883 @@
 {
- "gerado_em": "2026-11-30T22:00:59+00:00",
- "nivel": "rss",
+ "gerado_em": "2026-11-30T22:02:37+00:00",
+ "nivel": "analytics",
  "canal": {
-  "id": "UClDwf_FdHU0G3lKan-9rZsA"
+  "titulo": "Resenha FC",
+  "inscritos": "49",
+  "views_total": "41902",
+  "videos": "45"
  },
- "avisos": [
-  "credencial: ModuleNotFoundError: No module named 'google.oauth2'"
- ],
+ "avisos": [],
  "videos": {
   "gaMAXYggI6E": {
    "titulo": "O GOLEIRO que fez 131 GOLS 🧤⚽🤯 #rogerioceni #curiosidades #shorts",
-   "publicado": "2026-11-30T15:00:22+00:00",
-   "views_total": 172,
+   "publicado": "2026-11-30T15:00:22Z",
+   "privacidade": "public",
+   "duracao": "PT24S",
+   "views_total": 173,
    "likes_total": 2,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "CIY5s8P0LCE": {
    "titulo": "Palmeiras campeão da Libertadores e a semana não acabou 🏆 #palmeiras #shorts",
-   "publicado": "2026-11-30T10:24:23+00:00",
+   "publicado": "2026-11-30T10:24:23Z",
+   "privacidade": "public",
+   "duracao": "PT36S",
    "views_total": 1258,
    "likes_total": 44,
-   "fonte": "rss"
+   "comentarios_total": 3,
+   "fonte": "data_api"
   },
   "ZZk0vyzki9E": {
    "titulo": "Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileirao #shorts",
-   "publicado": "2026-11-29T20:14:58+00:00",
+   "publicado": "2026-11-29T20:14:58Z",
+   "privacidade": "public",
+   "duracao": "PT57S",
    "views_total": 1181,
    "likes_total": 30,
-   "fonte": "rss"
+   "comentarios_total": 8,
+   "fonte": "data_api"
   },
   "l6egsmQcDj8": {
    "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts",
-   "publicado": "2026-11-29T12:30:36+00:00",
+   "publicado": "2026-11-29T12:30:36Z",
+   "privacidade": "public",
+   "duracao": "PT19S",
    "views_total": 813,
    "likes_total": 7,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "ph7xnLZqCnQ": {
    "titulo": "PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #shorts",
-   "publicado": "2026-11-28T22:50:38+00:00",
+   "publicado": "2026-11-28T22:50:38Z",
+   "privacidade": "public",
+   "duracao": "PT37S",
    "views_total": 1120,
    "likes_total": 21,
-   "fonte": "rss"
+   "comentarios_total": 2,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1018,
+    "estimatedMinutesWatched": 210,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 58.70000000000001,
+    "subscribersGained": 3,
+    "likes": 19,
+    "comments": 2,
+    "shares": 0
+   }
   },
   "yUG_6xtitl4": {
    "titulo": "Por que a bola é PRETA E BRANCA? 📺⚽ Culpa da TV! #curiosidades #futebol #shorts",
-   "publicado": "2026-11-28T14:50:11+00:00",
+   "publicado": "2026-11-28T14:50:11Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
    "views_total": 1008,
    "likes_total": 12,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 981,
+    "estimatedMinutesWatched": 131,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 56.60000000000001,
+    "subscribersGained": 3,
+    "likes": 12,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "FTxyXyrt3Jo": {
    "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts",
-   "publicado": "2026-11-27T22:07:21+00:00",
+   "publicado": "2026-11-27T22:07:21Z",
+   "privacidade": "public",
+   "duracao": "PT37S",
    "views_total": 973,
    "likes_total": 19,
-   "fonte": "rss"
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 909,
+    "estimatedMinutesWatched": 161,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 52.76,
+    "subscribersGained": 1,
+    "likes": 18,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "1_kE97mbdXE": {
    "titulo": "Tipos de GOLEIRO na pelada 🧤😂 Qual é o seu? #pelada #futebol #shorts",
-   "publicado": "2026-11-27T14:30:07+00:00",
+   "publicado": "2026-11-27T14:30:07Z",
+   "privacidade": "public",
+   "duracao": "PT20S",
    "views_total": 888,
    "likes_total": 5,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 869,
+    "estimatedMinutesWatched": 70,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 71.81,
+    "subscribersGained": 1,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "R281iO3Ad4Y": {
    "titulo": "Por que se chama GOL OLÍMPICO? 🤯⚽ A história de 1924 #curiosidades #futebol #shorts",
-   "publicado": "2026-11-26T21:00:22+00:00",
+   "publicado": "2026-11-26T21:00:22Z",
+   "privacidade": "public",
+   "duracao": "PT26S",
    "views_total": 309,
    "likes_total": 4,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 309,
+    "estimatedMinutesWatched": 29,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 66.22,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "RjvsgElfwYA": {
    "titulo": "FALTAM 2 RODADAS: quem cai? Inter, Mirassol, Grêmio ou Timão 😱 #shorts",
-   "publicado": "2026-11-26T14:30:38+00:00",
+   "publicado": "2026-11-26T14:30:38Z",
+   "privacidade": "public",
+   "duracao": "PT42S",
    "views_total": 1002,
    "likes_total": 9,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 994,
+    "estimatedMinutesWatched": 247,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 67.91,
+    "subscribersGained": 0,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "4EkMwStS2GQ": {
    "titulo": "Gol DIRETO de lateral vale? NÃO! 🚫⚽ #regras #arbitragem #shorts",
-   "publicado": "2026-11-25T14:24:14+00:00",
+   "publicado": "2026-11-25T14:24:14Z",
+   "privacidade": "public",
+   "duracao": "PT27S",
    "views_total": 367,
    "likes_total": 5,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 366,
+    "estimatedMinutesWatched": 43,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 73.59,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "x0l8fzUgi08": {
    "titulo": "TIRARAM O TÍTULO… E DEVOLVERAM! 🏆 Senegal x Marrocos + Champions pegando fogo #shorts",
-   "publicado": "2026-11-24T22:00:35+00:00",
+   "publicado": "2026-11-24T22:00:35Z",
+   "privacidade": "public",
+   "duracao": "PT42S",
    "views_total": 984,
    "likes_total": 16,
-   "fonte": "rss"
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 984,
+    "estimatedMinutesWatched": 214,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 58.71999999999999,
+    "subscribersGained": 4,
+    "likes": 16,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "Buvkteecfl4": {
    "titulo": "Enrolou no lateral? 5 SEGUNDOS e a bola é do adversário ⏱️ #regras #arbitragem #shorts",
-   "publicado": "2026-11-24T15:27:30+00:00",
+   "publicado": "2026-11-24T15:27:30Z",
+   "privacidade": "public",
+   "duracao": "PT30S",
    "views_total": 655,
    "likes_total": 4,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 650,
+    "estimatedMinutesWatched": 50,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 58.21999999999999,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "jVJesBzoS48": {
    "titulo": "FIM DE SEMANA INSANO: Fla campeão, Remo rebaixado, virada do Barça e goleada no United ⚽ #shorts",
-   "publicado": "2026-11-23T21:30:05+00:00",
+   "publicado": "2026-11-23T21:30:05Z",
+   "privacidade": "public",
+   "duracao": "PT44S",
    "views_total": 993,
    "likes_total": 6,
-   "fonte": "rss"
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 992,
+    "estimatedMinutesWatched": 590,
+    "averageViewDuration": 56,
+    "averageViewPercentage": 128.46,
+    "subscribersGained": 0,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "VKf8C3J2yLc": {
    "titulo": "Tirou a camisa no gol? AMARELO 🟨👕 #regras #arbitragem",
-   "publicado": "2026-11-23T15:14:17+00:00",
+   "publicado": "2026-11-23T15:14:17Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
    "views_total": 1221,
    "likes_total": 21,
-   "fonte": "rss"
+   "comentarios_total": 3,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1215,
+    "estimatedMinutesWatched": 238,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 73.11,
+    "subscribersGained": 1,
+    "likes": 21,
+    "comments": 3,
+    "shares": 0
+   }
+  },
+  "0USrwxNe-MI": {
+   "titulo": "Quarta decide tudo: quem escapa do Z4? 😬 #brasileirao #shorts",
+   "publicado": "2026-11-30T10:25:09Z",
+   "privacidade": "private",
+   "duracao": "PT32S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "UWfqEGi9hXg": {
+   "titulo": "ESTREIA PESADELO! Pochettino leva 4 do Liverpool e o United segue no Z3 😱 #shorts",
+   "publicado": "2026-11-23T00:56:27Z",
+   "privacidade": "public",
+   "duracao": "PT40S",
+   "views_total": 294,
+   "likes_total": 2,
+   "comentarios_total": 2,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 294,
+    "estimatedMinutesWatched": 19,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 56.08,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "TWugV-tEecQ": {
+   "titulo": "Goleiro pode adiantar no pênalti? 🧤👣 #pênalti #var #arbitragem",
+   "publicado": "2026-11-22T17:50:24Z",
+   "privacidade": "public",
+   "duracao": "PT28S",
+   "views_total": 1324,
+   "likes_total": 17,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1320,
+    "estimatedMinutesWatched": 246,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 68.71,
+    "subscribersGained": 3,
+    "likes": 17,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "VWYhofuLAYo": {
+   "titulo": "Flamengo campeão, Boca campeão e agora a final do Palmeiras na Libertadores",
+   "publicado": "2026-11-22T10:37:20Z",
+   "privacidade": "public",
+   "duracao": "PT6M12S",
+   "views_total": 82,
+   "likes_total": 4,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 82,
+    "estimatedMinutesWatched": 61,
+    "averageViewDuration": 61,
+    "averageViewPercentage": 16.49,
+    "subscribersGained": 2,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "UpXndCRtnWg": {
+   "titulo": "FLAMENGO CAMPEÃO BRASILEIRO! Palmeiras 1x1 e título com 2 rodadas de sobra 🏆 #shorts",
+   "publicado": "2026-11-21T22:17:28Z",
+   "privacidade": "public",
+   "duracao": "PT35S",
+   "views_total": 10,
+   "likes_total": 1,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 10,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 68.04,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "TZqV1VIFjLk": {
+   "titulo": "A camisa 10 do Pelé foi POR ACASO 🤯⚽ #pelé #curiosidades",
+   "publicado": "2026-11-21T17:50:03Z",
+   "privacidade": "public",
+   "duracao": "PT30S",
+   "views_total": 1241,
+   "likes_total": 17,
+   "comentarios_total": 2,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1240,
+    "estimatedMinutesWatched": 203,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 62.36999999999999,
+    "subscribersGained": 2,
+    "likes": 17,
+    "comments": 2,
+    "shares": 0
+   }
+  },
+  "zcuquQR_kNg": {
+   "titulo": "A SEMANA MAIS LOUCA DO PALMEIRAS: Flamengo hoje e final da Libertadores 🏆 #shorts",
+   "publicado": "2026-11-21T15:17:15Z",
+   "privacidade": "public",
+   "duracao": "PT40S",
+   "views_total": 1357,
+   "likes_total": 13,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1357,
+    "estimatedMinutesWatched": 423,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 86.93,
+    "subscribersGained": 5,
+    "likes": 13,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "DDXryeGqhyk": {
+   "titulo": "SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts",
+   "publicado": "2026-11-21T00:21:59Z",
+   "privacidade": "public",
+   "duracao": "PT35S",
+   "views_total": 2097,
+   "likes_total": 27,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 2097,
+    "estimatedMinutesWatched": 561,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 85.19,
+    "subscribersGained": 2,
+    "likes": 27,
+    "comments": 1,
+    "shares": 1
+   }
+  },
+  "HZSdLJlROS8": {
+   "titulo": "O que o torcedor diz x o que ele quer dizer 😂 #futebol #resenha",
+   "publicado": "2026-11-20T17:50:33Z",
+   "privacidade": "public",
+   "duracao": "PT35S",
+   "views_total": 1211,
+   "likes_total": 18,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1212,
+    "estimatedMinutesWatched": 281,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 70.52,
+    "subscribersGained": 1,
+    "likes": 18,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "YCKKVwNQgfk": {
+   "titulo": "INTER NO Z4! A rodada que mexeu no rebaixamento 😱 #shorts",
+   "publicado": "2026-11-20T02:49:37Z",
+   "privacidade": "public",
+   "duracao": "PT40S",
+   "views_total": 1129,
+   "likes_total": 15,
+   "comentarios_total": 5,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1129,
+    "estimatedMinutesWatched": 283,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 73.9,
+    "subscribersGained": 1,
+    "likes": 15,
+    "comments": 2,
+    "shares": 0
+   }
+  },
+  "4zVt8DUtoW0": {
+   "titulo": "A Europa volta e tem BRASILEIRO em todo jogo grande 🇧🇷⚽ #shorts",
+   "publicado": "2026-11-19T22:30:13Z",
+   "privacidade": "public",
+   "duracao": "PT38S",
+   "views_total": 1056,
+   "likes_total": 18,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1056,
+    "estimatedMinutesWatched": 160,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 48.87,
+    "subscribersGained": 2,
+    "likes": 18,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "l7s_3qMiucw": {
+   "titulo": "Palmeiras APAGOU e o Flamengo pode ser campeão NA CASA DELE 😱 #palmeiras #flamengo",
+   "publicado": "2026-11-19T16:24:35Z",
+   "privacidade": "public",
+   "duracao": "PT41S",
+   "views_total": 1362,
+   "likes_total": 14,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1362,
+    "estimatedMinutesWatched": 298,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 50.41,
+    "subscribersGained": 3,
+    "likes": 14,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "XdZYJK15GmI": {
+   "titulo": "Os 5 MAIORES MICOS da semana no futebol 🤡 O #1 é inacreditável #futebol #resenha",
+   "publicado": "2026-11-18T22:30:21Z",
+   "privacidade": "public",
+   "duracao": "PT35S",
+   "views_total": 1368,
+   "likes_total": 18,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1368,
+    "estimatedMinutesWatched": 331,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 75.21,
+    "subscribersGained": 4,
+    "likes": 18,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "ctIZ5EFUzxM": {
+   "titulo": "Por que a vitória vale 3 pontos? 🤔⚽ #curiosidades #futebol",
+   "publicado": "2026-11-18T17:50:09Z",
+   "privacidade": "public",
+   "duracao": "PT34S",
+   "views_total": 1110,
+   "likes_total": 15,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1106,
+    "estimatedMinutesWatched": 185,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 67.42,
+    "subscribersGained": 3,
+    "likes": 15,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "auVfCpWJ7cA": {
+   "titulo": "Vini fez 3 em 21 MINUTOS 🔥 Brasil 7x0 Singapura #vinijr #seleção",
+   "publicado": "2026-11-18T14:30:23Z",
+   "privacidade": "public",
+   "duracao": "PT34S",
+   "views_total": 1151,
+   "likes_total": 11,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1151,
+    "estimatedMinutesWatched": 266,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 62.83,
+    "subscribersGained": 0,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "7Y0FKKsqFQU": {
+   "titulo": "Palmeiras a 6 jogos de algo que NINGUÉM fez 🏆🏆🏆 #palmeiras #libertadores",
+   "publicado": "2026-11-18T00:08:46Z",
+   "privacidade": "public",
+   "duracao": "PT46S",
+   "views_total": 1010,
+   "likes_total": 8,
+   "comentarios_total": 3,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1010,
+    "estimatedMinutesWatched": 402,
+    "averageViewDuration": 49,
+    "averageViewPercentage": 107.01,
+    "subscribersGained": 0,
+    "likes": 8,
+    "comments": 2,
+    "shares": 1
+   }
+  },
+  "T7WIaQVrltE": {
+   "titulo": "Goleiro segurou 8 segundos? ESCANTEIO 🧤⚽ #regras #arbitragem",
+   "publicado": "2026-11-17T17:50:16Z",
+   "privacidade": "public",
+   "duracao": "PT30S",
+   "views_total": 903,
+   "likes_total": 8,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 903,
+    "estimatedMinutesWatched": 117,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 53.74,
+    "subscribersGained": 0,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "NGKQV57HYP8": {
+   "titulo": "Tipos de jogador na pelada 😂⚽ Qual é você? #pelada #futebol #resenha",
+   "publicado": "2026-11-16T17:50:39Z",
+   "privacidade": "public",
+   "duracao": "PT38S",
+   "views_total": 1077,
+   "likes_total": 15,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1072,
+    "estimatedMinutesWatched": 349,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 79.79,
+    "subscribersGained": 1,
+    "likes": 15,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "2lAWH35Kgno": {
+   "titulo": "CR7 saiu e Portugal levou 4 😳 As 4 polêmicas da semana #cr7 #neymar",
+   "publicado": "2026-11-16T00:11:02Z",
+   "privacidade": "public",
+   "duracao": "PT51S",
+   "views_total": 1494,
+   "likes_total": 22,
+   "comentarios_total": 3,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1494,
+    "estimatedMinutesWatched": 513,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 72.13,
+    "subscribersGained": 3,
+    "likes": 22,
+    "comments": 3,
+    "shares": 0
+   }
+  },
+  "rncBdQKdAUk": {
+   "titulo": "POV: você fazendo conta do rebaixamento 🧮😰 #futebol #resenha #brasileirão",
+   "publicado": "2026-11-15T17:50:37Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
+   "views_total": 1116,
+   "likes_total": 14,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1114,
+    "estimatedMinutesWatched": 154,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 61.47,
+    "subscribersGained": 1,
+    "likes": 14,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "01BTRQlBsVM": {
+   "titulo": "Seu braço NUNCA está impedido 🚩 #impedimento #var #arbitragem",
+   "publicado": "2026-11-14T17:50:00Z",
+   "privacidade": "public",
+   "duracao": "PT31S",
+   "views_total": 411,
+   "likes_total": 3,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 411,
+    "estimatedMinutesWatched": 55,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 57.22999999999999,
+    "subscribersGained": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "fVr_0DN3kpg": {
+   "titulo": "O que a 34ª rodada mudou no Brasileirão ⚽📊 #brasileirão #flamengo #corinthians",
+   "publicado": "2026-11-14T14:30:03Z",
+   "privacidade": "public",
+   "duracao": "PT31S",
+   "views_total": 227,
+   "likes_total": 2,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 227,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 54.67999999999999,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "Fz61bUZ-RR4": {
+   "titulo": "FOI FALTA? Japão 3x2 Brasil e Ancelotti EXPULSO 🟥 #seleção #ancelotti",
+   "publicado": "2026-11-14T14:08:53Z",
+   "privacidade": "public",
+   "duracao": "PT52S",
+   "views_total": 1645,
+   "likes_total": 21,
+   "comentarios_total": 3,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1645,
+    "estimatedMinutesWatched": 526,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 52.849999999999994,
+    "subscribersGained": 3,
+    "likes": 21,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "524xyH9YC74": {
+   "titulo": "Os 3 jogos do fim de semana ⚽📅 #seleção #vasco #brasileirão",
+   "publicado": "2026-11-14T00:26:37Z",
+   "privacidade": "public",
+   "duracao": "PT47S",
+   "views_total": 1070,
+   "likes_total": 15,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1070,
+    "estimatedMinutesWatched": 425,
+    "averageViewDuration": 49,
+    "averageViewPercentage": 104.81,
+    "subscribersGained": 4,
+    "likes": 15,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "hBM6kf-ECBw": {
+   "titulo": "Carlos Miguel pegou 2 e o Palmeiras tá na FINAL 🧤🏆 #palmeiras #copadobrasil",
+   "publicado": "2026-11-13T22:30:31Z",
+   "privacidade": "public",
+   "duracao": "PT36S",
+   "views_total": 942,
+   "likes_total": 7,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 942,
+    "estimatedMinutesWatched": 38,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 45.91,
+    "subscribersGained": 0,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "OJON7Um_UIs": {
+   "titulo": "Tipos de torcedor na reta final 😂 Qual é você? #futebol #resenha",
+   "publicado": "2026-11-13T17:50:30Z",
+   "privacidade": "public",
+   "duracao": "PT39S",
+   "views_total": 778,
+   "likes_total": 11,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 778,
+    "estimatedMinutesWatched": 114,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 66.77,
+    "subscribersGained": 1,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "ufTMEc6yX2o": {
+   "titulo": "5 times em 3 pontos: a briga contra o Z4 🔥 #corinthians #grêmio #brasileirão",
+   "publicado": "2026-11-12T17:50:05Z",
+   "privacidade": "public",
+   "duracao": "PT28S",
+   "views_total": 1230,
+   "likes_total": 14,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1230,
+    "estimatedMinutesWatched": 158,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 72.85,
+    "subscribersGained": 1,
+    "likes": 14,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "SUwArx4-Oqg": {
+   "titulo": "Palmeiras x Vasco: as 2 polêmicas da semifinal 🟥✋ #palmeiras #vasco #copadobrasil",
+   "publicado": "2026-11-12T10:51:26Z",
+   "privacidade": "public",
+   "duracao": "PT44S",
+   "views_total": 367,
+   "likes_total": 13,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 367,
+    "estimatedMinutesWatched": 62,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 59.4,
+    "subscribersGained": 0,
+    "likes": 13,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "T7ogh-q2Yzk": {
+   "titulo": "Bateu na mão é pênalti? NÃO necessariamente ✋⚽ #arbitragem #var",
+   "publicado": "2026-11-11T17:50:13Z",
+   "privacidade": "public",
+   "duracao": "PT36S",
+   "views_total": 1228,
+   "likes_total": 26,
+   "comentarios_total": 2,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1228,
+    "estimatedMinutesWatched": 240,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 60.57,
+    "subscribersGained": 1,
+    "likes": 26,
+    "comments": 2,
+    "shares": 2
+   }
+  },
+  "njRWs0uv7WA": {
+   "titulo": "O Flamengo só depende de 3 vitórias 🏆 #brasileirão #flamengo #palmeiras",
+   "publicado": "2026-11-10T17:50:29Z",
+   "privacidade": "public",
+   "duracao": "PT38S",
+   "views_total": 908,
+   "likes_total": 9,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 908,
+    "estimatedMinutesWatched": 136,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 65.5,
+    "subscribersGained": 3,
+    "likes": 9,
+    "comments": 0,
+    "shares": 1
+   }
+  },
+  "CI-Efl3r5FI": {
+   "titulo": "O pênalti NÃO é a 11 metros 🤯⚽ #curiosidades #futebol",
+   "publicado": "2026-11-09T17:45:42Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
+   "views_total": 1269,
+   "likes_total": 26,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1269,
+    "estimatedMinutesWatched": 229,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 81.48,
+    "subscribersGained": 3,
+    "likes": 26,
+    "comments": 1,
+    "shares": 1
+   }
   }
  }
 }
