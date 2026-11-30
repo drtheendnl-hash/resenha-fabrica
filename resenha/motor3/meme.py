@@ -69,15 +69,14 @@ def expr_kf(pts):
     return e
 
 
-def filtro_camera(seg, rotulo):
-    """Câmera virtual sobre a fonte 1920x1080: centro (cx, cy em 0..1 da fonte) e zoom z (1 = janela 960x1080) por keyframes.
+def filtro_camera(seg, rotulo, W0=1920, H0=1080):
+    """Câmera virtual sobre a fonte W0xH0: centro (cx, cy em 0..1 da fonte) e zoom z (1 = janela de meia largura da fonte) por keyframes.
     seg['pan'] = [[t, cx], ...]; seg['tilt'] = [[t, cy], ...] (padrão 0.5); seg['zoom'] = [[t, z], ...] (padrão 1)."""
     pan = expr_kf(seg["pan"]); tilt = expr_kf(seg.get("tilt", [[0, 0.5], [1, 0.5]])); z = expr_kf(seg.get("zoom", [[0, 1], [1, 1]]))
-    k = f"(1.125*({z}))"
-    # amplia a fonte por k(t) e recorta uma janela fixa BANDA_W x BANDA_H centrada no ponto (cx, cy)
-    sc = f"scale=w='ceil(1920*{k}/2)*2':h='ceil(1080*{k}/2)*2':eval=frame"
-    cx = f"clip(({pan})*1920*{k}-{BANDA_W // 2},0,1920*{k}-{BANDA_W})"
-    cy = f"clip(({tilt})*1080*{k}-{BANDA_H / 2},0,1080*{k}-{BANDA_H})"
+    k = f"({2 * BANDA_W / W0}*({z}))"
+    sc = f"scale=w='ceil({W0}*{k}/2)*2':h='ceil({H0}*{k}/2)*2':eval=frame"
+    cx = f"clip(({pan})*{W0}*{k}-{BANDA_W // 2},0,{W0}*{k}-{BANDA_W})"
+    cy = f"clip(({tilt})*{H0}*{k}-{BANDA_H / 2},0,{H0}*{k}-{BANDA_H})"
     return f"{sc},crop=w={BANDA_W}:h={BANDA_H}:x='{cx}':y='{cy}',setsar=1"
 
 
@@ -206,6 +205,8 @@ def montar(cfg, kit_dir, p):
             sys.exit(f"'{nome}' não está na pasta do Drive")
         baixados[chave] = d
     src = baixados["video"]
+    W0, H0 = (int(v) for v in run("ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(src)).stdout.strip().split(","))
+    print("fonte:", W0, "x", H0)
     cortes = cortes_da_fonte(src); print("cortes de plano da fonte:", [round(c, 2) for c in cortes])
 
     # escudos
@@ -248,7 +249,7 @@ def montar(cfg, kit_dir, p):
     partes, total = [], 0.0
     fg = []
     for i, s in enumerate(cfg["segmentos"]):
-        cam = filtro_camera(s, f"s{i}")
+        cam = filtro_camera(s, f"s{i}", W0, H0)
         if "congela" in s:   # quadro parado: pega UM quadro da fonte no instante 'congela' e segura por 'saida' s
             ts_ = s["congela"]; n = int(round(s["saida"] * 30))
             print(f"segmento {i}: congela fonte {ts_:.2f} por {s['saida']:.2f} s")
