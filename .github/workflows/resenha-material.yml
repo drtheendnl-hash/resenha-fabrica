@@ -7,6 +7,15 @@ on:
       arquivo:
         description: "Trecho do nome do arquivo no Drive"
         required: true
+      ini:
+        description: "Início da análise (s)"
+        default: "0"
+      fim:
+        description: "Fim da análise (s); 0 = até o fim"
+        default: "0"
+      fps:
+        description: "Quadros por segundo nas folhas"
+        default: "2"
 permissions:
   contents: read
 jobs:
@@ -25,6 +34,9 @@ jobs:
           DRIVE_SA_JSON: ${{ secrets.DRIVE_SA_JSON }}
           DRIVE_PASTA_ID: ${{ secrets.DRIVE_PASTA_ID }}
           ARQ: ${{ inputs.arquivo }}
+          INI: ${{ inputs.ini }}
+          FIM: ${{ inputs.fim }}
+          FPS: ${{ inputs.fps }}
         run: |
           mkdir -p out && cd resenha/motor3
           python - <<'PY'
@@ -39,7 +51,8 @@ jobs:
           dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(src)],capture_output=True,text=True).stdout.strip())
           print("duração", dur)
           # quadros: 1 por segundo (2 por segundo se pedido pelo nome do arquivo não importa; aqui 2 fps em folhas de 40)
-          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(src),"-vf","fps=2,scale=384:-2,drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Bold.otf:text='%{pts\\:hms}':x=6:y=6:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.6",str(o/"q_%04d.jpg")],check=True)
+          ini = float(os.environ["INI"]); fim = float(os.environ["FIM"]) or dur; fps = os.environ["FPS"]
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-ss",str(ini),"-t",str(fim-ini),"-i",str(src),"-vf",f"fps={fps},scale=384:-2,setpts=PTS+{ini}/TB,drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Bold.otf:text='%{{pts\\:hms}}':x=6:y=6:fontsize=24:fontcolor=yellow:box=1:boxcolor=black@0.6",str(o/"q_%04d.jpg")],check=True)
           from PIL import Image
           fr = sorted(o.glob("q_*.jpg"))
           cols, lin = 5, 8
@@ -64,6 +77,6 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: material
+          name: material-${{ github.run_id }}
           path: out/
           retention-days: 2
