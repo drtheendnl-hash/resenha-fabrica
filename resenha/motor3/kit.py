@@ -145,6 +145,7 @@ def clipes(cfg, p, cred, kit_dir=None):
         for it in (cfg.get("externos", {}).get(str(cena), []) if kit_dir else []):
             # item: "arquivo.mp4" ou {"arq": "arquivo.mp4", "ini": 12.5, "dur": 3}; procura na pasta externos/ do kit e, depois, na pasta do Drive (drive.py)
             arq, ini, dur = (it, None, 3.0) if isinstance(it, str) else (it["arq"], it.get("ini"), float(it.get("dur", 3.0)))
+            pct = 0.35 if isinstance(it, str) else float(it.get("pct", 0.35))  # sem "ini": ponto do vídeo (0 a 1) de onde sai o trecho
             src = pathlib.Path(kit_dir) / "externos" / arq
             if not src.exists():
                 try:
@@ -154,13 +155,13 @@ def clipes(cfg, p, cred, kit_dir=None):
                     print("  Drive falhou", arq, e); src = None
             if not src or not pathlib.Path(src).exists():
                 print(f"  AVISO: clipe externo '{arq}' não encontrado (nem na pasta do kit, nem no Drive)"); continue
-            if ini is None:  # sem tempo informado: pega o trecho a 35% do vídeo
+            if ini is None:  # sem tempo informado: pega o trecho em 'pct' do vídeo (padrão 35%)
                 tot = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
                                            capture_output=True, text=True).stdout.strip() or 0)
-                ini = max(0.0, min(tot * 0.35, tot - dur - 0.2))
+                ini = max(0.0, min(tot * pct, tot - dur - 0.2))
             nome = f"ex{len(nomes)}_{cena}"
             try:
-                run("ffmpeg", "-loglevel", "error", "-y", "-ss", str(ini), "-i", str(src), "-t", str(dur), "-vf", "scale=-2:1280", "-an",
+                run("ffmpeg", "-loglevel", "error", "-y", "-ss", str(ini), "-i", str(src), "-t", str(dur), "-vf", "scale=-2:1920", "-an",
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", str(p / f"{nome}.mp4"))
             except Exception as e:  # noqa: BLE001
                 print("  clipe externo falhou", arq, e); continue

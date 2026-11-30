@@ -43,12 +43,30 @@ def listar():
     return r.json().get("files", [])
 
 
+def _norm(s):
+    import re
+    import unicodedata
+    s = unicodedata.normalize("NFKC", s).casefold()  # NFKC: a barra larga "｜" dos títulos do YouTube vira "|"
+    s = re.sub(r"\.(mp4|webm|mov|mkv|m4v)$", "", s.strip())
+    return " ".join(s.split())
+
+
+def _acha(arquivos, nome):
+    """Acha o arquivo pelo nome: igual, ou começando com o texto pedido, ou contendo o texto (sem maiúsculas, sem extensão)."""
+    q = _norm(nome)
+    for teste in (lambda n: n == q, lambda n: n.startswith(q), lambda n: q in n):
+        for f in arquivos:
+            if teste(_norm(f["name"])):
+                return f
+    return None
+
+
 def baixa(nome, destino):
-    """Baixa o arquivo com esse nome (exato, sem diferenciar maiúsculas) da pasta. Devolve o Path ou None."""
+    """Baixa o arquivo da pasta. 'nome' pode ser o nome completo ou só o começo/um trecho dele (ex.: "FESTA DO TETRA"). Devolve o Path ou None."""
     s = _sessao()
     if not s:
         return None
-    achado = next((f for f in listar() if f["name"].lower() == nome.lower()), None)
+    achado = _acha(listar(), nome)
     if not achado:
         print(f"  Drive: '{nome}' não está na pasta. Arquivos lá:", [f["name"] for f in listar()][:20])
         return None
@@ -58,5 +76,5 @@ def baixa(nome, destino):
         with open(destino, "wb") as fh:
             for bloco in r.iter_content(1 << 20):
                 fh.write(bloco)
-    print(f"  Drive: baixado '{nome}' ({destino.stat().st_size // 1024} KB)")
+    print(f"  Drive: baixado '{achado['name']}' ({destino.stat().st_size // 1024} KB)")
     return destino
