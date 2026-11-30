@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc041 — motor v3.1: Quarta decide tudo (rodada final do Brasileirão, 02/12/2026, 21h30)
+// Fontes: ValorFinal (jogos/horários), 365Scores e NC News (resultados e cenários), 29/11/2026.
+// TAB = pontos APÓS a 37ª rodada (29/11/2026); posições pelo critério de desempate (vitórias, saldo de gols).
+const TAB=[{pos:14,cod:'cor',nome:'Corinthians',pts:44},{pos:15,cod:'mir',nome:'Mirassol',pts:44},{pos:16,cod:'bot',nome:'Botafogo',pts:43},{pos:17,cod:'int',nome:'Internacional',pts:41},{pos:18,cod:'gre',nome:'Grêmio',pts:41,dest:1}];
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,4];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.ouro,K.ver,K.verdao];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["Quarta-feira decide tudo: dez jogos ao mesmo tempo e duas vagas no Z4 ainda em aberto.", "decide"], ["Cinco clubes brigam para não cair: Botafogo, Corinthians, Grêmio, Mirassol e Internacional.", "Cinco"], ["O jogo-chave é o duelo direto entre Grêmio e Mirassol.", "jogo-chave"], ["O Corinthians visita o Remo, o Botafogo pega o Santos e o Inter encara o Cruzeiro.", "visita"], ["Todos entram em campo às vinte e uma e trinta, então ninguém vai poder esperar o resultado do rival.", "ninguém"], ["Quem escapa do Z4? Comenta.", "escapa"]];
+function DUR_(i){return RR[i+1]-RR[i];}
+
+// c0 — gancho: a manchete já está na tela no primeiro quadro
+function c0(t,l,u){fundo(t,'rgba(255,65,51,.45)');selo(1,'RODADA FINAL',K.ver,170);
+texto('QUARTA',560,1,230,K.giz,0);
+texto('DECIDE TUDO',800,1,128,K.am,0);
+const q=p(u,.3,.45);if(q>0){X.save();X.globalAlpha=cl(q*2);rr(110,990,860,150,40,'rgba(12,16,19,.78)');txt('10 JOGOS · 21H30 · 02/12',W/2,1066,64,K.giz,{borda:8});X.restore();}
+carimbo('Z4',W/2,1240,p(u,.55,.7),K.ver,230,-.05);rodape();}
+
+// c1 — os cinco clubes na briga: tabela com a linha do Z4
+function c1(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(p(u,0,.05),'OS 5 NA BRIGA',K.am,170);
+tabela(TAB,400,p(u,.04,.4),{zona:17,qZ:p(u,.5,.72),alt:124});
+texto('ZONA DE REBAIXAMENTO: 17º AO 20º',1250,p(u,.72,.86),44,'rgba(242,241,234,.85)',12);rodape();}
+
+function jogoCard(y,rot,a,b,na,nb,q,dest){if(q<=0)return;X.save();plateCard(70,y,940,360,q);X.globalAlpha=cl(q*2);
+txt(rot,540,y+52,42,dest?K.ver:K.am,{peso:900,esp:3,borda:8});escudo(a,260,y+205,150,q,true);escudo(b,820,y+205,150,q,true);
+txt('X',540,y+205,96,'rgba(242,241,234,.65)',{borda:10});txt(na,260,y+315,34,K.giz,{peso:800,borda:8});txt(nb,820,y+315,34,K.giz,{peso:800,borda:8});X.restore();}
+
+// c2 — o jogo-chave
+function c2(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(p(u,0,.05),'CONFRONTO DIRETO',K.azul,170);
+jogoCard(560,'GRÊMIO X MIRASSOL · 21H30','gre','mir','GRÊMIO','MIRASSOL',p(u,.1,.3),true);
+const c=p(u,.45,.6);if(c>0){carimbo('QUEM PERDE',W/2,1130,c,K.ver,120,-.04);carimbo('SE COMPLICA',W/2,1270,c,K.giz,100,-.04);}rodape();}
+
+// c3 — os outros jogos que mexem no Z4
+function c3(t,l,u){fundo(t,'rgba(232,185,49,.3)');selo(p(u,0,.05),'OS OUTROS JOGOS',K.ouro,170);
+jogoCard(250,'MANGUEIRÃO','rem','cor','REMO','CORINTHIANS',p(u,.1,.28));
+jogoCard(620,'VILA BELMIRO','san','bot','SANTOS','BOTAFOGO',p(u,.34,.52));
+jogoCard(990,'MINEIRÃO','cru','int','CRUZEIRO','INTER',p(u,.58,.76));rodape();}
+
+// c4 — todos juntos, às 21h30
+function c4(t,l,u){fundo(t,'rgba(255,65,51,.4)');selo(p(u,0,.05),'TODOS AO MESMO TEMPO',K.ver,170);
+const q=p(u,.1,.3);if(q>0){X.save();X.translate(W/2,760);X.scale(back(q),back(q));txt('21:30',0,0,340,K.giz,{borda:24});X.restore();}
+texto('NINGUÉM ESPERA O RIVAL',1060,p(u,.45,.58),62,K.am,24);
+const r=p(u,.62,.76);if(r>0){const cods=['gre','mir','cor','bot','int'];cods.forEach((c,i)=>escudo(c,190+i*175,1240,110,p(r,i*.12,.6+i*.08),true));}rodape();}
+
+// c5 — pergunta final
+function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+texto('QUEM ESCAPA',420,p(u,.04,.14),100,K.giz,24);texto('DO Z4?',560,p(u,.1,.2),170,K.am,24);
+const cods=['bot','cor','gre','mir','int'];cods.forEach((c,i)=>escudo(c,190+i*175,900,120,p(u,.22+i*.05,.38+i*.05),true));
+botao(310,1120,360,130,'ESCAPA',K.verdao,p(u,.5,.6),.03*Math.sin(t*8));
+botao(770,1120,360,130,'CAI',K.ver,p(u,.56,.66),.03*Math.sin(t*8+2));
+texto('COMENTA ↓',1290,p(u,.8,.9),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(['int','cor','gre','bot','mir','rem','san','cru']);
+</script></body></html>
