@@ -20,7 +20,7 @@ import drive  # noqa: E402
 import kit  # noqa: E402
 
 CANVAS = (1080, 1920)
-BANDA_W, BANDA_H = 1080, 1215          # recorte 960x1080 da fonte, ampliado 1,125x
+BANDA_W, BANDA_H = 1080, 1216          # janela de saída; a câmera virtual recorta 960x1080 (zoom 1) da fonte e amplia 1,125x
 BANDA_Y = (CANVAS[1] - BANDA_H) // 2
 FONTE = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
 FONTE_B = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
@@ -59,14 +59,26 @@ def ajusta(seg, cortes):
     return ini, fim - ini
 
 
-def expr_pan(pts):
-    """Panorâmica: lista [[t, cx], ...] (cx = centro do recorte, 0 a 1 da largura) -> expressão do x do crop (em pixels da fonte 1920)."""
+def expr_kf(pts):
+    """Keyframes [[t, valor], ...] -> expressão linear por partes em t (t local do segmento, em segundos de saída)."""
     pts = sorted(pts)
     e = f"{pts[-1][1]}"
     for i in range(len(pts) - 2, -1, -1):
         (t0, c0), (t1, c1) = pts[i], pts[i + 1]
         e = f"if(lt(t,{t1}),{c0}+({c1}-{c0})*(t-{t0})/({t1}-{t0}),{e})"
-    return f"clip(({e})*1920-480,0,960)"
+    return e
+
+
+def filtro_camera(seg, rotulo):
+    """Câmera virtual sobre a fonte 1920x1080: centro (cx, cy em 0..1 da fonte) e zoom z (1 = janela 960x1080) por keyframes.
+    seg['pan'] = [[t, cx], ...]; seg['tilt'] = [[t, cy], ...] (padrão 0.5); seg['zoom'] = [[t, z], ...] (padrão 1)."""
+    pan = expr_kf(seg["pan"]); tilt = expr_kf(seg.get("tilt", [[0, 0.5], [1, 0.5]])); z = expr_kf(seg.get("zoom", [[0, 1], [1, 1]]))
+    k = f"(1.125*({z}))"
+    # amplia a fonte por k(t) e recorta uma janela fixa BANDA_W x BANDA_H centrada no ponto (cx, cy)
+    sc = f"scale=w='ceil(1920*{k}/2)*2':h='ceil(1080*{k}/2)*2':eval=frame"
+    cx = f"clip(({pan})*1920*{k}-{BANDA_W // 2},0,1920*{k}-{BANDA_W})"
+    cy = f"clip(({tilt})*1080*{k}-{BANDA_H / 2},0,1080*{k}-{BANDA_H})"
+    return f"{sc},crop=w={BANDA_W}:h={BANDA_H}:x='{cx}':y='{cy}',setsar=1"
 
 
 # ------------------------------------------------------------------ imagens (placar, legenda, CTA)
@@ -236,12 +248,17 @@ def montar(cfg, kit_dir, p):
     partes, total = [], 0.0
     fg = []
     for i, s in enumerate(cfg["segmentos"]):
-        ini, d = ajusta(s, cortes)
-        print(f"segmento {i}: fonte {s['ini']:.2f}+{s['dur']:.2f} -> {ini:.2f}+{d:.2f} (saída {s['saida']:.2f} s)")
-        fator = s["saida"] / d
-        pan = [[t, c_] for t, c_ in s["pan"]]
-        fg.append(f"[0:v]trim=start={ini:.3f}:duration={d:.3f},setpts=(PTS-STARTPTS)*{fator:.5f},fps=30,"
-                  f"crop=w=960:h=1080:x='{expr_pan(pan)}':y=0,scale={BANDA_W}:{BANDA_H},setsar=1[s{i}]")
+        cam = filtro_camera(s, f"s{i}")
+        if "congela" in s:   # quadro parado: pega UM quadro da fonte no instante 'congela' e segura por 'saida' s
+            ts_ = s["congela"]; n = int(round(s["saida"] * 30))
+            print(f"segmento {i}: congela fonte {ts_:.2f} por {s['saida']:.2f} s")
+            fg.append(f"[0:v]trim=start={ts_:.3f}:end={ts_ + .05:.3f},setpts=PTS-STARTPTS,fps=30,trim=end_frame=1,"
+                      f"loop=loop={n}:size=1:start=0,setpts=N/30/TB,{cam}[s{i}]")
+        else:
+            ini, d = ajusta(s, cortes)
+            print(f"segmento {i}: fonte {s['ini']:.2f}+{s['dur']:.2f} -> {ini:.2f}+{d:.2f} (saída {s['saida']:.2f} s)")
+            fator = s["saida"] / d
+            fg.append(f"[0:v]trim=start={ini:.3f}:duration={d:.3f},setpts=(PTS-STARTPTS)*{fator:.5f},fps=30,{cam}[s{i}]")
         partes.append(f"[s{i}]"); total += s["saida"]
     fg.append("".join(partes) + f"concat=n={len(partes)}:v=1:a=0[corpo]")
     fg.append("[corpo]split[c1][c2]")

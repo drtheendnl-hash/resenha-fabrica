@@ -16,6 +16,9 @@ on:
       fps:
         description: "Quadros por segundo nas folhas"
         default: "2"
+      proxy:
+        description: "1 = também guarda uma cópia leve (960p, sem áudio, 1 dia) para a Serena montar o corte"
+        default: "0"
 permissions:
   contents: read
 jobs:
@@ -37,6 +40,7 @@ jobs:
           INI: ${{ inputs.ini }}
           FIM: ${{ inputs.fim }}
           FPS: ${{ inputs.fps }}
+          PROXY: ${{ inputs.proxy }}
         run: |
           mkdir -p out && cd resenha/motor3
           python - <<'PY'
@@ -51,6 +55,8 @@ jobs:
           dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(src)],capture_output=True,text=True).stdout.strip())
           print("duração", dur)
           # quadros: 1 por segundo (2 por segundo se pedido pelo nome do arquivo não importa; aqui 2 fps em folhas de 40)
+          if os.environ["PROXY"] == "1":
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(src),"-an","-vf","scale=960:-2,fps=30","-c:v","libx264","-preset","fast","-crf","31",str(o/"proxy.mp4")],check=True)
           ini = float(os.environ["INI"]); fim = float(os.environ["FIM"]) or dur; fps = os.environ["FPS"]
           subprocess.run(["ffmpeg","-loglevel","error","-y","-ss",str(ini),"-t",str(fim-ini),"-i",str(src),"-vf",f"fps={fps},scale=384:-2,setpts=PTS+{ini}/TB,drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Bold.otf:text='%{{pts\\:hms}}':x=6:y=6:fontsize=24:fontcolor=yellow:box=1:boxcolor=black@0.6",str(o/"q_%04d.jpg")],check=True)
           from PIL import Image
@@ -79,4 +85,4 @@ jobs:
         with:
           name: material-${{ github.run_id }}
           path: out/
-          retention-days: 2
+          retention-days: 1
