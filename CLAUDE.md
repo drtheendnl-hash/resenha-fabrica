@@ -37,7 +37,9 @@ Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jo
 
 - Grade em `resenha/grade.json`: 2 por dia, 11:30 e 19:30 (Bahia). Resultado de jogo grande vai "agora" (no máximo ~2 h depois do apito final).
 - Antes de agendar, veja os `quando` já usados nas branches `resenha/*` (`git ls-remote` + `git fetch`) para não repetir o horário.
-- Mistura (auditoria 30/11, confiança baixa): assunto quente (resultado, decisão, polêmica) ~70%, regra/curiosidade ~30%.
+- O que a auditoria de 30/11 mostrou (confiança baixa, ver `resenha/auditoria/`): os dois melhores vídeos foram **prévias curtas de evento com prazo**
+  (30–40 s, na véspera, 20h30–21h30); regra com dúvida real do torcedor rende bem; resultado pós-jogo retém menos (53–59%) e só vale se o gancho
+  não entregar o placar na 1ª frase; nada de dois vídeos do mesmo assunto em 48 h; o payoff vem antes dos 20 s. Views seguem o volume de vídeos e de eventos grandes.
 
 ## Mapa do repositório
 
