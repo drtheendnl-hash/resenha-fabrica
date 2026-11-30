@@ -239,12 +239,12 @@ def pancada(rng=np.random.default_rng(5)):
     return np.tanh((sub + estalo) * 1.7)[:, None] * np.ones((1, 2)) * .8
 
 
-def tts(fala, dst):
+def tts(fala, dst, rate="+8%"):
     import edge_tts
     async def go():
         for k in range(5):
             try:
-                await edge_tts.Communicate(fala, "pt-BR-AntonioNeural", rate="+8%").save(str(dst)); return
+                await edge_tts.Communicate(fala, "pt-BR-AntonioNeural", rate=rate).save(str(dst)); return
             except Exception as e:  # noqa: BLE001
                 print("  Edge falhou", type(e).__name__, "tentando de novo")
                 await asyncio.sleep(4 * (k + 1))
@@ -326,7 +326,7 @@ def montar(cfg, kit_dir, p):
     c = cfg["cta"]; cdur = 0.0
     f = p / "marca.png"; texto_png(cfg["marca"], 34, (255, 255, 255, 150), 3, 700).save(f); ims.append((f, 190, 1860, 0, 999))
     if c.get("cartao"):   # cena final padrão do canal; a duração acompanha a fala
-        tts(c["fala"], p / "_cta.mp3"); cdur = max(dur(p / "_cta.mp3") + .9, c.get("dur_min", 4.0))
+        tts(c["fala"], p / "_cta.mp3", c.get("rate", "+8%")); cdur = max(dur(p / "_cta.mp3") + .4, c.get("dur_min", 4.0))
         for k, (im, atraso) in enumerate(cartao_camadas(c)):
             f = p / f"cartao{k}.png"; im.save(f); ims.append((f, 0, 0, c["t"] + atraso, 999))
     else:
