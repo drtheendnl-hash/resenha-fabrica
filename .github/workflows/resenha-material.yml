@@ -1,0 +1,69 @@
+name: Resenha FC · Analisar material do Drive
+# Só manual. Baixa UM arquivo da pasta de materiais do Drive (só na máquina temporária), gera folha de quadros (1 por segundo, com tempo),
+# a energia do áudio por segundo e guarda como artifact privado do job (nada vai para o repositório público).
+on:
+  workflow_dispatch:
+    inputs:
+      arquivo:
+        description: "Trecho do nome do arquivo no Drive"
+        required: true
+permissions:
+  contents: read
+jobs:
+  analisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter > /dev/null
+          pip install -q google-auth requests numpy Pillow
+      - name: Baixar e analisar
+        env:
+          DRIVE_SA_JSON: ${{ secrets.DRIVE_SA_JSON }}
+          DRIVE_PASTA_ID: ${{ secrets.DRIVE_PASTA_ID }}
+          ARQ: ${{ inputs.arquivo }}
+        run: |
+          mkdir -p out && cd resenha/motor3
+          python - <<'PY'
+          import os, pathlib, subprocess, json
+          import drive
+          arq = os.environ["ARQ"]
+          src = drive.baixa(arq, pathlib.Path("/tmp/material.bin"))
+          assert src, "arquivo não encontrado"
+          o = pathlib.Path("../../out")
+          info = subprocess.run(["ffprobe","-v","error","-show_entries","stream=codec_type,width,height,r_frame_rate,duration","-of","json",str(src)],capture_output=True,text=True).stdout
+          (o/"info.json").write_text(info)
+          dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(src)],capture_output=True,text=True).stdout.strip())
+          print("duração", dur)
+          # quadros: 1 por segundo (2 por segundo se pedido pelo nome do arquivo não importa; aqui 2 fps em folhas de 40)
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(src),"-vf","fps=2,scale=384:-2,drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Bold.otf:text='%{pts\\:hms}':x=6:y=6:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.6",str(o/"q_%04d.jpg")],check=True)
+          from PIL import Image
+          fr = sorted(o.glob("q_*.jpg"))
+          cols, lin = 5, 8
+          for k in range(0, len(fr), cols*lin):
+              lote = fr[k:k+cols*lin]
+              w, h = Image.open(lote[0]).size
+              S = Image.new("RGB", (cols*w, lin*h), (0,0,0))
+              for i, f in enumerate(lote):
+                  S.paste(Image.open(f), ((i%cols)*w, (i//cols)*h))
+              S.save(o/f"folha_{k//(cols*lin)+1}.jpg", quality=80)
+          for f in fr: f.unlink()
+          # energia do áudio a cada 0,5 s
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(src),"-vn","-ac","1","-ar","8000",str(o/"a.wav")],check=False)
+          import numpy as np, wave
+          try:
+              w = wave.open(str(o/"a.wav")); x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float)
+              n = 4000
+              rms = [int(np.sqrt(np.mean(x[i:i+n]**2))) for i in range(0, len(x), n)]
+              (o/"energia.txt").write_text("\n".join(f"{i*0.5:5.1f}s {v:6d} " + "#"*(v//400) for i, v in enumerate(rms)))
+          except Exception as e: print("sem áudio", e)
+          (o/"a.wav").unlink(missing_ok=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material
+          path: out/
+          retention-days: 2

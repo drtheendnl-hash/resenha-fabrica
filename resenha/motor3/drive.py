@@ -32,22 +32,41 @@ def disponivel():
 
 
 def listar():
-    """Nomes dos vídeos na pasta (para o log e para conferir o que o kit pede)."""
+    """Arquivos da pasta e de todas as subpastas (ex.: "MODELOS VIDEOS MEMES"). Cada item traz id, name, mimeType, size."""
     s = _sessao()
     if not s:
         return []
-    pasta = os.environ["DRIVE_PASTA_ID"].strip()
-    r = s.get(API, params={"q": f"'{pasta}' in parents and trashed=false", "fields": "files(id,name,mimeType,size)",
-                           "pageSize": 200, "supportsAllDrives": "true", "includeItemsFromAllDrives": "true"}, timeout=60)
-    r.raise_for_status()
-    return r.json().get("files", [])
+    achados, fila, vistas = [], [os.environ["DRIVE_PASTA_ID"].strip()], set()
+    while fila:
+        pasta = fila.pop(0)
+        if pasta in vistas:
+            continue
+        vistas.add(pasta)
+        token = None
+        while True:
+            params = {"q": f"'{pasta}' in parents and trashed=false", "fields": "nextPageToken,files(id,name,mimeType,size)",
+                      "pageSize": 200, "supportsAllDrives": "true", "includeItemsFromAllDrives": "true"}
+            if token:
+                params["pageToken"] = token
+            r = s.get(API, params=params, timeout=60)
+            r.raise_for_status()
+            d = r.json()
+            for f in d.get("files", []):
+                if f["mimeType"] == "application/vnd.google-apps.folder":
+                    fila.append(f["id"])
+                else:
+                    achados.append(f)
+            token = d.get("nextPageToken")
+            if not token:
+                break
+    return achados
 
 
 def _norm(s):
     import re
     import unicodedata
     s = unicodedata.normalize("NFKC", s).casefold()  # NFKC: a barra larga "｜" dos títulos do YouTube vira "|"
-    s = re.sub(r"\.(mp4|webm|mov|mkv|m4v)$", "", s.strip())
+    s = re.sub(r"\.(mp4|webm|mov|mkv|m4v|mp3|m4a|wav)$", "", s.strip())
     return " ".join(s.split())
 
 
