@@ -1,0 +1,39 @@
+name: Resenha FC — métricas e analytics
+# Todo dia, 08h17 de Brasília, e à mão. Sempre grava resenha/metricas/ (números públicos via RSS).
+# Se os secrets ANALYTICS_YT_* (ou RFC_YT_*) existirem, também grava a retenção em resenha/relatorios/.
+# Repositório público: o script não grava receita, país nem idade/gênero.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * *'
+
+permissions:
+  contents: write
+
+concurrency: resenha-analytics
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q google-api-python-client google-auth
+      - name: Coletar
+        env:
+          ANALYTICS_YT_CLIENT_ID: ${{ secrets.ANALYTICS_YT_CLIENT_ID }}
+          ANALYTICS_YT_CLIENT_SECRET: ${{ secrets.ANALYTICS_YT_CLIENT_SECRET }}
+          ANALYTICS_YT_REFRESH_TOKEN: ${{ secrets.ANALYTICS_YT_REFRESH_TOKEN }}
+          RFC_YT_CLIENT_ID: ${{ secrets.RFC_YT_CLIENT_ID }}
+          RFC_YT_CLIENT_SECRET: ${{ secrets.RFC_YT_CLIENT_SECRET }}
+          RFC_YT_REFRESH_TOKEN: ${{ secrets.RFC_YT_REFRESH_TOKEN }}
+        run: python resenha/analytics.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resenha/metricas resenha/relatorios
+          git diff --cached --quiet && echo "sem mudanças" && exit 0
+          git commit -m "Resenha FC: métricas $(TZ=America/Sao_Paulo date +%d/%m) [skip ci]"
+          git pull --rebase -q origin main && git push origin HEAD:main

@@ -1,0 +1,56 @@
+# Resenha FC — fábrica de Shorts de futebol (@resenhafc-x4i)
+
+Canal de futebol no YouTube, só Shorts verticais de até 1 minuto, narrados por IA e renderizados por código
+(motor v3.x em `resenha/motor3/`). Canal: `UClDwf_FdHU0G3lKan-9rZsA`. Dono: Jonatan (Bahia, UTC-3).
+**Este repositório é PÚBLICO.** Nunca grave nele segredo, token, telefone, e-mail, dado de pessoa ou receita.
+O repositório antigo `fabrica-shorts` não produz mais o Resenha FC (fica só como arquivo). Aqui é a única fonte de verdade.
+
+## Como um Short nasce (tudo automático)
+
+1. **Pauta** (agente `produzir-resenha`): notícia, jogo ou polêmica do dia, com 2 fontes. Confere duplicata (kits, branches, feed RSS).
+2. **Kit**: `resenha/kit-<id>/monta.py` + `cena.html` (copie o kit mais recente como modelo; ver `.claude/skills/produzir-resenha`).
+   O id é `rfcNNN`, o próximo número livre olhando `resenha/kit-*` na `main` e as branches `resenha/rfc*`. Faça `git push` do kit na `main`:
+   se rejeitar, atualize e renumere (é assim que duas sessões não pegam o mesmo número).
+3. **Render**: `gh api -X POST repos/drtheendnl-hash/resenha-fabrica/actions/workflows/resenha-v3.yml/dispatches -f ref=main -f 'inputs[kit]=<id>' -f 'inputs[estilo]=tensa' -f 'inputs[voz]=auto' -f 'inputs[base]=main'`.
+   Sai a branch `resenha/<id>` com `resenha/publicar/<id>.json` em `"status": "aguardando"` e uma Release.
+4. **Conferência**: o agente olha `<id>-conferencia.jpg` e `<id>-previa.jpg` (texto cortado, escudo errado, placar errado, sobreposição). Corrige e roda de novo (no máximo 2 vezes).
+5. **Publicação**: o agente muda `status` para `"pronto"` e preenche `quando` (`"agora"` ou horário com fuso `-03:00`) na branch `resenha/<id>`. O push dispara
+   o workflow `Resenha FC — publicar`, que envia ao YouTube (trava de canal em `resenha/publicar.py`) e grava `publicado`/`agendado` + `youtube_id`.
+6. **Registro**: uma Note na Central de Comando (projeto "Canal YouTube"/Resenha FC) por vídeo, e uma Note de aprendizado quando algo novo for descoberto.
+
+Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jonatan: "pode publicar direto"). Se qualquer regra não fechar, o Short fica `aguardando` e o agente avisa o Jonatan.
+
+## Regras que não se negociam
+
+- Todo fato tem fonte (no topo do `monta.py`). Placar e resultado só de fonte de jogo encerrado; duas fontes que concordam. Nunca invente número, data, escalação ou citação.
+  Quando duas fontes discordam, use a mais oficial e anote.
+- Nada de conselho de aposta, investimento ou jurídico. Nada de acusação sem fonte sobre pessoa.
+- Sem trecho de transmissão baixado por agente. Clipes: Pixabay, Mixkit e os materiais que o Jonatan colocou na pasta do Drive (risco dele, só no kit rfc043 e nos que ele pedir).
+  Foto: só Commons/Wikipedia com licença conferida; sem foto de jogador/técnico no vídeo, a menos que o Jonatan peça.
+- `"containsSyntheticMedia": true` sempre (já está no `publicar.py`); créditos de imagem na descrição (o kit gera `creditos.md`).
+- Cada vídeo traz informação nova. Não repita assunto em menos de 48 h sem fato novo; não reescreva um roteiro com palavras trocadas.
+- Todo Short termina com CTA e uma pergunta que convida a comentar (`cta` no kit; varie o pedido).
+- Nunca publique em outro canal: se o `publicar.py` recusar por canal errado, pare e avise.
+- Nunca mexa em secrets, cobrança, conta do YouTube ou configurações do GitHub. Isso é com o Jonatan.
+
+## Ritmo e grade
+
+- Grade em `resenha/grade.json`: 2 por dia, 11:30 e 19:30 (Bahia). Resultado de jogo grande vai "agora" (no máximo ~2 h depois do apito final).
+- Antes de agendar, veja os `quando` já usados nas branches `resenha/*` (`git ls-remote` + `git fetch`) para não repetir o horário.
+- Mistura (auditoria 30/11, confiança baixa): assunto quente (resultado, decisão, polêmica) ~70%, regra/curiosidade ~30%.
+
+## Mapa do repositório
+
+- `resenha/kit-<id>/` — um Short (roteiro, cenas, clipes, efeitos, dados de publicação).
+- `resenha/motor3/` — motor (render, mix, plano, clipes). `LEIAME.md` explica.
+- `resenha/escudos/` — escudos reais (`<chave>_w.png`); chaves novas entram em `escudos_wiki` no kit.
+- `resenha/publicar.py` + workflow `resenha-publicar.yml` — YouTube Data API.
+- `resenha/analytics.py` + `resenha-analytics.yml` — métricas diárias em `resenha/metricas/` e retenção em `resenha/relatorios/`.
+- `resenha/agenda.md` — jogos e datas que merecem vídeo.
+- `resenha/auditoria/AAAA-MM-DD.md` — relatório semanal do auditor.
+- `.claude/skills/` — `produzir-resenha`, `vigia-resenha`, `auditor-resenha`.
+
+## Agentes agendados (sessões na nuvem, independentes deste chat)
+
+`Resenha FC — produção diária` (05h, 2 vídeos do dia), `Resenha FC — vigia de resultado` (depois dos jogos),
+`Resenha FC — auditor semanal` (segunda cedo). Cada um registra o que fez na Central e só avisa o Jonatan quando há algo a dizer.
