@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc045 — motor v3.1: gol de goleiro com a mão (Regras 10 e 16 da IFAB, 2026-27). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.verdao,K.azul,K.ver,K.verdao];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["Goleiro lança a bola com a mão e ela entra direto no outro gol. Vale? Não vale!", "vale"], ["Está na regra da IFAB: lançamento do goleiro direto no gol adversário não conta.", "IFAB"], ["O árbitro marca tiro de meta para o time que quase levou o gol.", "tiro"], ["Com o pé muda tudo: do tiro de meta, dá pra fazer gol direto no adversário.", "pé"], ["Mas se o tiro de meta entrar direto no próprio gol, é escanteio para o rival.", "escanteio"], ["Você sabia dessa? Comenta.", "sabia"]];
+const Y0=270,CH=660;
+const GOL_TOPO=[540,Y0+66];
+function lance(q,legenda){campo(q,legenda,Y0,CH);}
+function voo(de,ate,k){const e=cl(k),x=lerp(de[0],ate[0],e),y=lerp(de[1],ate[1],e);bola(x,y,30+26*Math.sin(Math.PI*e),e*10);}
+function c0(t,l,u){fundo(t,'rgba(255,200,0,.35)');selo(1,'REGRA DO JOGO',K.am,170);
+texto('GOL DE GOLEIRO',540,1,112,K.giz,0);texto('COM A MÃO',700,1,148,K.am,0);texto('VALE?',900,1,190,K.giz,0);
+carimbo('NÃO VALE!',W/2,1170,p(u,.74,.86),K.ver,170,-.06);rodape();}
+function c1(t,l,u){fundo(t,'rgba(40,110,255,.3)');selo(1,'REGRA 10 · IFAB',K.azul,170);
+lance(1,'GOL ADVERSÁRIO · ILUSTRAÇÃO');
+seta(540,Y0+560,GOL_TOPO[0],GOL_TOPO[1]+70,p(u,.15,.4),K.am,12);voo([540,Y0+560],[540,Y0+80],ease(p(u,.3,.65)));
+jogador(540,Y0+560,K.am,K.noite,'',p(u,.02,.12),44);
+veredito(false,540,1100,p(u,.68,.8),'NÃO CONTA');rodape();}
+function c2(t,l,u){fundo(t,'rgba(0,160,70,.3)');selo(1,'O QUE O JUIZ MARCA',K.verdao,170);
+lance(1,'ILUSTRAÇÃO DO LANCE');
+jogador(480,Y0+108,K.azul,K.giz,'GOLEIRO RIVAL',p(u,.05,.18),44);bola(600,Y0+130,32,0);
+carimbo('TIRO DE META',540,1090,p(u,.25,.4),K.am,128,-.04);
+texto('PARA O TIME QUE',1230,p(u,.5,.64),62,K.giz,12);texto('QUASE LEVOU O GOL',1310,p(u,.58,.72),62,K.am,12);rodape();}
+function c3(t,l,u){fundo(t,'rgba(40,110,255,.3)');selo(1,'E COM O PÉ?',K.azul,170);
+lance(1,'GOL ADVERSÁRIO · ILUSTRAÇÃO');
+rastro([540,Y0+560],[760,Y0+300],[560,Y0+80],p(u,.25,.6),K.am);
+const b=bz([540,Y0+560],[760,Y0+300],[560,Y0+80],ease(p(u,.3,.65)));bola(b[0],b[1],34,u*12);
+texto('TIRO DE META DIRETO',1000,p(u,.1,.22),58,K.giz,12);
+veredito(true,540,1150,p(u,.66,.8));carimbo('VALE!',840,1150,p(u,.72,.84),K.gram,110,-.08);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'E NO PRÓPRIO GOL?',K.ver,170);
+lance(1,'PRÓPRIO GOL · ILUSTRAÇÃO');
+const k=ease(p(u,.2,.55));voo([620,Y0+330],[540,Y0+66],k);jogador(740,Y0+300,K.azul,K.giz,'',p(u,.02,.12),40);
+carimbo('NÃO É GOL',540,1080,p(u,.55,.68),K.ver,130,-.05);
+texto('ESCANTEIO PRO RIVAL',1260,p(u,.68,.8),74,K.am,12);rodape();}
+function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+texto('VOCÊ',470,p(u,.04,.14),120,K.giz,24);texto('SABIA?',640,p(u,.1,.2),200,K.am,24);
+botao(310,1020,360,130,'SABIA',K.verdao,p(u,.3,.45),.03*Math.sin(t*8));
+botao(770,1020,360,130,'NÃO SABIA',K.ver,p(u,.38,.52),.03*Math.sin(t*8+2));
+texto('COMENTA ↓',1260,p(u,.55,.7),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas([]);
+</script></body></html>

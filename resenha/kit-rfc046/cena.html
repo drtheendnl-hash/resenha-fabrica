@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc046 — motor v3.1: 4 times, 1 vaga na Libertadores (última rodada, 02/12/2026, 21h30). Pontos após a 37ª rodada. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.verdao,K.cinza,K.ver,K.verdao];
+const TRANS=['flash','faixa','faixa','glitch','faixa'];
+const LEG=[["Quatro times, uma vaga na Libertadores. E tudo se decide nesta quarta.", "vaga"], ["O Santos tem cinquenta e três pontos, o Galo cinquenta e dois, Bragantino e Vasco, cinquenta.", "pontos"], ["O Santos só depende dele: se ganhar do Botafogo, a vaga é do Peixe.", "Peixe"], ["O Galo precisa vencer o Bahia e torcer pro Santos não ganhar.", "Galo"], ["Bragantino e Vasco precisam vencer, ver o Santos perder e o Galo tropeçar.", "vencer"], ["Quem leva essa vaga? Comenta.", "vaga"]];
+const TAB=[{pos:7,cod:'san',nome:'Santos',pts:53,dest:1},{pos:8,cod:'cam',nome:'Atlético-MG',pts:52},{pos:9,cod:'rbb',nome:'Bragantino',pts:50},{pos:10,cod:'vas',nome:'Vasco',pts:50}];
+const QUATRO=['san','cam','rbb','vas'];
+function fila(y,h,q){QUATRO.forEach((c,i)=>escudo(c,180+i*240,y,h,p(q,i*.12,.55+i*.12),true));}
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'ÚLTIMA RODADA',K.ver,170);
+texto('4 TIMES',500,1,200,K.giz,0);texto('1 VAGA',710,1,220,K.am,0);texto('NA LIBERTADORES',880,1,82,K.giz,0);
+fila(1100,150,.4+.6*p(u,0,.3));texto('QUARTA · 02/12 · 21H30',1290,p(u,.5,.65),56,K.am,16);rodape();}
+function c1(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'QUEM ESTÁ NA BRIGA',K.azul,170);
+tabela(TAB,430,p(u,.03,.5),{zona:99,alt:150});
+texto('PONTOS APÓS 37 RODADAS',1170,p(u,.6,.75),44,'rgba(242,241,234,.85)',12);
+texto('VALE A VAGA DO 7º LUGAR',1270,p(u,.7,.85),56,K.am,12);rodape();}
+function jogoCard(y,rot,a,b,na,nb,q){if(q<=0)return;X.save();plateCard(70,y,940,360,q);X.globalAlpha=cl(q*2);
+txt(rot,540,y+52,42,K.am,{peso:900,esp:3,borda:8});escudo(a,260,y+205,150,q,true);escudo(b,820,y+205,150,q,true);
+txt('X',540,y+205,96,'rgba(242,241,234,.65)',{borda:10});txt(na,260,y+315,34,K.giz,{peso:800,borda:8});txt(nb,820,y+315,34,K.giz,{peso:800,borda:8});X.restore();}
+function c2(t,l,u){fundo(t,'rgba(0,160,70,.3)');selo(1,'SÓ DEPENDE DELE',K.verdao,170);
+jogoCard(330,'VILA BELMIRO · 21H30','san','bot','SANTOS','BOTAFOGO',p(u,.05,.22));
+carimbo('VENCEU?',W/2,880,p(u,.42,.55),K.giz,140,-.04);carimbo('A VAGA É DO PEIXE',W/2,1100,p(u,.65,.78),K.am,92,-.04);rodape();}
+function item(y,s,q,cor){if(q<=0)return;X.save();X.globalAlpha=cl(q*2);X.translate(lerp(-200,0,ease(q)),0);rr(110,y-62,860,124,30,'rgba(12,16,19,.86)');rr(110,y-62,18,124,9,cor);txt(s,555,y+4,54,K.giz,{borda:8});X.restore();}
+function c3(t,l,u){fundo(t,'rgba(242,241,234,.18)');selo(1,'A CONTA DO GALO',K.cinza,170);
+jogoCard(330,'BAHIA X ATLÉTICO-MG · 21H30','bah','cam','BAHIA','ATLÉTICO-MG',p(u,.05,.22));
+item(870,'VENCER O BAHIA',p(u,.3,.45),K.gram);item(1040,'SANTOS NÃO VENCER',p(u,.55,.7),K.am);
+texto('PRECISA DAS DUAS',1230,p(u,.75,.88),64,K.am,12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'BRAGANTINO E VASCO',K.ver,170);
+escudo('rbb',360,430,190,p(u,.04,.18),true);escudo('vas',720,430,190,p(u,.08,.22),true);
+item(700,'VENCER',p(u,.2,.34),K.gram);item(870,'SANTOS PERDER',p(u,.42,.56),K.ver);item(1040,'GALO NÃO VENCER',p(u,.64,.78),K.am);
+texto('PRECISAM DAS TRÊS',1240,p(u,.8,.92),64,K.am,12);rodape();}
+function c5(t,l,u){fundo(t,'rgba(0,160,70,.3)');
+texto('QUEM LEVA',420,p(u,.04,.14),120,K.giz,24);texto('A VAGA?',580,p(u,.1,.2),170,K.am,24);
+fila(850,160,p(u,.2,.55));
+const q=p(u,.4,.55);if(q>0){X.save();X.globalAlpha=cl(q*2);rr(100,1030,880,150,36,'rgba(12,16,19,.86)');escudo('gre',195,1105,90,1,true);txt('SE O GRÊMIO CAIR,',600,1076,46,K.giz,{borda:6});txt('PODE ABRIR + 1 VAGA',600,1138,46,K.am,{borda:6});X.restore();}
+texto('COMENTA ↓',1290,p(u,.65,.8),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(["san", "cam", "rbb", "vas", "bot", "bah", "gre"]);
+</script></body></html>
