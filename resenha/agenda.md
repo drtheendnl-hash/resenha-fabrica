@@ -6,7 +6,7 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | Data | Hora | Jogo / evento | Por que importa | Coberto |
 |---|---|---|---|---|
 | 02/12 (qua) | 21h30 | 38ª e última rodada do Brasileirão, 10 jogos ao mesmo tempo (ex.: Palmeiras x Coritiba, Nubank Parque) | Z4 e vagas decididos; Inter, Grêmio, Corinthians e Mirassol na briga | rfc041 (prévia Z4), rfc046 (prévia da vaga do 7º na Libertadores) |
-| 02/12 (qua) | ~23h30 | Resultado da última rodada | Quem caiu, quem escapou, vaga na Libertadores | vigia |
+| 02/12 (qua) | ~23h30 | Resultado da última rodada | Quem caiu, quem escapou, vaga na Libertadores | rfc048 (Botafogo e Inter rebaixados; publicado 03/12 00h00) |
 | 06/12 (dom) | 16h | Final da Copa do Brasil: Palmeiras x Grêmio, Mané Garrincha (Brasília) | Jogo único | rfc043 (agenda) |
 | 06/12 (dom) | ~18h | Resultado da final | Campeão da Copa do Brasil | vigia |
 | 09/12 (qua) | 14h | Copa Intercontinental: Palmeiras x Toluca, Doha | Estreia do campeão da Libertadores | rfc043 (agenda) |
