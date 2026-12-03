@@ -24,6 +24,9 @@ Leia antes: `CLAUDE.md` (regras e fluxo) e `resenha/motor3/LEIAME.md`. Hoje (dat
 - Fontes no docstring do topo do `monta.py`, com data.
 - `cena.html`: uma função por cena, `LEG` com as mesmas falas + palavra-chave, `RR/VZ` podem ficar como estão (o motor reescreve), `iniciarPecas([...])` com as chaves dos escudos usados.
 - Não use `externos` (clipes externos) por conta própria.
+- **Imagens reais (liberado pelo Jonatan em 03/12/2026):** quando o vídeo cita jogador, técnico, time ou jogo, ponha a foto real. No `CFG` use `"retratos"` com 1 a 3 URLs de matérias que já são fontes
+  e `"exigir"` (nome na legenda/título), e na cena a peça `retrato(...)` (detalhes em `resenha/motor3/LEIAME.md`, seção "Retratos reais"). Procure as URLs com WebSearch; prefira Flashscore (legenda descritiva).
+  Escudo e foto convivem: o escudo é o plano B se a foto não vier.
 - Salve no `main`: `git add resenha/kit-<id> && git commit -m "rfcNNN: <tema>" && git pull --rebase origin main && git push origin HEAD:main`. Se rejeitar por número, renumere.
 
 ## 4. Render
@@ -38,7 +41,7 @@ Estilos de trilha: `tensa` (decisão, Z4, polêmica), `epica` (título, taça), 
 
 ## 5. Conferência (obrigatória)
 `git fetch origin resenha/<id>` e leia `resenha/publicar/<id>-conferencia.jpg` e `<id>-previa.jpg` com a ferramenta Read (imagem). Confira: texto cortado ou sobreposto, escudo certo,
-placar e datas iguais ao roteiro, legenda legível, nada de rosto ou foto proibida, CTA no final. Falhou: corrija `cena.html`/`monta.py` na `main` e rode de novo.
+placar e datas iguais ao roteiro, legenda legível, a foto de cada pessoa é mesmo dela (confira o rosto/camisa com a legenda da fonte; na dúvida, troque por escudo), sem foto de menor ou torcedor identificável, CTA no final. Falhou: corrija `cena.html`/`monta.py` na `main` e rode de novo.
 Duração entre 20 e 59 s.
 
 ## 6. Publicar

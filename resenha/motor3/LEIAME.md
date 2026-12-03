@@ -44,7 +44,7 @@ python main/resenha/motor3/mix.py work/resenha/motor3/<id> tensa
 ```
 
 Regras que continuam: sem trecho de transmissão (Content ID); foto só do Commons com licença conferida; sem foto de
-jogador/técnico; todo fato com fonte no topo do `monta.py`; aviso de conteúdo sintético na publicação.
+jogador/técnico (**liberado em 03/12/2026**: ver "Retratos reais" abaixo); todo fato com fonte no topo do `monta.py`; aviso de conteúdo sintético na publicação.
 
 ## CTA no fim de todo Short (decisão de 23/11/2026)
 
@@ -69,3 +69,22 @@ Saiu da análise de retenção do canal (relatório de 29/11): o gancho e o visu
 - **`barraComparar(y,rotA,rotB,valA,valB,max,q)`**: duas barras que crescem lado a lado.
 
 Fundo visual: continua valendo "sem trecho de transmissão" e "foto só do Commons com licença conferida". Vídeo ou imagem tirados da internet, mesmo de 2 segundos, não entram: o Content ID reconhece trechos curtos e o canal fica sujeito a bloqueio ou strike.
+
+## Retratos reais (03/12/2026): foto de jogador, técnico, time e jogo
+
+Decisão do Jonatan: o Short mostra a imagem verdadeira de quem é citado, por conta e risco do canal. No `CFG` do kit:
+
+```python
+"retratos": {
+  "pedro":   {"materia": ["https://www.flashscore.com.br/noticias/...", "https://outro-veiculo/..."], "exigir": ["pedro"], "q": "Pedro Guilherme Flamengo"},
+  "viveros": {"materia": ["https://..."], "exigir": ["viveros"]}
+}
+```
+
+- `materia`: URLs de matérias que já são fontes do vídeo; o motor baixa a foto principal (og:image) e tenta a próxima URL se vier logo ou imagem pequena (<600 px).
+- `exigir`: trava de identidade. A legenda da foto (og:image:alt) ou o título da matéria precisa conter um desses termos, senão a matéria é descartada.
+  Flashscore traz legenda descritiva ("Pedro fez dois gols…"), por isso funciona bem; veículos sem legenda dependem do título.
+- `q` (opcional): busca no Wikimedia Commons (licença conferida) se nenhuma matéria servir. `"ordem": ["commons","materia"]` inverte a prioridade.
+- Na cena: `retrato('pedro', x, y, w, h, q, 'PEDRO', cor, 'fla')`; o último argumento é o escudo usado se a foto não vier. Liste o nome em `iniciarPecas([...])`.
+- Sempre confira o rosto na imagem de conferência antes de publicar. Lance de jogo (foto da partida) entra do mesmo jeito: `retratos` + `fundoFoto(nome, u)` ou `retrato(...)`.
+- Sites que dão 403 para robô (ex.: band.com.br, bemparana.com.br) são pulados; use outras matérias.

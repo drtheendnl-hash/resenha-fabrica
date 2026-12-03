@@ -14,6 +14,17 @@ function escudo(n,x,y,h,q=1,plate=true,alpha=1){
   else txt(n.toUpperCase(),0,0,h*.36,K.noite);
   X.restore();
 }
+// retrato real (jogador, técnico, time, jogo): recorte arredondado da foto fotos/<n>, moldura colorida e legenda (nome). Sem a foto, cai no escudo 'alt' (se houver) ou no nome.
+function retrato(n,x,y,w,h,q,legenda='',cor=K.am,alt=null,foco=.32){
+  if(q<=0)return;const im=FT[n];const s=back(q);X.save();X.translate(x,y);X.scale(s,s);X.globalAlpha=cl(q*3);
+  if(!im){X.restore();if(alt)escudo(alt,x,y,Math.min(w,h)*.8,q,true);if(legenda)txt(legenda,x,y+h/2+50,58,K.giz,{borda:10});return;}
+  X.shadowColor='rgba(0,0,0,.55)';X.shadowBlur=40;rr(-w/2,-h/2,w,h,44,'#000');X.shadowBlur=0;
+  X.save();X.beginPath();X.roundRect(-w/2,-h/2,w,h,44);X.clip();
+  const k=Math.max(w/im.width,h/im.height),dw=im.width*k,dh=im.height*k;X.drawImage(im,-dw/2,-h/2-(dh-h)*foco,dw,dh);
+  const g=X.createLinearGradient(0,h*.1,0,h/2);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.7)');X.fillStyle=g;X.fillRect(-w/2,-h/2,w,h);X.restore();
+  X.lineWidth=9;X.strokeStyle=cor;X.beginPath();X.roundRect(-w/2,-h/2,w,h,44);X.stroke();
+  if(legenda)txt(legenda,0,h/2-52,Math.min(66,w/ (legenda.length*.62)),K.giz,{borda:10});
+  X.restore();}
 function plateCard(x,y,w,h,q=1,cor='rgba(12,16,19,.84)'){if(q<=0)return;X.save();X.globalAlpha=cl(q*2);rr(x,y,w,h,44,cor);X.lineWidth=5;X.strokeStyle='rgba(242,241,234,.28)';X.beginPath();X.roundRect(x,y,w,h,44);X.stroke();X.restore();}
 function placarE(cx,cy,esc,a,b,ga,gb,q,na='',nb=''){
   if(q<=0)return;const s=esc*lerp(1.9,1,back(q));X.save();X.translate(cx,cy);X.scale(s,s);X.globalAlpha=cl(q*3);

@@ -26,7 +26,11 @@ Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jo
   Quando duas fontes discordam, use a mais oficial e anote.
 - Nada de conselho de aposta, investimento ou jurídico. Nada de acusação sem fonte sobre pessoa.
 - Sem trecho de transmissão baixado por agente. Clipes: Pixabay, Mixkit e os materiais que o Jonatan colocou na pasta do Drive (risco dele, só no kit rfc043 e nos que ele pedir).
-  Foto: só Commons/Wikipedia com licença conferida; sem foto de jogador/técnico no vídeo, a menos que o Jonatan peça.
+- **Imagens reais (decisão do Jonatan em 03/12/2026, risco dele):** todo Short que fala de jogador, técnico, time ou jogo deve mostrar a foto real da pessoa/lance, não só escudo e ícone.
+  Como: bloco `"retratos"` no kit (ver `resenha/motor3/LEIAME.md`), que pega a foto principal de uma matéria JÁ citada nas fontes (com trava de identidade
+  `exigir` = nome na legenda/título) e, se falhar, o Commons; peça `retrato()` na cena. Crédito (veículo + link) vai no `creditos.md` e na descrição.
+  Regras que continuam: a foto tem que ser da pessoa certa (confira na imagem de conferência; na dúvida, escudo); nada de foto de menor, torcedor ou pessoa privada;
+  nada de montagem que sugira o que não aconteceu; sem foto, a cena cai no escudo (nunca deixa de publicar por isso); fotos não ficam no repositório (só no render).
 - `"containsSyntheticMedia": true` sempre (já está no `publicar.py`); créditos de imagem na descrição (o kit gera `creditos.md`).
 - Cada vídeo traz informação nova. Não repita assunto em menos de 48 h sem fato novo; não reescreva um roteiro com palavras trocadas.
 - Todo Short termina com CTA e uma pergunta que convida a comentar (`cta` no kit; varie o pedido).

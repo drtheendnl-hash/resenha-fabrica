@@ -212,3 +212,55 @@ def foto(fonte, q, pasta, nome, cred, usados=None):
         if r:
             return r
     return None
+
+
+def foto_da_materia(url, pasta, nome, cred, min_larg=600, exigir=None):
+    """Foto principal (og:image / twitter:image) de uma matéria JÁ CITADA como fonte do vídeo, para fotos/<nome>.jpg.
+    Decisão do Jonatan (03/12/2026): imagens reais de jogadores, técnicos, times e jogos, por conta e risco do canal.
+    O crédito (veículo + link) vai para creditos.md. Devolve o nome ou None."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+                                                   "Accept-Language": "pt-BR,pt;q=0.9"})
+        pag = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
+        cand = []
+        for m in re.finditer(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::secure_url)?["\'][^>]*>', pag, re.I):
+            c = re.search(r'content=["\']([^"\']+)["\']', m.group(0), re.I)
+            if c:
+                cand.append(html.unescape(c.group(1)))
+        # trava de identidade: a legenda da foto (og:image:alt) ou o título da matéria precisa citar um dos termos de 'exigir'
+        alt = " ".join(html.unescape(m.group(1)) for m in re.finditer(r'<meta[^>]+(?:og:image:alt|twitter:image:alt|og:title)["\'][^>]*content=["\']([^"\']+)["\']', pag, re.I)).lower()
+        if exigir and not any(t.lower() in alt for t in exigir):
+            print(f"  foto_da_materia: {nome}: legenda/título não cita {exigir} ({alt[:90]!r}); matéria descartada"); return None
+        for img in cand:
+            if re.search(r"logo|favicon|default|placeholder|sprite|avatar", img, re.I):
+                continue
+            img = urllib.parse.urljoin(url, img)
+            bruto = pathlib.Path(pasta) / f"{nome}_raw"
+            if not _baixa(img, bruto, hdr={"User-Agent": "Mozilla/5.0", "Referer": url}):
+                continue
+            from PIL import Image
+            im = Image.open(bruto).convert("RGB")
+            if im.width < min_larg:
+                print(f"  foto_da_materia: {nome} pequena ({im.width}px), tentando a próxima"); bruto.unlink(); continue
+            im.save(pathlib.Path(pasta) / f"{nome}.jpg", quality=90); bruto.unlink()
+            site = urllib.parse.urlparse(url).netloc.replace("www.", "")
+            cred.append(f"- Foto {nome}: imagem da matéria de {site} ({url}); uso editorial, por conta e risco do Resenha FC." + (f" Legenda da fonte: {alt[:110]}" if alt else ""))
+            return nome
+    except Exception as e:  # noqa: BLE001
+        print("  foto_da_materia falhou:", url, str(e)[:120])
+    return None
+
+
+def retrato(info, pasta, nome, cred):
+    """Foto real de pessoa/jogo. info = {"materia": url ou [urls], "q": busca no Commons, "ordem": ["materia", "commons"]}."""
+    urls = info.get("materia") or []
+    urls = [urls] if isinstance(urls, str) else urls
+    for fonte in info.get("ordem", ["materia", "commons"]):
+        if fonte == "materia":
+            for u in urls:
+                if foto_da_materia(u, pasta, nome, cred, exigir=info.get("exigir")):
+                    return nome
+        elif fonte == "commons" and info.get("q"):
+            if commons_foto(info["q"], pasta, nome, cred):
+                return nome
+    return None

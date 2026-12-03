@@ -280,6 +280,14 @@ def assets(cfg, kit_dir):
         except Exception as e:  # noqa: BLE001
             print("  foto_banco falhou", nome, e); r = None
         print(f"foto {nome} ({info['q']}):", "ok" if r else "NADA ENCONTRADO (a cena segue sem a foto)")
+    # retratos reais (jogador, técnico, time, jogo): foto da matéria citada e/ou Commons → fotos/<nome>.jpg (liberado pelo Jonatan em 03/12/2026)
+    for nome, info in cfg.get("retratos", {}).items():
+        try:
+            import bancos
+            r = bancos.retrato(info, fotos, nome, cred)
+        except Exception as e:  # noqa: BLE001
+            print("  retrato falhou", nome, e); r = None
+        print(f"retrato {nome}:", "ok" if r else "NÃO ENCONTRADO (a cena mostra o escudo no lugar)")
     clipes(cfg, p, cred, kit_dir)
     cred.append("- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.")
     (p / "creditos.md").write_text("\n".join(cred) + "\n", encoding="utf-8")
