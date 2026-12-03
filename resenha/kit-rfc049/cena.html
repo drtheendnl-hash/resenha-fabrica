@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc049 (03/12/2026). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.ver,K.ver,K.am,K.azul,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["O Brasileirão acabou com dois artilheiros empatados.", "dois"], ["Pedro, do Flamengo, e Viveros, do Athletico Paranaense, fizeram vinte e um gols cada.", "vinte"], ["Pedro tinha a última rodada pra passar na frente, mas o Flamengo ficou no zero a zero com a Chapecoense.", "zero"], ["É a primeira vez que cada um deles termina como artilheiro do campeonato.", "primeira"], ["Quem chegou mais perto foi o Gabigol, do Santos, com dezesseis.", "Gabigol"], ["Quem foi o melhor atacante: Pedro ou Viveros? Comenta.", "melhor"]];
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'ARTILHARIA 2026',K.ver,170);
+texto('2 ARTILHEIROS',560,1,128,K.giz,0);texto('21 GOLS',820,1,210,K.am,0);
+escudo('fla',330,1120,230,p(u,.2,.45),true);escudo('cap',750,1120,230,p(u,.3,.55),true);rodape();}
+function c1(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'EMPATE NO TOPO',K.ver,170);
+escudo('fla',290,560,250,p(u,.05,.25),true);escudo('cap',790,560,250,p(u,.3,.5),true);
+const a=p(u,.1,.3),b=p(u,.4,.6);
+if(a>0){txt('PEDRO',290,790,66,K.giz,{borda:10});txt('21',290,970,200,K.am,{borda:22});}
+if(b>0){txt('VIVEROS',790,790,66,K.giz,{borda:10});txt('21',790,970,200,K.am,{borda:22});}
+texto('GOLS CADA',1200,p(u,.7,.84),80,K.giz,14);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.3)');selo(1,'ÚLTIMA RODADA',K.ver,170);
+const q=p(u,.4,.55);placarE(W/2,580,1,'fla','cha',0,0,q,'FLAMENGO','');if(q>=1)txt('CHAPECOENSE',W/2+315,700,28,K.giz,{peso:800,esp:1});
+texto('PEDRO PASSOU',940,p(u,.65,.78),96,K.giz,14);texto('EM BRANCO',1070,p(u,.72,.85),120,K.am,14);rodape();}
+function c3(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'INÉDITO PROS DOIS',K.ver,170);
+emoji('🏆',W/2,560,280,p(u,.05,.25));
+texto('1ª ARTILHARIA',900,p(u,.2,.35),120,K.am,16);texto('DE CADA UM',1050,p(u,.45,.6),100,K.giz,16);
+texto('NO BRASILEIRÃO',1190,p(u,.65,.8),68,K.giz,12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(47,107,255,.3)');selo(1,'QUEM CHEGOU PERTO',K.azul,170);
+escudo('san',W/2,560,270,p(u,.05,.25),true);texto('GABIGOL',860,p(u,.35,.5),130,K.giz,16);
+texto('16',1090,p(u,.65,.8),230,K.am,20);texto('GOLS · 3º LUGAR',1260,p(u,.72,.86),60,K.giz,10);rodape();}
+function c5(t,l,u){fundo(t,'rgba(255,210,31,.3)');
+texto('QUEM FOI',420,p(u,.04,.14),120,K.giz,24);texto('MELHOR?',580,p(u,.1,.2),150,K.am,24);
+escudo('fla',300,900,230,p(u,.2,.5),true);escudo('cap',780,900,230,p(u,.25,.55),true);
+if(u>.3){txt('PEDRO',300,1110,58,K.giz,{borda:9});txt('VIVEROS',780,1110,58,K.giz,{borda:9});}
+texto('COMENTA ↓',1290,p(u,.65,.8),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(["fla", "cap", "cha", "san"]);
+</script></body></html>
