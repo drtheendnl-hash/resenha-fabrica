@@ -29,7 +29,7 @@ placarE(W/2,580,1,'gre','mir',1,0,p(u,.08,.25),'GRÊMIO','MIRASSOL');
 carimbo('GRÊMIO SALVO',W/2,950,p(u,.5,.64),K.giz,120,-.04);
 texto('MIRASSOL TAMBÉM FICA',1190,p(u,.74,.86),62,K.am,12);rodape();}
 function c4(t,l,u){fundo(t,'rgba(255,65,51,.3)');selo(1,'OS 4 REBAIXADOS',K.ver,170);
-placarE(W/2,500,1,'rem','cor',0,3,p(u,.05,.2),'REMO','CORINTHIANS');
+const qp=p(u,.05,.2);placarE(W/2,500,1,'rem','cor',0,3,qp,'REMO','');if(qp>=1)txt('CORINTHIANS',W/2+315,620,28,K.giz,{peso:800,esp:1});
 const c=['bot','int','rem','cha'],n=['BOTAFOGO','INTER','REMO','CHAPECOENSE'];
 c.forEach((k,i)=>{const q=p(u,.45+i*.07,.6+i*.07);const x=165+i*250;escudo(k,x,940,150,q,true);if(q>0)txt(n[i],x,1075,i==3?29:34,K.giz,{peso:800,borda:8});});
 texto('SÉRIE B 2027',1240,p(u,.72,.86),90,K.ver,14);rodape();}
