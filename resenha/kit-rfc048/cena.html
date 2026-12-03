@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc048 — Botafogo e Inter rebaixados (02/12/2026). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.ver,K.azul,K.verdao,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Dois gigantes caíram para a Série B na mesma noite.", "gigantes"], ["O Botafogo levou quatro a zero do Santos, três gols do Cebolinha, e caiu pela quarta vez.", "quatro"], ["O Inter saiu na frente, mas tomou a virada do Cruzeiro, três a dois, e caiu pela segunda vez.", "virada"], ["O Grêmio fez um a zero no Mirassol e se salvou. O Mirassol também ficou.", "salvou"], ["O Corinthians venceu o Remo por três a zero. Remo e Chapecoense completam os rebaixados.", "rebaixados"], ["Qual queda te chocou mais? Comenta.", "chocou"]];
+function c0(t,l,u){fundo(t,'rgba(255,65,51,.45)');selo(1,'ÚLTIMA RODADA',K.ver,170);
+texto('2 GIGANTES',500,1,150,K.giz,0);texto('REBAIXADOS',690,1,140,K.ver,0);
+escudo('bot',310,1000,240,p(u,.2,.45),true);escudo('int',770,1000,240,p(u,.3,.55),true);
+texto('NA MESMA NOITE',1270,p(u,.5,.7),80,K.am,14);rodape();}
+function c1(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'BOTAFOGO CAI',K.ver,170);
+placarE(W/2,580,1,'san','bot',4,0,p(u,.08,.25),'SANTOS','BOTAFOGO');
+texto('3 GOLS DE CEBOLINHA',910,p(u,.38,.52),70,K.giz,12);
+carimbo('4ª QUEDA',W/2,1150,p(u,.7,.84),K.ver,170,-.05);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.4)');selo(1,'INTER CAI',K.ver,170);
+placarE(W/2,580,1,'cru','int',3,2,p(u,.08,.25),'CRUZEIRO','INTER');
+texto('SAIU NA FRENTE',900,p(u,.2,.34),70,K.giz,12);texto('E TOMOU A VIRADA',1000,p(u,.4,.54),70,K.am,12);
+carimbo('2ª QUEDA',W/2,1210,p(u,.72,.86),K.ver,160,-.05);rodape();}
+function c3(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'ESCAPOU',K.azul,170);
+placarE(W/2,580,1,'gre','mir',1,0,p(u,.08,.25),'GRÊMIO','MIRASSOL');
+carimbo('GRÊMIO SALVO',W/2,950,p(u,.5,.64),K.giz,120,-.04);
+texto('MIRASSOL TAMBÉM FICA',1190,p(u,.74,.86),62,K.am,12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,65,51,.3)');selo(1,'OS 4 REBAIXADOS',K.ver,170);
+placarE(W/2,500,1,'rem','cor',0,3,p(u,.05,.2),'REMO','CORINTHIANS');
+const c=['bot','int','rem','cha'],n=['BOTAFOGO','INTER','REMO','CHAPECOENSE'];
+c.forEach((k,i)=>{const q=p(u,.45+i*.07,.6+i*.07);const x=165+i*250;escudo(k,x,940,150,q,true);if(q>0)txt(n[i],x,1075,i==3?29:34,K.giz,{peso:800,borda:8});});
+texto('SÉRIE B 2027',1240,p(u,.72,.86),90,K.ver,14);rodape();}
+function c5(t,l,u){fundo(t,'rgba(255,210,31,.3)');
+texto('QUAL QUEDA',420,p(u,.04,.14),120,K.giz,24);texto('TE CHOCOU?',580,p(u,.1,.2),140,K.am,24);
+escudo('bot',320,900,220,p(u,.2,.5),true);escudo('int',760,900,220,p(u,.25,.55),true);
+texto('COMENTA ↓',1290,p(u,.65,.8),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(["bot","int","gre","cor","san","cru","mir","rem","cha"]);
+</script></body></html>
