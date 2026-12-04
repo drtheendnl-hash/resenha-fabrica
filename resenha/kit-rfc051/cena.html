@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc051 (04/12/2026). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.ver,K.azul,K.ver,K.am,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Quatorze gols, nove assistências e a Bola de Ouro: Samuel Lino é o craque do Brasileirão.", "ouro"], ["O atacante do Flamengo recebeu o troféu das mãos do Zico.", "Zico"], ["Foi dele o gol do empate com o Palmeiras que garantiu o título.", "título"], ["Ele superou os outros dois finalistas: Matheus Pereira, do Cruzeiro, e Luciano Juba, do Bahia.", "finalistas"], ["Na seleção da Bola de Prata, Flamengo e Palmeiras colocaram três jogadores cada.", "três"], ["Foi justo, ou o craque era outro? Comenta.", "justo"]];
+function c0(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'CRAQUE DO BRASILEIRÃO',K.ver,170);
+retrato('lino',W/2,590,720,640,1,'SAMUEL LINO',K.am,'fla');texto('14 GOLS',1050,1,150,K.am,0);texto('9 ASSISTÊNCIAS',1210,1,100,K.giz,0);rodape();}
+function c1(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'BOLA DE OURO',K.ver,170);
+emoji('🏆',W/2,560,300,p(u,.05,.22));texto('DAS MÃOS',900,p(u,.3,.45),120,K.giz,16);texto('DO ZICO',1090,p(u,.55,.7),190,K.am,20);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'GOL DO TÍTULO',K.ver,170);
+placarE(W/2,580,1,'fla','pal',1,1,p(u,.15,.35),'FLAMENGO','PALMEIRAS');texto('EMPATE QUE',940,p(u,.45,.6),100,K.giz,14);texto('VALEU A TAÇA',1090,p(u,.65,.8),120,K.am,16);rodape();}
+function c3(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'OS FINALISTAS',K.azul,170);
+texto('DEIXOU PRA TRÁS',420,p(u,.04,.18),90,K.giz,14);
+escudo('cru',290,720,260,p(u,.3,.45),true);if(u>.34){txt('MATHEUS',290,960,60,K.giz,{borda:10});txt('PEREIRA',290,1030,60,K.am,{borda:10});}
+escudo('bah',790,720,260,p(u,.65,.8),true);if(u>.69){txt('LUCIANO',790,960,60,K.giz,{borda:10});txt('JUBA',790,1030,60,K.am,{borda:10});}
+rodape();}
+function c4(t,l,u){fundo(t,'rgba(47,160,90,.35)');selo(1,'SELEÇÃO DO CAMPEONATO',K.ver,170);
+escudo('fla',290,620,270,p(u,.25,.4),true);escudo('pal',790,620,270,p(u,.4,.55),true);
+const q=p(u,.6,.75);if(q>0){txt('3',290,920,220,K.am,{borda:24});txt('3',790,920,220,K.am,{borda:24});}
+texto('JOGADORES CADA',1160,p(u,.7,.85),90,K.giz,14);rodape();}
+function c5(t,l,u){fundo(t,'rgba(255,210,31,.3)');
+texto('FOI',330,p(u,.04,.14),140,K.giz,24);texto('JUSTO?',510,p(u,.1,.2),180,K.am,24);
+retrato('lino',W/2,910,620,540,p(u,.2,.45),'',K.am,'fla');texto('COMENTA ↓',1270,p(u,.65,.8),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(["fla", "pal", "cru", "bah", "lino"]);
+</script></body></html>

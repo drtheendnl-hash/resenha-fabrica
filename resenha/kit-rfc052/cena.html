@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc052 (04/12/2026). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.azul,K.ver,K.verdao,K.am,K.am,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Setenta e oito milhões de reais: é o prêmio do campeão na final de domingo.", "milhões"], ["E quem perder não sai de mãos vazias: o vice leva trinta e quatro milhões.", "vice"], ["São quarenta e quatro milhões de diferença em um jogo só.", "diferença"], ["Somando as fases anteriores, o campeão da Copa do Brasil chega a noventa e seis milhões.", "noventa"], ["Palmeiras e Grêmio jogam às quatro da tarde, em Brasília. Empatou, vai pros pênaltis.", "pênaltis"], ["Quem leva essa bolada? Comenta.", "bolada"]];
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'FINAL DE DOMINGO',K.ver,170);
+texto('R$ 78',500,1,270,K.am,0);texto('MILHÕES',720,1,170,K.am,0);retrato('taca',W/2,1060,640,430,1,'',K.am,'pal');rodape();}
+function c1(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'E O VICE?',K.azul,170);
+emoji('🥈',W/2,530,280,p(u,.05,.22));texto('O VICE LEVA',860,p(u,.35,.5),100,K.giz,14);texto('R$ 34 MI',1080,p(u,.65,.8),200,K.am,20);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'NUM JOGO SÓ',K.ver,170);
+barraComparar(560,'CAMPEÃO','VICE',78,34,78,p(u,.08,.5),K.verdao,K.azul,' MI');
+texto('DIFERENÇA DE',850,p(u,.3,.45),90,K.giz,14);texto('R$ 44 MI',1070,p(u,.45,.65),200,K.am,20);rodape();}
+function c3(t,l,u){fundo(t,'rgba(47,160,90,.35)');selo(1,'TOTAL ACUMULADO',K.ver,170);
+emoji('💰',W/2,530,280,p(u,.05,.22));texto('CAMPEÃO CHEGA A',860,p(u,.35,.5),84,K.giz,14);texto('R$ 96 MI',1060,p(u,.65,.8),200,K.am,20);texto('DESDE A 5ª FASE',1225,p(u,.75,.9),56,K.giz,10);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'DOMINGO · 16H',K.ver,170);
+retrato('palmeiras',290,540,420,460,p(u,.04,.2),'PALMEIRAS',K.verdao,'pal');retrato('gremio',790,540,420,460,p(u,.12,.28),'GRÊMIO',K.azul,'gre');
+texto('MANÉ GARRINCHA',910,p(u,.3,.45),86,K.giz,14);texto('BRASÍLIA',1010,p(u,.35,.5),64,K.giz,10);texto('EMPATOU?',1150,p(u,.65,.78),100,K.giz,14);texto('PÊNALTIS',1285,p(u,.75,.88),140,K.am,16);rodape();}
+function c5(t,l,u){fundo(t,'rgba(255,210,31,.3)');
+texto('QUEM LEVA',420,p(u,.04,.14),120,K.giz,24);texto('A BOLADA?',590,p(u,.1,.2),140,K.am,24);
+escudo('pal',300,920,280,p(u,.2,.45),true);texto('x',945,p(u,.25,.5),100,K.giz,0);escudo('gre',780,920,280,p(u,.3,.55),true);
+texto('COMENTA ↓',1255,p(u,.65,.8),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(["pal", "gre", "taca", "palmeiras", "gremio"]);
+</script></body></html>
