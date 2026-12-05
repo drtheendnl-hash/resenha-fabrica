@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc053 — Galo campeão da Copa do Brasil Sub-20 (04/12/2026). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.verdao,K.am,K.am,K.am,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Essa final parecia decidida. Até os quarenta e oito do segundo tempo.", "decidida"], ["Na Copa do Brasil sub vinte, o Palmeiras vencia o Atlético Mineiro por dois a um.", "dois"], ["Aí veio um chute de fora da área, nos acréscimos, e o Galo empatou: dois a dois.", "empatou"], ["Nos pênaltis, o Galo defendeu uma cobrança, fez cinco a três e é campeão.", "campeão"], ["É o segundo título do Atlético nessa copa. Agora ele iguala o próprio Palmeiras.", "iguala"], ["Essa base do Galo merece chance no profissional? Comenta.", "chance"]];
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'FINAL SUB-20',K.azul,170);
+texto('PARECIA',480,1,150,K.giz,0);texto('DECIDIDA',660,1,150,K.am,0);
+escudo('pal',310,990,240,p(u,.15,.4),true);escudo('cam',770,990,240,p(u,.22,.47),true);
+texto("ATÉ OS 48'...",1270,p(u,.55,.7),90,K.ver,14);rodape();}
+function c1(t,l,u){fundo(t,'rgba(0,140,80,.4)');selo(1,'COPA DO BRASIL SUB-20',K.azul,170);
+placarE(W/2,580,1,'pal','cam',2,1,p(u,.08,.25),'VERDÃO','GALO');
+texto('PALMEIRAS NA FRENTE',930,p(u,.45,.6),70,K.giz,12);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,210,31,.4)');selo(1,"48' DO 2º TEMPO",K.ver,170);
+const g=p(u,.7,.8);placarE(W/2,580,1,'pal','cam',2,g>0?2:1,1,'VERDÃO','GALO');
+texto('CHUTE DE FORA',930,p(u,.12,.26),80,K.giz,12);
+carimbo('EMPATOU!',W/2,1160,p(u,.74,.88),K.am,160,-.05);rodape();}
+function c3(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'PÊNALTIS',K.ver,170);
+placarE(W/2,580,1,'cam','pal',5,3,p(u,.5,.65),'GALO','VERDÃO');
+texto('UMA DEFESA',930,p(u,.18,.32),80,K.giz,12);
+carimbo('CAMPEÃO',W/2,1160,p(u,.78,.9),K.am,160,-.05);rodape();}
+function c4(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'TÍTULOS NA COMPETIÇÃO',K.azul,170);
+escudo('cam',310,690,260,p(u,.05,.25),true);escudo('pal',770,690,260,p(u,.45,.65),true);
+texto('2 x 2',1010,p(u,.55,.7),160,K.am,0);
+texto('2017 E 2026  |  2019 E 2022',1200,p(u,.65,.8),52,K.giz,10);rodape();}
+function c5(t,l,u){fundo(t,'rgba(255,210,31,.3)');
+texto('A BASE DO GALO',420,p(u,.04,.14),100,K.giz,24);texto('MERECE CHANCE?',570,p(u,.1,.2),100,K.am,24);
+escudo('cam',W/2,920,300,p(u,.2,.5),true);
+texto('COMENTA ↓',1290,p(u,.65,.8),64,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(["cam","pal"]);
+</script></body></html>
