@@ -1,20 +1,50 @@
 {
- "gerado_em": "2026-12-04T19:43:40+00:00",
+ "gerado_em": "2026-12-05T19:15:30+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "65",
-  "views_total": "51357",
-  "videos": "53"
+  "inscritos": "73",
+  "views_total": "55549",
+  "videos": "57"
  },
  "avisos": [],
  "videos": {
+  "J0yGGDbSoXo": {
+   "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts",
+   "publicado": "2026-12-05T14:30:11Z",
+   "privacidade": "public",
+   "duracao": "PT31S",
+   "views_total": 1027,
+   "likes_total": 16,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "YIVNESd4oPg": {
+   "titulo": "Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts",
+   "publicado": "2026-12-05T03:00:15Z",
+   "privacidade": "public",
+   "duracao": "PT30S",
+   "views_total": 1103,
+   "likes_total": 10,
+   "comentarios_total": 2,
+   "fonte": "data_api"
+  },
+  "i-1XX9ZFyk4": {
+   "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts",
+   "publicado": "2026-12-04T22:30:24Z",
+   "privacidade": "public",
+   "duracao": "PT28S",
+   "views_total": 850,
+   "likes_total": 11,
+   "comentarios_total": 1,
+   "fonte": "data_api"
+  },
   "BOwSNByDBxM": {
    "titulo": "Samuel Lino é o craque do Brasileirão 2026 🏆 #flamengo #shorts",
    "publicado": "2026-12-04T15:18:14Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 689,
+   "views_total": 988,
    "likes_total": 18,
    "comentarios_total": 3,
    "fonte": "data_api"
@@ -24,8 +54,8 @@
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 950,
-   "likes_total": 10,
+   "views_total": 1067,
+   "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -34,7 +64,7 @@
    "publicado": "2026-12-03T14:06:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1200,
+   "views_total": 1264,
    "likes_total": 20,
    "comentarios_total": 4,
    "fonte": "data_api"
@@ -44,20 +74,40 @@
    "publicado": "2026-12-03T03:01:08Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 1093,
+   "views_total": 1049,
    "likes_total": 16,
    "comentarios_total": 3,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 102,
+    "estimatedMinutesWatched": 15,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 62.78,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "eich-0a0Bg4": {
    "titulo": "Final da Copa do Brasil em JOGO ÚNICO pela 1ª vez 🏆 #copadobrasil #shorts",
    "publicado": "2026-12-02T14:30:23Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1054,
+   "views_total": 1074,
    "likes_total": 16,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 827,
+    "estimatedMinutesWatched": 136,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 59.040000000000006,
+    "subscribersGained": 1,
+    "likes": 13,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "0USrwxNe-MI": {
    "titulo": "Quarta decide tudo: quem escapa do Z4? 😬 #brasileirao #shorts",
@@ -67,24 +117,34 @@
    "views_total": 1017,
    "likes_total": 9,
    "comentarios_total": 3,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1008,
+    "estimatedMinutesWatched": 154,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 56.35,
+    "subscribersGained": 1,
+    "likes": 9,
+    "comments": 2,
+    "shares": 0
+   }
   },
   "UgHve2TTVmc": {
    "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts",
    "publicado": "2026-12-01T23:45:03Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 950,
+   "views_total": 957,
    "likes_total": 8,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 577,
-    "estimatedMinutesWatched": 93,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 68.56,
-    "subscribersGained": 1,
-    "likes": 3,
+    "views": 942,
+    "estimatedMinutesWatched": 158,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 65.78,
+    "subscribersGained": 2,
+    "likes": 7,
     "comments": 0,
     "shares": 0
    }
@@ -94,17 +154,17 @@
    "publicado": "2026-12-01T14:30:08Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 975,
+   "views_total": 974,
    "likes_total": 7,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 830,
-    "estimatedMinutesWatched": 112,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 56.66,
+    "views": 840,
+    "estimatedMinutesWatched": 113,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 56.74,
     "subscribersGained": 0,
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
     "shares": 0
    }
@@ -114,15 +174,15 @@
    "publicado": "2026-11-30T23:22:15Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1041,
+   "views_total": 1043,
    "likes_total": 25,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1031,
+    "views": 1034,
     "estimatedMinutesWatched": 157,
     "averageViewDuration": 12,
-    "averageViewPercentage": 52.87,
+    "averageViewPercentage": 52.81,
     "subscribersGained": 5,
     "likes": 25,
     "comments": 2,
@@ -139,12 +199,12 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 701,
-    "estimatedMinutesWatched": 50,
+    "views": 709,
+    "estimatedMinutesWatched": 51,
     "averageViewDuration": 14,
-    "averageViewPercentage": 59.11,
+    "averageViewPercentage": 58.67,
     "subscribersGained": 1,
-    "likes": 10,
+    "likes": 12,
     "comments": 0,
     "shares": 0
    }
@@ -159,10 +219,10 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1411,
-    "estimatedMinutesWatched": 361,
+    "views": 1416,
+    "estimatedMinutesWatched": 362,
     "averageViewDuration": 24,
-    "averageViewPercentage": 69.2,
+    "averageViewPercentage": 69.26,
     "subscribersGained": 2,
     "likes": 53,
     "comments": 1,
@@ -179,7 +239,7 @@
    "comentarios_total": 8,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1185,
+    "views": 1187,
     "estimatedMinutesWatched": 256,
     "averageViewDuration": 25,
     "averageViewPercentage": 45.41,
@@ -189,17 +249,27 @@
     "shares": 0
    }
   },
+  "F5SAsijwG8A": {
+   "titulo": "Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shorts",
+   "publicado": "2026-12-05T08:27:19Z",
+   "privacidade": "private",
+   "duracao": "PT28S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "l6egsmQcDj8": {
    "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts",
    "publicado": "2026-11-29T12:30:36Z",
    "privacidade": "public",
    "duracao": "PT19S",
-   "views_total": 895,
+   "views_total": 897,
    "likes_total": 8,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 891,
+    "views": 895,
     "estimatedMinutesWatched": 90,
     "averageViewDuration": 16,
     "averageViewPercentage": 85.07,
@@ -219,7 +289,7 @@
    "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1135,
+    "views": 1137,
     "estimatedMinutesWatched": 233,
     "averageViewDuration": 21,
     "averageViewPercentage": 58.81000000000001,
@@ -249,27 +319,17 @@
     "shares": 0
    }
   },
-  "i-1XX9ZFyk4": {
-   "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts",
-   "publicado": "2026-12-04T15:20:08Z",
-   "privacidade": "private",
-   "duracao": "PT28S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
   "FTxyXyrt3Jo": {
    "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts",
    "publicado": "2026-11-27T22:07:21Z",
    "privacidade": "public",
    "duracao": "PT37S",
-   "views_total": 987,
+   "views_total": 989,
    "likes_total": 20,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 982,
+    "views": 986,
     "estimatedMinutesWatched": 174,
     "averageViewDuration": 19,
     "averageViewPercentage": 52.76,
@@ -329,10 +389,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1005,
+    "views": 1007,
     "estimatedMinutesWatched": 250,
     "averageViewDuration": 28,
-    "averageViewPercentage": 67.58,
+    "averageViewPercentage": 67.36,
     "subscribersGained": 0,
     "likes": 9,
     "comments": 0,
@@ -389,10 +449,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 657,
+    "views": 658,
     "estimatedMinutesWatched": 52,
     "averageViewDuration": 17,
-    "averageViewPercentage": 58.36,
+    "averageViewPercentage": 58.160000000000004,
     "subscribersGained": 0,
     "likes": 4,
     "comments": 0,
@@ -404,7 +464,7 @@
    "publicado": "2026-11-23T21:30:05Z",
    "privacidade": "public",
    "duracao": "PT44S",
-   "views_total": 993,
+   "views_total": 994,
    "likes_total": 6,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -424,12 +484,12 @@
    "publicado": "2026-11-23T15:14:17Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1227,
+   "views_total": 1238,
    "likes_total": 21,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1223,
+    "views": 1225,
     "estimatedMinutesWatched": 239,
     "averageViewDuration": 21,
     "averageViewPercentage": 73.02,
@@ -507,17 +567,7 @@
    "views_total": 10,
    "likes_total": 1,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 10,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 68.04,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "TZqV1VIFjLk": {
    "titulo": "A camisa 10 do Pelé foi POR ACASO 🤯⚽ #pelé #curiosidades",
@@ -749,7 +799,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 905,
+    "views": 906,
     "estimatedMinutesWatched": 117,
     "averageViewDuration": 16,
     "averageViewPercentage": 53.839999999999996,
@@ -764,7 +814,7 @@
    "publicado": "2026-11-16T17:50:39Z",
    "privacidade": "public",
    "duracao": "PT38S",
-   "views_total": 1078,
+   "views_total": 1079,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -809,10 +859,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1116,
+    "views": 1118,
     "estimatedMinutesWatched": 154,
     "averageViewDuration": 17,
-    "averageViewPercentage": 61.56,
+    "averageViewPercentage": 61.44,
     "subscribersGained": 1,
     "likes": 14,
     "comments": 0,
@@ -829,7 +879,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 411,
+    "views": 412,
     "estimatedMinutesWatched": 55,
     "averageViewDuration": 17,
     "averageViewPercentage": 57.22999999999999,
@@ -876,46 +926,6 @@
     "subscribersGained": 3,
     "likes": 21,
     "comments": 1,
-    "shares": 0
-   }
-  },
-  "524xyH9YC74": {
-   "titulo": "Os 3 jogos do fim de semana ⚽📅 #seleção #vasco #brasileirão",
-   "publicado": "2026-11-14T00:26:37Z",
-   "privacidade": "public",
-   "duracao": "PT47S",
-   "views_total": 1070,
-   "likes_total": 15,
-   "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1070,
-    "estimatedMinutesWatched": 425,
-    "averageViewDuration": 49,
-    "averageViewPercentage": 104.81,
-    "subscribersGained": 4,
-    "likes": 15,
-    "comments": 0,
-    "shares": 0
-   }
-  },
-  "hBM6kf-ECBw": {
-   "titulo": "Carlos Miguel pegou 2 e o Palmeiras tá na FINAL 🧤🏆 #palmeiras #copadobrasil",
-   "publicado": "2026-11-13T22:30:31Z",
-   "privacidade": "public",
-   "duracao": "PT36S",
-   "views_total": 942,
-   "likes_total": 7,
-   "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 942,
-    "estimatedMinutesWatched": 38,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 45.91,
-    "subscribersGained": 0,
-    "likes": 7,
-    "comments": 0,
     "shares": 0
    }
   },
@@ -996,6 +1006,26 @@
     "subscribersGained": 3,
     "likes": 9,
     "comments": 0,
+    "shares": 1
+   }
+  },
+  "CI-Efl3r5FI": {
+   "titulo": "O pênalti NÃO é a 11 metros 🤯⚽ #curiosidades #futebol",
+   "publicado": "2026-11-09T17:45:42Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
+   "views_total": 1270,
+   "likes_total": 26,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1269,
+    "estimatedMinutesWatched": 229,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 81.48,
+    "subscribersGained": 3,
+    "likes": 26,
+    "comments": 1,
     "shares": 1
    }
   }

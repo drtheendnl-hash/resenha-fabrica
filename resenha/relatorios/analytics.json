@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-04T19:43:40+00:00",
+ "gerado_em": "2026-12-05T19:15:30+00:00",
  "periodo": {
-  "startDate": "2026-11-06",
-  "endDate": "2026-12-03"
+  "startDate": "2026-11-07",
+  "endDate": "2026-12-04"
  },
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "65",
-  "views_total": "51357",
-  "videos": "53"
+  "inscritos": "73",
+  "views_total": "55549",
+  "videos": "57"
  },
  "por_dia": [
-  {
-   "day": "2026-11-06",
-   "views": 0,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0
-  },
   {
    "day": "2026-11-07",
    "views": 0,
@@ -301,7 +289,7 @@
   },
   {
    "day": "2026-11-30",
-   "views": 3015,
+   "views": 3016,
    "estimatedMinutesWatched": 560,
    "averageViewDuration": 18,
    "averageViewPercentage": 62.92,
@@ -322,18 +310,30 @@
    "shares": 0,
    "subscribersGained": 3,
    "subscribersLost": 0
+  },
+  {
+   "day": "2026-12-02",
+   "views": 2348,
+   "estimatedMinutesWatched": 375,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 58.41,
+   "likes": 29,
+   "comments": 3,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 46670,
-   "estimatedMinutesWatched": 10031,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 67.53,
-   "likes": 663,
-   "comments": 34,
+   "views": 49019,
+   "estimatedMinutesWatched": 10407,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 67.15,
+   "likes": 692,
+   "comments": 37,
    "shares": 10,
-   "subscribersGained": 75,
+   "subscribersGained": 78,
    "subscribersLost": 17
   }
  ],
@@ -379,10 +379,10 @@
   },
   {
    "video": "CIY5s8P0LCE",
-   "views": 1411,
-   "estimatedMinutesWatched": 361,
+   "views": 1416,
+   "estimatedMinutesWatched": 362,
    "averageViewDuration": 24,
-   "averageViewPercentage": 69.2,
+   "averageViewPercentage": 69.26,
    "likes": 53,
    "comments": 1,
    "shares": 4,
@@ -453,7 +453,7 @@
    "shares": 1,
    "subscribersGained": 3,
    "subscribersLost": 0,
-   "titulo": null
+   "titulo": "O pênalti NÃO é a 11 metros 🤯⚽ #curiosidades #futebol"
   },
   {
    "video": "TZqV1VIFjLk",
@@ -496,7 +496,7 @@
   },
   {
    "video": "VKf8C3J2yLc",
-   "views": 1223,
+   "views": 1225,
    "estimatedMinutesWatched": 239,
    "averageViewDuration": 21,
    "averageViewPercentage": 73.02,
@@ -522,7 +522,7 @@
   },
   {
    "video": "ZZk0vyzki9E",
-   "views": 1185,
+   "views": 1187,
    "estimatedMinutesWatched": 256,
    "averageViewDuration": 25,
    "averageViewPercentage": 45.41,
@@ -548,7 +548,7 @@
   },
   {
    "video": "ph7xnLZqCnQ",
-   "views": 1135,
+   "views": 1137,
    "estimatedMinutesWatched": 233,
    "averageViewDuration": 21,
    "averageViewPercentage": 58.81000000000001,
@@ -574,10 +574,10 @@
   },
   {
    "video": "rncBdQKdAUk",
-   "views": 1116,
+   "views": 1118,
    "estimatedMinutesWatched": 154,
    "averageViewDuration": 17,
-   "averageViewPercentage": 61.56,
+   "averageViewPercentage": 61.44,
    "likes": 14,
    "comments": 0,
    "shares": 0,
@@ -622,7 +622,7 @@
    "shares": 0,
    "subscribersGained": 4,
    "subscribersLost": 0,
-   "titulo": "Os 3 jogos do fim de semana ⚽📅 #seleção #vasco #brasileirão"
+   "titulo": null
   },
   {
    "video": "4zVt8DUtoW0",
@@ -639,10 +639,10 @@
   },
   {
    "video": "TFeIAbEPtaY",
-   "views": 1031,
+   "views": 1034,
    "estimatedMinutesWatched": 157,
    "averageViewDuration": 12,
-   "averageViewPercentage": 52.87,
+   "averageViewPercentage": 52.81,
    "likes": 25,
    "comments": 2,
    "shares": 0,
@@ -677,11 +677,24 @@
    "titulo": "Palmeiras a 6 jogos de algo que NINGUÉM fez 🏆🏆🏆 #palmeiras #libertadores"
   },
   {
+   "video": "0USrwxNe-MI",
+   "views": 1008,
+   "estimatedMinutesWatched": 154,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 56.35,
+   "likes": 9,
+   "comments": 2,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Quarta decide tudo: quem escapa do Z4? 😬 #brasileirao #shorts"
+  },
+  {
    "video": "RjvsgElfwYA",
-   "views": 1005,
+   "views": 1007,
    "estimatedMinutesWatched": 250,
    "averageViewDuration": 28,
-   "averageViewPercentage": 67.58,
+   "averageViewPercentage": 67.36,
    "likes": 9,
    "comments": 0,
    "shares": 0,
@@ -703,6 +716,19 @@
    "titulo": "FIM DE SEMANA INSANO: Fla campeão, Remo rebaixado, virada do Barça e goleada no United ⚽ #shorts"
   },
   {
+   "video": "FTxyXyrt3Jo",
+   "views": 986,
+   "estimatedMinutesWatched": 174,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 52.76,
+   "likes": 20,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts"
+  },
+  {
    "video": "x0l8fzUgi08",
    "views": 984,
    "estimatedMinutesWatched": 214,
@@ -716,17 +742,17 @@
    "titulo": "TIRARAM O TÍTULO… E DEVOLVERAM! 🏆 Senegal x Marrocos + Champions pegando fogo #shorts"
   },
   {
-   "video": "FTxyXyrt3Jo",
-   "views": 982,
-   "estimatedMinutesWatched": 174,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 52.76,
-   "likes": 20,
-   "comments": 1,
+   "video": "UgHve2TTVmc",
+   "views": 942,
+   "estimatedMinutesWatched": 158,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 65.78,
+   "likes": 7,
+   "comments": 0,
    "shares": 0,
-   "subscribersGained": 1,
+   "subscribersGained": 2,
    "subscribersLost": 0,
-   "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts"
+   "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts"
   },
   {
    "video": "hBM6kf-ECBw",
@@ -739,7 +765,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "subscribersLost": 0,
-   "titulo": "Carlos Miguel pegou 2 e o Palmeiras tá na FINAL 🧤🏆 #palmeiras #copadobrasil"
+   "titulo": null
   },
   {
    "video": "njRWs0uv7WA",
@@ -756,7 +782,7 @@
   },
   {
    "video": "T7WIaQVrltE",
-   "views": 905,
+   "views": 906,
    "estimatedMinutesWatched": 117,
    "averageViewDuration": 16,
    "averageViewPercentage": 53.839999999999996,
@@ -769,7 +795,7 @@
   },
   {
    "video": "l6egsmQcDj8",
-   "views": 891,
+   "views": 895,
    "estimatedMinutesWatched": 90,
    "averageViewDuration": 16,
    "averageViewPercentage": 85.07,
@@ -795,16 +821,29 @@
   },
   {
    "video": "6-zVhKKv668",
-   "views": 830,
-   "estimatedMinutesWatched": 112,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 56.66,
-   "likes": 5,
+   "views": 840,
+   "estimatedMinutesWatched": 113,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 56.74,
+   "likes": 6,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "Goleiro pode fazer gol com a mão? 🧤🤔 #regrasdofutebol #shorts"
+  },
+  {
+   "video": "eich-0a0Bg4",
+   "views": 827,
+   "estimatedMinutesWatched": 136,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 59.040000000000006,
+   "likes": 13,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Final da Copa do Brasil em JOGO ÚNICO pela 1ª vez 🏆 #copadobrasil #shorts"
   },
   {
    "video": "OJON7Um_UIs",
@@ -821,11 +860,11 @@
   },
   {
    "video": "gaMAXYggI6E",
-   "views": 701,
-   "estimatedMinutesWatched": 50,
+   "views": 709,
+   "estimatedMinutesWatched": 51,
    "averageViewDuration": 14,
-   "averageViewPercentage": 59.11,
-   "likes": 10,
+   "averageViewPercentage": 58.67,
+   "likes": 12,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
@@ -834,10 +873,10 @@
   },
   {
    "video": "Buvkteecfl4",
-   "views": 657,
+   "views": 658,
    "estimatedMinutesWatched": 52,
    "averageViewDuration": 17,
-   "averageViewPercentage": 58.36,
+   "averageViewPercentage": 58.160000000000004,
    "likes": 4,
    "comments": 0,
    "shares": 0,
@@ -846,21 +885,8 @@
    "titulo": "Enrolou no lateral? 5 SEGUNDOS e a bola é do adversário ⏱️ #regras #arbitragem #shorts"
   },
   {
-   "video": "UgHve2TTVmc",
-   "views": 577,
-   "estimatedMinutesWatched": 93,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 68.56,
-   "likes": 3,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts"
-  },
-  {
    "video": "01BTRQlBsVM",
-   "views": 411,
+   "views": 412,
    "estimatedMinutesWatched": 55,
    "averageViewDuration": 17,
    "averageViewPercentage": 57.22999999999999,
@@ -937,6 +963,19 @@
    "titulo": "O que a 34ª rodada mudou no Brasileirão ⚽📊 #brasileirão #flamengo #corinthians"
   },
   {
+   "video": "qHd_NldywgA",
+   "views": 102,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 62.78,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts"
+  },
+  {
    "video": "VWYhofuLAYo",
    "views": 82,
    "estimatedMinutesWatched": 61,
@@ -948,45 +987,32 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "Flamengo campeão, Boca campeão e agora a final do Palmeiras na Libertadores"
-  },
-  {
-   "video": "UpXndCRtnWg",
-   "views": 10,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 68.04,
-   "likes": 1,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "FLAMENGO CAMPEÃO BRASILEIRO! Palmeiras 1x1 e título com 2 rodadas de sobra 🏆 #shorts"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 44273,
-   "estimatedMinutesWatched": 9473
+   "views": 46493,
+   "estimatedMinutesWatched": 9831
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2016,
-   "estimatedMinutesWatched": 408
+   "views": 2126,
+   "estimatedMinutesWatched": 423
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 160,
+   "views": 161,
    "estimatedMinutesWatched": 53
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 69,
-   "estimatedMinutesWatched": 12
+   "views": 77,
+   "estimatedMinutesWatched": 13
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 66,
+   "views": 69,
    "estimatedMinutesWatched": 13
   },
   {
@@ -1000,14 +1026,14 @@
    "estimatedMinutesWatched": 3
   },
   {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 9,
+   "estimatedMinutesWatched": 5
+  },
+  {
    "insightTrafficSourceType": "NOTIFICATION",
    "views": 9,
    "estimatedMinutesWatched": 3
-  },
-  {
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 8,
-   "estimatedMinutesWatched": 5
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",
