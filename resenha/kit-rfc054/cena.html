@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc054. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.verdao,K.ver,K.am,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Neymar ligou para um velho parceiro de taças: o Ganso.", "ligou"], ["O convite é pra voltar a jogar no Santos em dois mil e vinte e sete.", "santos"], ["Segundo Neymar, se ele topar, é só falar com o CEO, assinar o contrato e já era.", "contrato"], ["E o Ganso? Disse que os dois estão conversando. Mas nada foi assinado.", "conversando"], ["O contrato dele com o Fluminense acaba no fim de dezembro, e o clube tenta renovar.", "dezembro"], ["Juntos no Santos, eles ganharam a Copa do Brasil de dois mil e dez e a Libertadores de dois mil e onze.", "libertadores"]];
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'MERCADO DA BOLA',K.ver,170);
+texto('NEYMAR',480,1,180,K.giz,0);texto('LIGOU 📞',690,1,160,K.am,0);escudo('san',W/2,1010,300,p(u,.2,.45),true);
+texto('PRO GANSO',1290,p(u,.55,.7),100,K.giz,14);rodape();}
+function c1(t,l,u){fundo(t,'rgba(242,241,234,.22)');selo(1,'O CONVITE',K.azul,170);
+escudo('san',W/2,570,320,p(u,.05,.25),true);texto('VOLTAR AO',900,p(u,.3,.45),100,K.giz,14);texto('SANTOS',1040,p(u,.4,.55),170,K.am,18);texto('EM 2027',1230,p(u,.65,.8),110,K.giz,14);rodape();}
+function c2(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'PALAVRA DE NEYMAR',K.azul,170);
+aspas(['SÓ FALAR','COM O CEO,','ASSINAR O','CONTRATO','E JÁ ERA'],'NEYMAR',560,p(u,.1,.35));rodape();}
+function c3(t,l,u){fundo(t,'rgba(0,140,80,.38)');selo(1,'E O GANSO?',K.verdao,170);
+emoji('💬',W/2,540,280,p(u,.05,.22));texto('ESTAMOS',860,p(u,.3,.45),120,K.giz,14);texto('CONVERSANDO',1010,p(u,.38,.55),110,K.am,16);
+carimbo('NADA ASSINADO',W/2,1210,p(u,.5,.62),K.ver,100,-.05);rodape();}
+function c4(t,l,u){fundo(t,'rgba(138,20,60,.45)');selo(1,'CONTRATO',K.ver,170);
+escudo('flu',W/2,570,300,p(u,.05,.25),true);texto('ACABA EM',900,p(u,.25,.4),100,K.giz,14);texto('DEZEMBRO',1060,p(u,.35,.5),160,K.am,18);texto('FLU TENTA RENOVAR',1240,p(u,.6,.75),64,K.giz,10);rodape();}
+function c5(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'A DUPLA NO SANTOS',K.ver,170);
+emoji('🏆',310,590,230,p(u,.2,.38));emoji('🏆',770,590,230,p(u,.55,.72));
+texto('COPA DO BRASIL',900,p(u,.2,.35),84,K.giz,14);texto('2010',1010,p(u,.25,.4),120,K.am,16);
+texto('LIBERTADORES',1160,p(u,.55,.7),84,K.giz,14);texto('2011',1280,p(u,.6,.75),120,K.am,16);rodape();}
+const CENAS=[c0,c1,c2,c3,c4,c5];
+iniciarPecas(["flu", "san"]);
+</script></body></html>

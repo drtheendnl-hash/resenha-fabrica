@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc055. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.azul,K.ver,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Amanhã o Palmeiras pode alcançar o Grêmio em taças da Copa do Brasil.", "alcançar"], ["O Grêmio tem cinco títulos, mas não ganha desde dois mil e dezesseis. O Palmeiras tem quatro.", "cinco"], ["Se o Grêmio vencer, chega a seis e iguala o Cruzeiro, o maior campeão.", "seis"], ["Atenção nos desfalques: Piquerez é dúvida no Palmeiras, e Nardoni no Grêmio.", "dúvida"], ["Quatro da tarde, em Brasília, jogo único. Empatou, vai direto pros pênaltis.", "pênaltis"]];
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'FINAL É AMANHÃ',K.ver,170);
+texto('VALE',460,1,150,K.giz,0);texto('A QUINTA?',640,1,160,K.am,0);
+escudo('pal',310,990,260,p(u,.15,.4),true);escudo('gre',770,990,260,p(u,.22,.47),true);texto('x',990,p(u,.3,.5),100,K.giz,0);
+texto('COPA DO BRASIL',1280,p(u,.5,.65),80,K.giz,12);rodape();}
+function c1(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'TÍTULOS',K.azul,170);
+escudo('gre',310,620,260,p(u,.05,.22),true);escudo('pal',770,620,260,p(u,.6,.76),true);
+X.save();X.globalAlpha=cl(p(u,.15,.3)*2);txt('5',310,950,260,K.am,{borda:20});X.restore();
+X.save();X.globalAlpha=cl(p(u,.7,.84)*2);txt('4',770,950,260,K.giz,{borda:20});X.restore();
+texto('GRÊMIO SEM A TAÇA',1160,p(u,.35,.5),72,K.giz,12);texto('DESDE 2016',1260,p(u,.4,.55),96,K.am,14);rodape();}
+function c2(t,l,u){fundo(t,'rgba(0,90,200,.4)');selo(1,'SE O GRÊMIO VENCER',K.azul,170);
+escudo('gre',290,640,270,p(u,.05,.25),true);escudo('cru',790,640,270,p(u,.45,.65),true);texto('=',650,p(u,.4,.55),160,K.am,0);
+texto('6 TÍTULOS',980,p(u,.3,.45),170,K.am,18);texto('IGUALA O MAIOR',1160,p(u,.55,.7),80,K.giz,12);texto('CAMPEÃO',1260,p(u,.6,.75),80,K.giz,12);rodape();}
+function c3(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'DÚVIDAS',K.ver,170);
+escudo('pal',250,630,220,p(u,.2,.38),true);X.save();X.globalAlpha=cl(p(u,.25,.4)*2);txt('PIQUEREZ',700,630,100,K.giz,{borda:14});X.restore();
+escudo('gre',250,990,220,p(u,.62,.78),true);X.save();X.globalAlpha=cl(p(u,.66,.8)*2);txt('NARDONI',700,990,100,K.giz,{borda:14});X.restore();
+texto('🩹 AINDA INCERTOS',1250,p(u,.75,.9),64,K.am,10);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'DOMINGO · 16H',K.ver,170);
+emoji('🏟️',W/2,520,270,p(u,.05,.22));texto('MANÉ GARRINCHA',830,p(u,.15,.3),90,K.giz,14);texto('BRASÍLIA · JOGO ÚNICO',940,p(u,.25,.4),58,K.giz,10);
+texto('EMPATOU?',1110,p(u,.55,.68),100,K.giz,14);texto('PÊNALTIS',1260,p(u,.65,.8),160,K.am,18);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["pal", "gre", "cru"]);
+</script></body></html>
