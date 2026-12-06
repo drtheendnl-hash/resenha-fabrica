@@ -9,7 +9,7 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 02/12 (qua) | ~23h30 | Resultado da última rodada | Quem caiu, quem escapou, vaga na Libertadores | rfc048 (Botafogo e Inter rebaixados; publicado 03/12 00h00) |
 | 04/12 (sex) | 20h | Final da Copa do Brasil Sub-20: Atlético-MG 2 x 2 Palmeiras (5 x 3 pên.) | Título | rfc053 (vigia) |
 | 06/12 (dom) | 16h | Final da Copa do Brasil: Palmeiras x Grêmio, Mané Garrincha (Brasília) | Jogo único | rfc043 (agenda); rfc050 (vaga do Grêmio nos grupos); rfc052 (premiação, aguardando aprovação). Horário 16h confirmado em 04/12 (GCMais, TMC, Nosso Palestra, Tribuna de Jundiaí). rfc055 (prévia de véspera, agendada 05/12 20h45) |
-| 06/12 (dom) | ~18h | Resultado da final | Campeão da Copa do Brasil | vigia |
+| 06/12 (dom) | ~18h | Resultado da final | Campeão da Copa do Brasil | rfc057 (vigia; Palmeiras 2 x 1 Grêmio, publicado 06/12 ~19h50) |
 | 09/12 (qua) | 14h | Copa Intercontinental: Palmeiras x Toluca, Doha | Estreia do campeão da Libertadores | rfc043 (agenda) |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
