@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc056. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.ver,K.azul,K.azul,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Pra pegar o PSG, o Palmeiras precisa ganhar dois jogos. O primeiro é quarta, no Catar.", "dois"], ["Quarta, às duas da tarde em Brasília: Palmeiras contra o Toluca, do México, o Derby das Américas.", "quarta"], ["Se vencer, enfrenta o Mamelodi Sundowns, da África do Sul, no sábado, dia doze.", "sábado"], ["Passou? Aí vem o PSG, na final, dia dezesseis.", "PSG"], ["Três jogos em oito dias, no Catar.", "oito"]];
+function c0(t,l,u){fundo(t,'rgba(0,150,70,.35)');selo(1,'COPA INTERCONTINENTAL',K.ver,170);
+texto('2 JOGOS',470,1,170,K.am,18);texto('ATÉ O PSG',650,1,130,K.giz,0);
+escudo('pal',310,1010,260,p(u,.15,.4),true);escudo('psg',770,1010,260,p(u,.25,.5),true);texto('x',1010,p(u,.3,.5),100,K.giz,0);
+texto('QUARTA, NO CATAR',1290,p(u,.55,.7),76,K.giz,12);rodape();}
+function c1(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'QUARTA · 14H',K.ver,170);
+escudo('pal',290,640,260,p(u,.05,.22),true);escudo('tol',790,640,260,p(u,.2,.4),true);texto('x',640,p(u,.3,.45),120,K.giz,0);
+texto('DERBY DAS AMÉRICAS',960,p(u,.4,.55),84,K.am,14);texto('DOHA · BRASÍLIA',1100,p(u,.5,.65),64,K.giz,10);texto('ESTÁDIO JASSIM BIN HAMAD',1200,p(u,.6,.75),48,K.giz,8);rodape();}
+function c2(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'SE VENCER',K.azul,170);
+escudo('pal',290,640,260,p(u,.05,.22),true);escudo('sun',790,640,260,p(u,.3,.5),true);texto('x',640,p(u,.3,.45),120,K.giz,0);
+texto('MAMELODI SUNDOWNS',960,p(u,.45,.6),84,K.am,14);texto('ÁFRICA DO SUL',1070,p(u,.5,.65),64,K.giz,10);texto('SÁBADO · 12/12',1230,p(u,.6,.75),90,K.giz,14);rodape();}
+function c3(t,l,u){fundo(t,'rgba(0,50,160,.45)');selo(1,'A FINAL',K.ver,170);
+escudo('psg',W/2,700,360,p(u,.1,.35),true);texto('PSG',1080,p(u,.35,.5),150,K.am,18);texto('16 DE DEZEMBRO',1240,p(u,.5,.65),90,K.giz,14);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'MARATONA',K.ver,170);
+texto('3 JOGOS',700,p(u,.05,.25),190,K.am,18);texto('EM 8 DIAS',930,p(u,.25,.45),130,K.giz,14);texto('NO CATAR',1120,p(u,.5,.7),100,K.giz,12);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["pal", "tol", "sun", "psg"]);
+</script></body></html>
