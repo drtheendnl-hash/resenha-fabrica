@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc057. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.azul,K.ver,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["O Palmeiras é pentacampeão da Copa do Brasil: dois a um no Grêmio, em Brasília.", "pentacampeão"], ["Flaco López abriu de pênalti, aos vinte e quatro minutos, e Jhon Arias ampliou aos trinta e nove.", "pênalti"], ["O Grêmio descontou aos trinta e três do segundo tempo, mas não achou o empate.", "descontou"], ["E o Palmeiras ainda terminou com um a menos, depois da expulsão de Vitor Roque.", "expulsão"], ["É o quinto título, depois de mil novecentos e noventa e oito, doze, quinze e vinte.", "quinto"]];
+function c0(t,l,u){if(!fundoFoto('festa',u,.6))fundo(t,'rgba(255,210,31,.3)');selo(1,'CAMPEÃO',K.ver,170);
+texto('PENTA!',460,1,230,K.am,0);
+escudo('pal',310,900,260,p(u,.15,.4),true);escudo('gre',770,900,260,p(u,.22,.47),true);
+texto('2 x 1',1220,p(u,.4,.6),170,K.giz,12);texto('COPA DO BRASIL',1360,p(u,.55,.7),70,K.giz,12);rodape();}
+function c1(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'1º TEMPO',K.azul,170);
+escudo('pal',540,560,240,p(u,.05,.2),true);
+texto('FLACO LÓPEZ',860,p(u,.2,.35),110,K.giz,14);texto("24' · PÊNALTI",980,p(u,.3,.45),70,K.am,12);
+texto('JHON ARIAS',1160,p(u,.55,.7),110,K.giz,14);texto("39'",1280,p(u,.62,.77),110,K.am,14);rodape();}
+function c2(t,l,u){fundo(t,'rgba(0,90,200,.4)');selo(1,'2º TEMPO',K.azul,170);
+escudo('gre',540,640,260,p(u,.05,.25),true);texto('GRÊMIO DESCONTA',960,p(u,.25,.4),92,K.giz,14);
+texto("33'",1130,p(u,.4,.55),230,K.am,18);texto('2 x 1',1330,p(u,.6,.75),110,K.giz,12);rodape();}
+function c3(t,l,u){fundo(t,'rgba(255,65,51,.4)');selo(1,'EXPULSÃO',K.ver,170);
+emoji('🟥',W/2,560,300,p(u,.05,.22));texto('VITOR ROQUE',900,p(u,.2,.35),110,K.giz,14);
+escudo('pal',W/2,1200,230,p(u,.45,.62),true);texto('COM UM A MENOS',1480,p(u,.6,.75),84,K.am,12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,210,31,.35)');selo(1,'5º TÍTULO',K.ver,170);
+emoji('🏆',W/2,520,300,p(u,.05,.22));
+texto('1998 · 2012',860,p(u,.15,.3),100,K.giz,14);texto('2015 · 2020',980,p(u,.3,.45),100,K.giz,14);
+texto('2026',1190,p(u,.55,.7),220,K.am,18);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["pal", "gre", "festa"]);
+</script></body></html>
