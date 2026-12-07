@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc059. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.azul,K.am,K.ver,K.azul,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Terça, às cinco da tarde em Brasília, tem Barcelona contra Manchester City, pela Champions.", "cinco"], ["O Barça é o quarto, com doze pontos. O City é o oitavo, com dez.", "quarto"], ["Os oito primeiros vão direto pras oitavas de final. Do nono ao vigésimo quarto, é playoff.", "oito"], ["Ou seja: o City está na última vaga do grupo dos oito, e joga no Camp Nou.", "última"], ["A TV aberta passa, no SBT. Tem também na TNT e no HBO Max.", "SBT"]];
+function c0(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'CHAMPIONS LEAGUE',K.azul,170);
+escudo('bar',310,760,300,p(u,.1,.3),true);escudo('mci',770,760,300,p(u,.2,.4),true);texto('x',760,p(u,.3,.45),110,K.giz,0);
+texto('TERÇA · 17H',1130,p(u,.5,.7),110,K.am,14);texto('HORÁRIO DE BRASÍLIA',1250,p(u,.6,.8),50,K.giz,10);rodape();}
+function c1(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'TABELA',K.ver,170);
+escudo('bar',290,640,240,p(u,.05,.2),true);texto('4º · 12 PTS',900,p(u,.15,.35),100,K.am,12);
+escudo('mci',790,1130,240,p(u,.4,.55),true);texto('8º · 10 PTS',1390,p(u,.5,.7),100,K.am,12);rodape();}
+function c2(t,l,u){fundo(t,'rgba(0,150,70,.35)');selo(1,'OITAVAS',K.ver,170);
+texto('TOP 8',620,p(u,.05,.25),190,K.am,18);texto('DIRETO PRAS OITAVAS',860,p(u,.25,.4),80,K.giz,10);
+texto('9º AO 24º',1070,p(u,.5,.65),130,K.am,14);texto('PLAYOFF',1230,p(u,.6,.75),110,K.giz,14);rodape();}
+function c3(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'NA LINHA',K.azul,170);
+escudo('mci',W/2,700,320,p(u,.05,.25),true);texto('8º LUGAR',1050,p(u,.25,.45),130,K.am,16);texto('ÚLTIMA VAGA DO TOP 8',1220,p(u,.5,.7),70,K.giz,10);rodape();}
+function c4(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'ONDE ASSISTIR',K.ver,170);
+texto('SBT',620,p(u,.05,.25),190,K.am,18);texto('TV ABERTA · 16H45',840,p(u,.2,.4),64,K.giz,10);
+texto('TNT',1010,p(u,.4,.6),120,K.giz,14);texto('HBO MAX',1180,p(u,.55,.75),120,K.giz,14);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["bar", "mci"]);
+</script></body></html>

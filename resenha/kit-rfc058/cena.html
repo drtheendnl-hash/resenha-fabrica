@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc058. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.ver,K.azul,K.azul,K.am];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Oito brasileiros na Libertadores de dois mil e vinte e sete. Mas dois ainda precisam jogar a Pré.", "Pré"], ["Seis já estão na fase de grupos: Flamengo, Palmeiras, Cruzeiro, Fluminense, Bahia e Grêmio.", "seis"], ["Santos e Athletico-PR ficaram com a Pré-Libertadores.", "Santos"], ["Eles entram na segunda fase, nos dias dezessete e vinte e quatro de fevereiro.", "fevereiro"], ["E o sorteio dos grupos só acontece em dezessete de março.", "março"]];
+function c0(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'LIBERTADORES 2027',K.ver,170);
+texto('8 BRASILEIROS',560,1,150,K.am,16);texto('2 AINDA NA PRÉ',760,p(u,.3,.5),110,K.giz,12);rodape();}
+function c1(t,l,u){fundo(t,'rgba(0,150,70,.35)');selo(1,'DIRETO NOS GRUPOS',K.ver,170);
+const xs=[240,540,840],ys=[560,860],ks=['fla','pal','cru','flu','bah','gre'];
+ks.forEach((k,i)=>escudo(k,xs[i%3],ys[Math.floor(i/3)],230,p(u,.05+i*.11,.22+i*.11),true));
+texto('6 CLASSIFICADOS',1200,p(u,.75,.9),84,K.am,14);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'PRÉ-LIBERTADORES',K.azul,170);
+escudo('san',290,700,300,p(u,.1,.3),true);escudo('cap',790,700,300,p(u,.25,.45),true);
+texto('SANTOS · ATHLETICO-PR',1030,p(u,.5,.7),70,K.am,10);rodape();}
+function c3(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'2ª FASE',K.azul,170);
+texto('17 E 24',640,p(u,.1,.3),190,K.am,18);texto('DE FEVEREIRO',880,p(u,.3,.5),110,K.giz,14);
+escudo('san',290,1180,200,p(u,.5,.65),true);escudo('cap',790,1180,200,p(u,.55,.7),true);rodape();}
+function c4(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'SORTEIO DOS GRUPOS',K.ver,170);
+texto('17 DE MARÇO',700,p(u,.1,.35),150,K.am,18);texto('DE 2027',910,p(u,.35,.55),110,K.giz,14);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["fla", "pal", "cru", "flu", "bah", "gre", "san", "cap"]);
+</script></body></html>
