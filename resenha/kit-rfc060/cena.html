@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc060. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.ver,K.azul,K.am,K.azul];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["O goleiro do Brasil pegou três pênaltis. E mesmo assim, o Brasil caiu na Copa do Mundo Sub dezessete.", "três"], ["Foi zero a zero com a Itália, nas quartas de final. Teve até pênalti pro Brasil, anulado depois da revisão.", "anulado"], ["Na disputa, três a dois pra Itália. O goleiro deles também pegou três, e o Brasil ainda acertou a trave.", "trave"], ["E olha a campanha: cinco vitórias e um empate, treze gols marcados e só um sofrido.", "cinco"], ["O Brasil sai sem perder nenhum jogo no tempo normal. Agora, a Itália pega a França na semifinal.", "perder"]];
+function c0(t,l,u){fundo(t,'rgba(0,150,70,.35)');selo(1,'COPA DO MUNDO SUB-17',K.azul,170);
+texto('3 PÊNALTIS',520,1,150,K.am,0);texto('DEFENDIDOS',690,p(u,.1,.25),110,K.giz,12);
+emoji('🧤',W/2,950,260,p(u,.2,.4));carimbo('E CAIU!',W/2,1270,p(u,.42,.6),K.ver,140);rodape();}
+function c1(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'QUARTAS DE FINAL',K.azul,170);
+emoji('🇧🇷',290,600,230,p(u,.05,.2));emoji('🇮🇹',790,600,230,p(u,.1,.25));texto('0 x 0',900,p(u,.2,.35),180,K.am,14);
+texto('PÊNALTI PRO BRASIL',1140,p(u,.5,.65),76,K.giz,10);texto('ANULADO',1300,p(u,.65,.8),130,K.ver,12);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'NOS PÊNALTIS',K.ver,170);
+emoji('🇮🇹',290,560,220,p(u,.02,.18));emoji('🇧🇷',790,560,220,p(u,.05,.2));texto('3 x 2',880,p(u,.1,.25),210,K.am,16);
+texto('3 DEFESAS PRA CADA',1130,p(u,.4,.55),76,K.giz,10);texto('E 1 NA TRAVE',1290,p(u,.65,.8),100,K.am,12);rodape();}
+function c3(t,l,u){fundo(t,'rgba(255,210,31,.3)');selo(1,'A CAMPANHA',K.azul,170);
+texto('5 VITÓRIAS',560,p(u,.05,.25),140,K.am,14);texto('1 EMPATE',740,p(u,.2,.4),110,K.giz,12);
+texto('13 GOLS',1050,p(u,.45,.6),150,K.am,14);texto('SÓ 1 SOFRIDO',1240,p(u,.65,.8),96,K.giz,12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'FIM DA LINHA',K.ver,170);
+emoji('🇧🇷',W/2,500,240,p(u,.02,.2));texto('SEM PERDER',760,p(u,.15,.3),130,K.am,14);texto('NO TEMPO NORMAL',900,p(u,.25,.4),80,K.giz,10);
+texto('SEMIFINAL',1100,p(u,.55,.7),80,K.giz,10);emoji('🇮🇹',290,1290,190,p(u,.6,.75));texto('x',1290,p(u,.65,.8),100,K.giz,0);emoji('🇫🇷',790,1290,190,p(u,.65,.8));rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas([]);
+</script></body></html>

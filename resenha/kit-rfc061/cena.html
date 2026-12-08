@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc061. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.ver,K.am,K.azul];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Amanhã é tudo ou nada: se o Palmeiras perder pro Toluca, acabou o sonho do título mundial.", "nada"], ["O jogo é nesta quarta, às duas da tarde de Brasília, em Doha. O Toluca é o atual campeão da Concacaf.", "quarta"], ["Do outro lado tem um velho conhecido: o zagueiro Luan, que jogou no Palmeiras por sete temporadas.", "Luan"], ["O Verdão viajou sem o Paulinho. E, se empatar, tem prorrogação e depois pênaltis.", "prorrogação"], ["Quem vencer pega o Mamelodi Sundowns no sábado, por uma vaga na final contra o PSG.", "PSG"]];
+function c0(t,l,u){fundo(t,'rgba(0,150,70,.35)');selo(1,'AMANHÃ',K.ver,170);
+texto('TUDO OU NADA',520,1,118,K.am,0);
+escudo('pal',310,880,300,p(u,.08,.28),true);texto('x',880,p(u,.2,.35),110,K.giz,0);escudo('tol',770,880,300,p(u,.16,.36),true);
+texto('PERDEU, ACABOU',1260,p(u,.4,.6),96,K.giz,12);rodape();}
+function c1(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'INTERCONTINENTAL',K.azul,170);
+texto('QUARTA · 14H',560,p(u,.05,.25),118,K.am,14);texto('BRASÍLIA · EM DOHA',700,p(u,.2,.35),66,K.giz,10);
+escudo('tol',W/2,1000,280,p(u,.45,.62),true);texto('CAMPEÃO DA CONCACAF',1290,p(u,.6,.75),70,K.am,10);rodape();}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');selo(1,'VELHO CONHECIDO',K.ver,170);
+texto('LUAN',640,p(u,.05,.25),230,K.am,18);texto('ZAGUEIRO DO TOLUCA',840,p(u,.2,.4),68,K.giz,10);
+escudo('pal',W/2,1070,230,p(u,.45,.6),true);texto('2017 – 2024',1330,p(u,.6,.75),110,K.giz,12);rodape();}
+function c3(t,l,u){fundo(t,'rgba(0,150,70,.35)');selo(1,'ATENÇÃO',K.azul,170);
+escudo('pal',W/2,540,240,p(u,.02,.18),true);texto('SEM PAULINHO',830,p(u,.1,.25),110,K.am,14);
+texto('EMPATOU?',1050,p(u,.5,.65),100,K.giz,12);texto('PRORROGAÇÃO',1190,p(u,.6,.75),96,K.am,12);texto('E PÊNALTIS',1320,p(u,.68,.82),96,K.am,12);rodape();}
+function c4(t,l,u){fundo(t,'rgba(47,107,255,.35)');selo(1,'O CAMINHO',K.ver,170);
+texto('SÁBADO · 12/12',520,p(u,.05,.2),90,K.giz,12);texto('MAMELODI',700,p(u,.15,.3),130,K.am,14);texto('SUNDOWNS',850,p(u,.2,.35),130,K.am,14);
+emoji('⬇️',W/2,1030,140,p(u,.5,.65));texto('FINAL: PSG',1270,p(u,.6,.78),130,K.giz,14);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["pal", "tol"]);
+</script></body></html>
