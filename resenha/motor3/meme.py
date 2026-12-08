@@ -264,7 +264,7 @@ def voz_ativa(x, lim=.02):
 
 def grupos_de_palavras(txt, max_pal=2, max_car=14):
     """Quebra a fala em pedaços de 1 a 2 palavras (a legenda palavra por palavra do estilo meme)."""
-    pals = [w for w in re.sub(r"\.{2,}|…", " ", txt).split() if w]
+    pals = [w for w in re.sub(r"\.{2,}|…", ",", txt).replace(" ,", ",").split() if w]
     out, atual = [], []
     for w in pals:
         if atual and (len(atual) >= max_pal or len(" ".join(atual + [w])) > max_car):
