@@ -8,7 +8,7 @@ import numpy as np
 import drive
 from faster_whisper import WhisperModel
 
-m = WhisperModel("small", device="cpu", compute_type="int8")
+m = WhisperModel("medium", device="cpu", compute_type="int8")
 for f in drive.listar():
     if not f["name"].lower().endswith(".mp3"):
         continue
@@ -17,7 +17,11 @@ for f in drive.listar():
         continue
     pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(dst), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout
     audio = np.frombuffer(pcm, dtype=np.float32)
-    segs, info = m.transcribe(audio, language="pt", word_timestamps=True, vad_filter=False)
+    n = int(.25 * 16000)
+    print("energia (0,25 s):", " ".join(f"{float(np.sqrt(np.mean(audio[i:i + n] ** 2))) * 100:.0f}" for i in range(0, len(audio) - n, n)))
+    segs, info = m.transcribe(audio, language="pt", word_timestamps=True, vad_filter=False, beam_size=5, condition_on_previous_text=False,
+                              no_speech_threshold=0.95, log_prob_threshold=-3.0, temperature=[0.0, 0.3, 0.6],
+                              initial_prompt="Meme de futebol, gritos e gírias brasileiras: gol, pênalti, ganhamos, véi, amigo, bicuda, lapada.")
     print("\n=====", f["name"], "dur", round(info.duration, 1))
     for s in segs:
         print(f"[{s.start:5.2f}-{s.end:5.2f}] {s.text.strip()}")
