@@ -296,9 +296,47 @@ def gera_falas(cfg, p):
     return vozes
 
 
+def ambiente(seg, rng=np.random.default_rng(3)):
+    """Cama de estádio bem baixinha (ruído de banda média) para os espaços entre as falas não ficarem mortos."""
+    from scipy.signal import butter, sosfilt
+    n = int(seg * SR); x = rng.normal(0, 1, (n, 2))
+    x = sosfilt(butter(2, [200 / (SR / 2), 2200 / (SR / 2)], "band", output="sos"), x, axis=0)
+    t = np.arange(n) / SR
+    return x * (1 + .2 * np.sin(2 * np.pi * .35 * t))[:, None] / (np.std(x) + 1e-9) * .5
+
+
+def recorta_trilha(x, de, ate, folga=.12):
+    """Corta [de, ate] da trilha prendendo as pontas no ponto mais quieto perto (±folga s): nunca corta no meio de uma palavra."""
+    n = int(.01 * SR); env = np.sqrt(np.convolve(np.mean(x ** 2, axis=1), np.ones(n) / n, "same"))
+    def quieto(t):
+        a, b = max(0, int((t - folga) * SR)), min(len(x) - 1, int((t + folga) * SR))
+        return a + int(np.argmin(env[a:b])) if b > a else int(t * SR)
+    i, j = quieto(de), quieto(ate)
+    y = x[i:j].copy(); f = int(.012 * SR)
+    y[:f] *= np.linspace(0, 1, f)[:, None]; y[-f:] *= np.linspace(1, 0, f)[:, None]
+    return y, i / SR
+
+
+def mapa_trilha(clipes, t_src):
+    """Instante da trilha original -> instante no vídeo (pelo trecho que o contém)."""
+    for c in clipes:
+        if c["de"] - .05 <= t_src <= c["ate"] + .05:
+            return c["t"] + (t_src - c["de"])
+    return None
+
+
 def misturar(cfg, total, p, baixados, vozes=()):
     mix = np.zeros((int(total * SR) + SR, 2), np.float32)
-    if cfg.get("audio"):
+    if cfg.get("audio", {}).get("clipes"):   # EDIÇÃO: cada fala da trilha vai para o ponto certo do vídeo
+        a = cfg["audio"]; x = para_wav(baixados["audio"], p / "_a.wav")
+        if a.get("ambiente"):
+            mix += ambiente(len(mix) / SR)[: len(mix)] * a["ambiente"]
+        for c in a["clipes"]:
+            y, ini_real = recorta_trilha(x, c["de"], c["ate"])
+            i = int(c["t"] * SR); y = y * c.get("g", a.get("ganho", 1.0))
+            mix[i:i + len(y)] += y[: len(mix) - i]
+            print(f"  trilha {c['de']:.2f}-{c['ate']:.2f} (cortada em {ini_real:.2f}) -> vídeo {c['t']:.2f}-{c['t'] + len(y) / SR:.2f}")
+    elif cfg.get("audio"):
         a = cfg["audio"]
         voz = para_wav(baixados["audio"], p / "_a.wav")[: int(a.get("ate", 15.4) * SR)]
         f = int(a.get("fade", .3) * SR); voz[-f:] *= np.linspace(1, 0, f)[:, None]
@@ -380,6 +418,12 @@ def montar(cfg, kit_dir, p):
         f = p / f"placar{k}.png"; placar_png(esc["esq"], esc["dir"], txt).save(f); ims.append((f, 0, 80, t, fim))
     for k, (ini, fim, txt, tam, y) in enumerate(cfg["legendas"]):
         f = p / f"leg{k}.png"; im = texto_png(txt, tam); im.save(f); ims.append((f, 50, int(y - im.height / 2), ini, fim))
+    for nl, (ini, fim, txt, tam, y) in enumerate(cfg.get("legendas_trilha", [])):   # legendas marcadas no tempo da trilha original
+        a0, b0 = mapa_trilha(cfg["audio"]["clipes"], ini), mapa_trilha(cfg["audio"]["clipes"], fim - .01)
+        if a0 is None or b0 is None:
+            sys.exit(f"legenda '{txt}' fora dos trechos da trilha")
+        f = p / f"legt{nl}.png"; im = texto_png(txt, tam); im.save(f)
+        ims.append((f, 50, int(y - im.height / 2), round(a0, 3), round(b0 + .01, 3)))
     c = cfg["cta"]; cdur = 0.0
     f = p / "marca.png"; texto_png(cfg["marca"], 34, (255, 255, 255, 150), 3, 700).save(f); ims.append((f, 190, 1860, 0, 999))
     if c.get("cartao"):   # cena final padrão do canal; a duração acompanha a fala
