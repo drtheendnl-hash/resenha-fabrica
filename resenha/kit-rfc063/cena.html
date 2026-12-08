@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc063 (refeito com imagem real; categoria de base: sem foto de jogador, só estádio/bola/rede/taça e escudos). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.am,K.ver,K.azul,K.am,K.azul];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["O goleiro do Brasil pegou três pênaltis. E mesmo assim, o Brasil caiu na Copa do Mundo Sub dezessete.", "três"], ["Foi zero a zero com a Itália, nas quartas de final. Teve até pênalti pro Brasil, anulado depois da revisão.", "anulado"], ["Na disputa, três a dois pra Itália. O goleiro deles também pegou três, e o Brasil ainda acertou a trave.", "trave"], ["E olha a campanha: cinco vitórias e um empate, treze gols marcados e só um sofrido.", "cinco"], ["O Brasil sai sem perder nenhum jogo no tempo normal. Agora, a Itália pega a França na semifinal.", "perder"]];
+// fundo com 2 fotos em crossfade (a em 0..m, b depois); cai no fundo de cartão se nenhuma foto veio
+function foto2(a,b,u,t,tom,m=.5,esc=.5){
+  const ia=FT[a],ib=FT[b];if(!ia&&!ib){fundo(t,tom);return false;}
+  fundo(t,tom);
+  if(ia&&ib){const q=cl((u-m+.08)/.16);fundoFoto(a,u,esc);if(q>0){X.save();X.globalAlpha=q;fundoFoto(b,u,esc);X.restore();}return true;}
+  return fundoFoto(ia?a:b,u,esc);}
+function c0(t,l,u){foto2('rede','bola',u,t,'rgba(0,150,70,.35)',.6,.5);selo(1,'COPA DO MUNDO SUB-17',K.azul,170);
+texto('3 PÊNALTIS',520,1,150,K.am,0);texto('DEFENDIDOS',690,p(u,.1,.25),110,K.giz,12);
+carimbo('E CAIU!',W/2,1270,p(u,.42,.6),K.ver,140);rodape();}
+function c1(t,l,u){foto2('estadio','estadio',u,t,'rgba(47,107,255,.35)',.5,.5);selo(1,'QUARTAS DE FINAL',K.azul,170);
+escudo('bra',300,640,230,p(u,.05,.2),true);escudo('ita',780,640,230,p(u,.1,.25),true);texto('0 x 0',900,p(u,.2,.35),180,K.am,14);
+texto('PÊNALTI PRO BRASIL',1140,p(u,.5,.65),76,K.giz,10);texto('ANULADO',1300,p(u,.65,.8),130,K.ver,12);rodape();}
+function c2(t,l,u){foto2('bola','rede',u,t,'rgba(255,65,51,.35)',.5,.5);selo(1,'NOS PÊNALTIS',K.ver,170);
+escudo('ita',300,600,220,p(u,.02,.18),true);escudo('bra',780,600,220,p(u,.05,.2),true);texto('3 x 2',880,p(u,.1,.25),210,K.am,16);
+texto('3 DEFESAS PRA CADA',1130,p(u,.4,.55),76,K.giz,10);texto('E 1 NA TRAVE',1290,p(u,.65,.8),100,K.am,12);rodape();}
+function c3(t,l,u){foto2('taca','estadio',u,t,'rgba(255,210,31,.3)',.6,.5);selo(1,'A CAMPANHA',K.azul,170);
+texto('5 VITÓRIAS',560,p(u,.05,.25),140,K.am,14);texto('1 EMPATE',740,p(u,.2,.4),110,K.giz,12);
+texto('13 GOLS',1050,p(u,.45,.6),150,K.am,14);texto('SÓ 1 SOFRIDO',1240,p(u,.65,.8),96,K.giz,12);rodape();}
+function c4(t,l,u){foto2('estadio','taca',u,t,'rgba(47,107,255,.35)',.5,.5);selo(1,'FIM DA LINHA',K.ver,170);
+escudo('bra',W/2,520,240,p(u,.02,.2),true);texto('SEM PERDER',780,p(u,.15,.3),130,K.am,14);texto('NO TEMPO NORMAL',920,p(u,.25,.4),80,K.giz,10);
+texto('SEMIFINAL',1120,p(u,.55,.7),80,K.giz,10);escudo('ita',300,1330,190,p(u,.6,.75),true);texto('x',1330,p(u,.65,.8),100,K.giz,0);escudo('fra',780,1330,190,p(u,.65,.8),true);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["bra","ita","fra","rede","bola","estadio","taca"]);
+</script></body></html>
