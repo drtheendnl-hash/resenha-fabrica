@@ -88,3 +88,10 @@ Decisão do Jonatan: o Short mostra a imagem verdadeira de quem é citado, por c
 - Na cena: `retrato('pedro', x, y, w, h, q, 'PEDRO', cor, 'fla')`; o último argumento é o escudo usado se a foto não vier. Liste o nome em `iniciarPecas([...])`.
 - Sempre confira o rosto na imagem de conferência antes de publicar. Lance de jogo (foto da partida) entra do mesmo jeito: `retratos` + `fundoFoto(nome, u)` ou `retrato(...)`.
 - Sites que dão 403 para robô (ex.: band.com.br, bemparana.com.br) são pulados; use outras matérias.
+
+## Padrão de imagem (08/12/2026)
+
+Análise do canal (Studio + métricas): 56,7% dos espectadores deslizam, cada vídeo para perto de 1.000 views e os quadros eram cartões de texto sobre fundo escuro. Novo padrão:
+toda cena com imagem real. `kit-rfc062` é o piloto (fotos de matérias das fontes, `foto2()` com crossfade entre duas fotos na mesma cena, clipes de banco em cenas genéricas).
+Busca de clipe aceita `"excluir": [tags]` (ex.: `["fans","crowd","flag"]`). Lições do piloto: o clipe de banco "soccer fans" trouxe torcida suíça (errado para Palmeiras); foto de jogador de outro time sob um nome
+errado é o risco principal, por isso nome só com `exigir`; `texto(s, y, q, tam, cor, borda)` recebe y e não x.

@@ -27,6 +27,9 @@ Leia antes: `CLAUDE.md` (regras e fluxo) e `resenha/motor3/LEIAME.md`. Hoje (dat
 - **Imagens reais (liberado pelo Jonatan em 03/12/2026):** quando o vídeo cita jogador, técnico, time ou jogo, ponha a foto real. No `CFG` use `"retratos"` com 1 a 3 URLs de matérias que já são fontes
   e `"exigir"` (nome na legenda/título), e na cena a peça `retrato(...)` (detalhes em `resenha/motor3/LEIAME.md`, seção "Retratos reais"). Procure as URLs com WebSearch; prefira Flashscore (legenda descritiva).
   Escudo e foto convivem: o escudo é o plano B se a foto não vier.
+- **Padrão de imagem (08/12/2026):** nenhuma cena só com cartão de texto. Mínimo de 4 fotos reais distintas por vídeo (uma por cena; `retratos` com várias matérias das fontes, uma por foto) e
+  `foto2(a,b,u,t,tom)` no `cena.html` do `kit-rfc062` (fundo com 2 fotos em crossfade) como modelo. Clipe de banco só em cena que não cita time/jogador, com `"excluir": ["fans","crowd","flag"]`.
+  Nome de pessoa sobre a foto só com `exigir` do nome; foto de time ou lance leva legenda genérica. Foto de site que dá 403 é pulada: use outra matéria. Confira tudo na `conferencia.jpg` e na `previa.jpg`.
 - Salve no `main`: `git add resenha/kit-<id> && git commit -m "rfcNNN: <tema>" && git pull --rebase origin main && git push origin HEAD:main`. Se rejeitar por número, renumere.
 
 ## 4. Render

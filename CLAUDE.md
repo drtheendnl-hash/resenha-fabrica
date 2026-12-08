@@ -31,6 +31,10 @@ Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jo
   `exigir` = nome na legenda/título) e, se falhar, o Commons; peça `retrato()` na cena. Crédito (veículo + link) vai no `creditos.md` e na descrição.
   Regras que continuam: a foto tem que ser da pessoa certa (confira na imagem de conferência; na dúvida, escudo); nada de foto de menor, torcedor ou pessoa privada;
   nada de montagem que sugira o que não aconteceu; sem foto, a cena cai no escudo (nunca deixa de publicar por isso); fotos não ficam no repositório (só no render).
+- **Padrão de imagem (decisão do Jonatan em 08/12/2026, após análise do canal):** nenhuma cena é só cartão de texto. Cada cena tem imagem real: foto de matéria já citada nas fontes
+  (bloco `"retratos"` + `fundoFoto`/`foto2` na cena) ou clipe de banco. Mínimo de 4 fotos reais distintas por vídeo (não repita a mesma foto em cenas diferentes); escudo é só plano B.
+  Clipe de banco só em cena que não cita time nem jogador, com `"excluir": ["fans","crowd","flag"]` na busca (já apareceu torcida suíça num vídeo do Palmeiras); confira o clipe na `conferencia.jpg`.
+  Nunca escreva o nome de uma pessoa sobre uma foto sem trava `exigir` com esse nome; foto de time/lance leva legenda genérica. Piloto de referência: `resenha/kit-rfc062/`.
 - `"containsSyntheticMedia": true` sempre (já está no `publicar.py`); créditos de imagem na descrição (o kit gera `creditos.md`).
 - Cada vídeo traz informação nova. Não repita assunto em menos de 48 h sem fato novo; não reescreva um roteiro com palavras trocadas.
 - Todo Short termina com CTA e uma pergunta que convida a comentar (`cta` no kit; varie o pedido).
