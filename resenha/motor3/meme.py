@@ -8,6 +8,9 @@ efeitos próprios (torcida e pancada no gol) e CTA falado no fim. Saída: final.
 Nada do Drive fica no repositório: tudo é baixado na máquina temporária do Actions e some no fim do job.
 Uso: python meme.py <pasta-do-kit> <pasta-de-saida>      (o kit traz monta.py com CFG["meme"])
 Risco aceito pelo Jonatan (30/11/2026): trecho de transmissão e áudio de meme fornecidos por ele.
+
+Modo NARRADO (08/12/2026): sem "audio", o kit traz "falas": [{"t": s, "txt": "..."}]. Cada fala vira voz original (Edge TTS, Antonio),
+entra no instante t (o início da voz, sem o silêncio da frente) e gera a legenda palavra por palavra sozinha, no tempo da fala.
 """
 import asyncio, json, math, pathlib, re, subprocess, sys, time, wave
 
@@ -252,11 +255,59 @@ def tts(fala, dst, rate="+8%"):
     asyncio.run(go())
 
 
-def misturar(cfg, total, p, baixados):
-    a = cfg["audio"]; mix = np.zeros((int(total * SR) + SR, 2), np.float32)
-    voz = para_wav(baixados["audio"], p / "_a.wav")[: int(a.get("ate", 15.4) * SR)]
-    f = int(a.get("fade", .3) * SR); voz[-f:] *= np.linspace(1, 0, f)[:, None]
-    mix[: len(voz)] += voz * a.get("ganho", 1.0)
+
+def voz_ativa(x, lim=.02):
+    """(início, fim) em amostras da parte com voz (tira o silêncio das pontas do TTS)."""
+    ativo = np.where(np.abs(x).max(axis=1) > lim)[0]
+    return (int(ativo[0]), int(ativo[-1])) if len(ativo) else (0, len(x))
+
+
+def grupos_de_palavras(txt, max_pal=2, max_car=14):
+    """Quebra a fala em pedaços de 1 a 2 palavras (a legenda palavra por palavra do estilo meme)."""
+    pals = [w for w in re.sub(r"\.{2,}|…", " ", txt).split() if w]
+    out, atual = [], []
+    for w in pals:
+        if atual and (len(atual) >= max_pal or len(" ".join(atual + [w])) > max_car):
+            out.append(" ".join(atual)); atual = []
+        atual.append(w)
+        if re.search(r"[.!?,]$", w):
+            out.append(" ".join(atual)); atual = []
+    if atual:
+        out.append(" ".join(atual))
+    return out
+
+
+def gera_falas(cfg, p):
+    """Voz de cada fala + legendas automáticas. Devolve [(wav, t_da_voz, amostras_ini)] e acrescenta em cfg['legendas']."""
+    vozes = []
+    for i, fl in enumerate(cfg.get("falas", [])):
+        mp3 = p / f"_f{i}.mp3"
+        tts(fl["txt"], mp3, fl.get("rate", cfg.get("rate_voz", "+12%")))
+        x = para_wav(mp3, p / f"_f{i}.wav"); a, b = voz_ativa(x)
+        d = (b - a) / SR; vozes.append((x, fl["t"], a, fl.get("g", 1.2)))
+        gs = grupos_de_palavras(fl["txt"]); pesos = [len(g) + 2 for g in gs]; t0 = fl["t"]
+        print(f"  fala {i}: t={t0:.2f} dur={d:.2f} fim={t0 + d:.2f}  {fl['txt']}")
+        for g, pe in zip(gs, pesos):
+            dg = d * pe / sum(pesos); txt = g.upper().rstrip(".,")
+            tam = 132 if len(txt) <= 8 else 112 if len(txt) <= 14 else 96
+            if txt.endswith("!"):
+                tam = int(tam * 1.12)
+            cfg["legendas"].append([round(t0, 3), round(t0 + dg, 3), txt, tam, fl.get("y", 1180)]); t0 += dg
+    return vozes
+
+
+def misturar(cfg, total, p, baixados, vozes=()):
+    mix = np.zeros((int(total * SR) + SR, 2), np.float32)
+    if cfg.get("audio"):
+        a = cfg["audio"]
+        voz = para_wav(baixados["audio"], p / "_a.wav")[: int(a.get("ate", 15.4) * SR)]
+        f = int(a.get("fade", .3) * SR); voz[-f:] *= np.linspace(1, 0, f)[:, None]
+        mix[: len(voz)] += voz * a.get("ganho", 1.0)
+    for x, t, a0, g in vozes:   # falas narradas: o começo da voz cai exatamente em t
+        i = int(t * SR) - a0; y = x
+        if i < 0:
+            y = x[-i:]; i = 0
+        mix[i:i + len(y)] += y[: len(mix) - i] * g
     for e in cfg.get("sfx", []):
         x = {"torcida": torcida, "pancada": pancada}[e["tipo"]]()
         i = int(e["t"] * SR); mix[i:i + len(x)] += x[: len(mix) - i] * e.get("g", 1.0)
@@ -281,7 +332,8 @@ def montar(cfg, kit_dir, p):
     p.mkdir(parents=True, exist_ok=True)
     cred = [f"# Créditos do {cfg['id']}", ""]
     baixados = {}
-    for chave, nome in (("video", cfg["video"]), ("audio", cfg["audio"]["arq"])):
+    pedidos = [("video", cfg["video"])] + ([("audio", cfg["audio"]["arq"])] if cfg.get("audio") else [])
+    for chave, nome in pedidos:
         d = drive.baixa(nome, p / f"_{chave}.bin")
         if not d:
             sys.exit(f"'{nome}' não está na pasta do Drive")
@@ -289,7 +341,7 @@ def montar(cfg, kit_dir, p):
     src = baixados["video"]
     W0, H0 = (int(v) for v in run("ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(src)).stdout.strip().split(","))
     print("fonte:", W0, "x", H0)
-    cortes = cortes_da_fonte(src); print("cortes de plano da fonte:", [round(c, 2) for c in cortes])
+    cortes = cortes_da_fonte(src, cfg.get("cortes_ate", 70)); print("cortes de plano da fonte:", [round(c, 2) for c in cortes])
 
     # escudos
     esc = {}
@@ -315,6 +367,11 @@ def montar(cfg, kit_dir, p):
                 im.save(loc); print("  AVISO: escudo", cod, "não encontrado; usando sigla")
         esc[lado] = loc
     cred.append("- Escudos do Palmeiras: uso editorial/informativo (ver resenha/escudos/creditos.json).")
+
+    # vozes narradas (gera as legendas antes de desenhar)
+    cfg.setdefault("legendas", [])
+    vozes = gera_falas(cfg, p)
+    cfg["cta"].setdefault("t", round(sum(sg["saida"] for sg in cfg["segmentos"]), 3))
 
     # imagens de sobreposição
     ims = []   # (arquivo, x, y, ini, fim)
@@ -361,7 +418,7 @@ def montar(cfg, kit_dir, p):
     fg.append(f"[{ult}]format=yuv420p[saida]")
     script = p / "graph.txt"; script.write_text(";\n".join(fg), encoding="utf-8")
 
-    wav = misturar(cfg, total, p, baixados)
+    wav = misturar(cfg, total, p, baixados, vozes)
     entradas = ["-i", str(src)]
     for f, *_ in ims:
         entradas += ["-i", str(f)]
@@ -387,8 +444,8 @@ def montar(cfg, kit_dir, p):
     for i in range(n + 1):
         f = p / f"_c{i}.jpg"; quadro(min(i + .1, total - .1), f); S.paste(Image.open(f).resize((216, 384)), ((i % 5) * 216, (i // 5) * 384))
     S.save(p / "conferencia.jpg", quality=84)
-    cred += [f"- Lance: trecho de transmissão fornecido pelo canal (CONMEBOL Libertadores, final 2026); uso por conta e risco do Resenha FC.",
-             "- Áudio: trilha de meme fornecida pelo canal; uso por conta e risco do Resenha FC.",
+    cred += [f"- Lance: trecho de transmissão fornecido pelo canal ({cfg.get('fonte_credito', 'CONMEBOL Libertadores, final 2026')}); uso por conta e risco do Resenha FC.",
+             ("- Áudio: trilha de meme fornecida pelo canal; uso por conta e risco do Resenha FC." if cfg.get("audio") else "- Narração: voz sintética (IA), texto original do canal."),
              "- Voz do CTA, efeitos e gráficos: IA/código."]
     (p / "creditos.md").write_text("\n".join(cred) + "\n", encoding="utf-8")
     for f in p.glob("_*"):
