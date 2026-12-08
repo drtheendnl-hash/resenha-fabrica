@@ -89,10 +89,11 @@ def pixabay(chave, busca, usados):
     qs = urllib.parse.urlencode({"key": chave, "q": busca["q"], "safesearch": "true", "per_page": 50, "video_type": "film"})
     hits = get_json(f"https://pixabay.com/api/videos/?{qs}").get("hits", [])
     exigir = [e.lower() for e in busca.get("exigir", [])]
+    excluir = [e.lower() for e in busca.get("excluir", [])]  # tags que derrubam o clipe (ex.: flag, fans: evita torcida/bandeira de outro país)
     bons = []
     for h in hits:
         tags = h.get("tags", "").lower()
-        if h["id"] in usados or any(r in tags for r in TAGS_RUINS) or h.get("duration", 0) < 4:
+        if h["id"] in usados or any(r in tags for r in TAGS_RUINS) or h.get("duration", 0) < 4 or any(e in tags for e in excluir):
             continue
         if not any(c in tags for c in CONTEXTO) or (exigir and not any(e in tags for e in exigir)):
             continue
