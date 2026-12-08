@@ -1,21 +1,51 @@
 {
- "gerado_em": "2026-12-06T19:16:45+00:00",
+ "gerado_em": "2026-12-08T00:32:07+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "75",
-  "views_total": "58334",
-  "videos": "59"
+  "inscritos": "80",
+  "views_total": "60745",
+  "videos": "62"
  },
  "avisos": [],
  "videos": {
+  "DW8MfbXwCu0": {
+   "titulo": "Barça x City amanhã: quem fica no top 8? 🔥 #championsleague #shorts",
+   "publicado": "2026-12-07T23:45:09Z",
+   "privacidade": "public",
+   "duracao": "PT31S",
+   "views_total": 8,
+   "likes_total": 1,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "3ArdlPhszHE": {
+   "titulo": "Santos e Athletico vão jogar a Pré-Libertadores 😬 #libertadores #shorts",
+   "publicado": "2026-12-07T14:30:04Z",
+   "privacidade": "public",
+   "duracao": "PT27S",
+   "views_total": 867,
+   "likes_total": 12,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "4HnakTfubl8": {
+   "titulo": "Palmeiras PENTA da Copa do Brasil: 2 x 1 no Grêmio 🏆 #copadobrasil #shorts",
+   "publicado": "2026-12-06T22:58:15Z",
+   "privacidade": "public",
+   "duracao": "PT28S",
+   "views_total": 1151,
+   "likes_total": 34,
+   "comentarios_total": 1,
+   "fonte": "data_api"
+  },
   "mtYBGJl2ntM": {
    "titulo": "Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shorts",
    "publicado": "2026-12-06T14:30:31Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 891,
-   "likes_total": 12,
+   "views_total": 1094,
+   "likes_total": 11,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,30 +54,60 @@
    "publicado": "2026-12-05T23:45:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1314,
+   "views_total": 1368,
    "likes_total": 14,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1207,
+    "estimatedMinutesWatched": 227,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 79.64,
+    "subscribersGained": 1,
+    "likes": 13,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "J0yGGDbSoXo": {
    "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts",
    "publicado": "2026-12-05T14:30:11Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 1104,
+   "views_total": 1117,
    "likes_total": 17,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1100,
+    "estimatedMinutesWatched": 198,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 59.14,
+    "subscribersGained": 0,
+    "likes": 17,
+    "comments": 0,
+    "shares": 2
+   }
   },
   "YIVNESd4oPg": {
    "titulo": "Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts",
    "publicado": "2026-12-05T03:00:15Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1166,
+   "views_total": 1195,
    "likes_total": 12,
    "comentarios_total": 3,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1159,
+    "estimatedMinutesWatched": 126,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 50.99,
+    "subscribersGained": 4,
+    "likes": 11,
+    "comments": 3,
+    "shares": 0
+   }
   },
   "i-1XX9ZFyk4": {
    "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts",
@@ -57,34 +117,54 @@
    "views_total": 1017,
    "likes_total": 13,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 866,
+    "estimatedMinutesWatched": 112,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 60.42999999999999,
+    "subscribersGained": 3,
+    "likes": 11,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "BOwSNByDBxM": {
    "titulo": "Samuel Lino é o craque do Brasileirão 2026 🏆 #flamengo #shorts",
    "publicado": "2026-12-04T15:18:14Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 1024,
+   "views_total": 1028,
    "likes_total": 20,
    "comentarios_total": 3,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1020,
+    "estimatedMinutesWatched": 175,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 52.55,
+    "subscribersGained": 2,
+    "likes": 19,
+    "comments": 3,
+    "shares": 0
+   }
   },
   "XhYKjfetzZU": {
    "titulo": "Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts",
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1083,
+   "views_total": 1094,
    "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 942,
-    "estimatedMinutesWatched": 144,
+    "views": 1084,
+    "estimatedMinutesWatched": 169,
     "averageViewDuration": 18,
-    "averageViewPercentage": 67.04,
+    "averageViewPercentage": 66.26,
     "subscribersGained": 0,
-    "likes": 9,
+    "likes": 13,
     "comments": 0,
     "shares": 0
    }
@@ -94,17 +174,17 @@
    "publicado": "2026-12-03T14:06:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1327,
+   "views_total": 1338,
    "likes_total": 20,
    "comentarios_total": 4,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1154,
-    "estimatedMinutesWatched": 254,
+    "views": 1313,
+    "estimatedMinutesWatched": 300,
     "averageViewDuration": 22,
-    "averageViewPercentage": 75.1,
+    "averageViewPercentage": 74.94,
     "subscribersGained": 1,
-    "likes": 19,
+    "likes": 20,
     "comments": 4,
     "shares": 0
    }
@@ -119,14 +199,14 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1046,
-    "estimatedMinutesWatched": 239,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 78.14,
+    "views": 1047,
+    "estimatedMinutesWatched": 240,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 78.12,
     "subscribersGained": 2,
     "likes": 16,
     "comments": 3,
-    "shares": 0
+    "shares": 1
    }
   },
   "eich-0a0Bg4": {
@@ -139,12 +219,12 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 844,
-    "estimatedMinutesWatched": 139,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 59.42000000000001,
+    "views": 1078,
+    "estimatedMinutesWatched": 195,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 68.12,
     "subscribersGained": 1,
-    "likes": 13,
+    "likes": 16,
     "comments": 0,
     "shares": 0
    }
@@ -159,10 +239,10 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1016,
+    "views": 1017,
     "estimatedMinutesWatched": 155,
     "averageViewDuration": 17,
-    "averageViewPercentage": 56.11999999999999,
+    "averageViewPercentage": 56.02,
     "subscribersGained": 1,
     "likes": 9,
     "comments": 2,
@@ -179,10 +259,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 951,
-    "estimatedMinutesWatched": 160,
+    "views": 971,
+    "estimatedMinutesWatched": 165,
     "averageViewDuration": 18,
-    "averageViewPercentage": 65.51,
+    "averageViewPercentage": 65.8,
     "subscribersGained": 2,
     "likes": 8,
     "comments": 0,
@@ -214,15 +294,15 @@
    "publicado": "2026-11-30T23:22:15Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1043,
+   "views_total": 1044,
    "likes_total": 25,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1041,
+    "views": 1043,
     "estimatedMinutesWatched": 158,
     "averageViewDuration": 12,
-    "averageViewPercentage": 52.68999999999999,
+    "averageViewPercentage": 52.62,
     "subscribersGained": 5,
     "likes": 25,
     "comments": 2,
@@ -239,7 +319,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 707,
+    "views": 709,
     "estimatedMinutesWatched": 51,
     "averageViewDuration": 14,
     "averageViewPercentage": 58.67,
@@ -299,10 +379,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 895,
+    "views": 899,
     "estimatedMinutesWatched": 90,
     "averageViewDuration": 16,
-    "averageViewPercentage": 85.07,
+    "averageViewPercentage": 84.85,
     "subscribersGained": 1,
     "likes": 8,
     "comments": 0,
@@ -334,7 +414,7 @@
    "publicado": "2026-11-28T14:50:11Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1028,
+   "views_total": 1029,
    "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -359,10 +439,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 987,
-    "estimatedMinutesWatched": 174,
+    "views": 992,
+    "estimatedMinutesWatched": 175,
     "averageViewDuration": 19,
-    "averageViewPercentage": 52.76,
+    "averageViewPercentage": 52.800000000000004,
     "subscribersGained": 1,
     "likes": 20,
     "comments": 1,
@@ -374,7 +454,7 @@
    "publicado": "2026-11-27T14:30:07Z",
    "privacidade": "public",
    "duracao": "PT20S",
-   "views_total": 891,
+   "views_total": 892,
    "likes_total": 5,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -397,17 +477,7 @@
    "views_total": 309,
    "likes_total": 4,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 309,
-    "estimatedMinutesWatched": 29,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 66.22,
-    "subscribersGained": 0,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "RjvsgElfwYA": {
    "titulo": "FALTAM 2 RODADAS: quem cai? Inter, Mirassol, Grêmio ou Timão 😱 #shorts",
@@ -434,20 +504,10 @@
    "publicado": "2026-11-25T14:24:14Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 368,
+   "views_total": 371,
    "likes_total": 5,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 367,
-    "estimatedMinutesWatched": 43,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 73.75,
-    "subscribersGained": 0,
-    "likes": 5,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "x0l8fzUgi08": {
    "titulo": "TIRARAM O TÍTULO… E DEVOLVERAM! 🏆 Senegal x Marrocos + Champions pegando fogo #shorts",
@@ -474,7 +534,7 @@
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 658,
+   "views_total": 659,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -499,10 +559,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 993,
+    "views": 994,
     "estimatedMinutesWatched": 590,
     "averageViewDuration": 56,
-    "averageViewPercentage": 128.46,
+    "averageViewPercentage": 128.16,
     "subscribersGained": 0,
     "likes": 6,
     "comments": 0,
@@ -514,15 +574,15 @@
    "publicado": "2026-11-23T15:14:17Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1240,
+   "views_total": 1245,
    "likes_total": 21,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1225,
-    "estimatedMinutesWatched": 239,
+    "views": 1238,
+    "estimatedMinutesWatched": 242,
     "averageViewDuration": 21,
-    "averageViewPercentage": 73.02,
+    "averageViewPercentage": 72.76,
     "subscribersGained": 1,
     "likes": 21,
     "comments": 3,
@@ -537,24 +597,14 @@
    "views_total": 294,
    "likes_total": 2,
    "comentarios_total": 2,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 294,
-    "estimatedMinutesWatched": 19,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 56.08,
-    "subscribersGained": 0,
-    "likes": 2,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "TWugV-tEecQ": {
    "titulo": "Goleiro pode adiantar no pênalti? 🧤👣 #pênalti #var #arbitragem",
    "publicado": "2026-11-22T17:50:24Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1324,
+   "views_total": 1328,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -574,7 +624,7 @@
    "publicado": "2026-11-22T10:37:20Z",
    "privacidade": "public",
    "duracao": "PT6M12S",
-   "views_total": 84,
+   "views_total": 85,
    "likes_total": 4,
    "comentarios_total": 1,
    "fonte": "data_api"
@@ -614,7 +664,7 @@
    "publicado": "2026-11-21T15:17:15Z",
    "privacidade": "public",
    "duracao": "PT40S",
-   "views_total": 1358,
+   "views_total": 1357,
    "likes_total": 13,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -674,8 +724,8 @@
    "publicado": "2026-11-20T02:49:37Z",
    "privacidade": "public",
    "duracao": "PT40S",
-   "views_total": 1129,
-   "likes_total": 15,
+   "views_total": 1130,
+   "likes_total": 16,
    "comentarios_total": 5,
    "fonte": "data_api",
    "analytics_28d": {
@@ -839,7 +889,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1078,
+    "views": 1079,
     "estimatedMinutesWatched": 350,
     "averageViewDuration": 30,
     "averageViewPercentage": 79.56,
@@ -909,16 +959,6 @@
     "shares": 0
    }
   },
-  "fVr_0DN3kpg": {
-   "titulo": "O que a 34ª rodada mudou no Brasileirão ⚽📊 #brasileirão #flamengo #corinthians",
-   "publicado": "2026-11-14T14:30:03Z",
-   "privacidade": "public",
-   "duracao": "PT31S",
-   "views_total": 227,
-   "likes_total": 2,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
   "OJON7Um_UIs": {
    "titulo": "Tipos de torcedor na reta final 😂 Qual é você? #futebol #resenha",
    "publicado": "2026-11-13T17:50:30Z",
@@ -969,10 +1009,10 @@
    "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1229,
+    "views": 1230,
     "estimatedMinutesWatched": 241,
     "averageViewDuration": 21,
-    "averageViewPercentage": 60.65999999999999,
+    "averageViewPercentage": 60.709999999999994,
     "subscribersGained": 1,
     "likes": 26,
     "comments": 2,
@@ -1007,17 +1047,7 @@
    "views_total": 1270,
    "likes_total": 26,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1269,
-    "estimatedMinutesWatched": 229,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 81.48,
-    "subscribersGained": 3,
-    "likes": 26,
-    "comments": 1,
-    "shares": 1
-   }
+   "fonte": "data_api"
   }
  }
 }

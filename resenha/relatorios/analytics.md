@@ -1,15 +1,15 @@
-# Analytics Resenha FC — 2026-11-08 a 2026-12-05
+# Analytics Resenha FC — 2026-11-10 a 2026-12-07
 
-Gerado em 2026-12-06T19:16:45+00:00. 75 inscritos, 59 vídeos.
+Gerado em 2026-12-08T00:32:07+00:00. 80 inscritos, 62 vídeos.
 
 ## Resumo do período
 
-- Visualizações: 52238
-- Minutos assistidos: 11062
+- Visualizações: 56995
+- Minutos assistidos: 11882
 - Duração média de visualização (s): 24
-- Percentual médio assistido: 67.49
-- Inscritos ganhos / perdidos: 82 / 17
-- Curtidas / comentários / compartilhamentos: 739 / 43 / 10
+- Percentual médio assistido: 67.2
+- Inscritos ganhos / perdidos: 89 / 17
+- Curtidas / comentários / compartilhamentos: 793 / 50 / 12
 
 ## Vídeos por visualizações
 
@@ -23,33 +23,33 @@ Gerado em 2026-12-06T19:16:45+00:00. 75 inscritos, 59 vídeos.
 | Palmeiras APAGOU e o Flamengo pode ser campeão NA CASA DELE 😱 #palmeir | 1362 | 50.41 | 20 | 3 |
 | A SEMANA MAIS LOUCA DO PALMEIRAS: Flamengo hoje e final da Libertadore | 1357 | 86.93 | 34 | 5 |
 | Goleiro pode adiantar no pênalti? 🧤👣 #pênalti #var #arbitragem | 1324 | 68.76 | 19 | 3 |
-| O pênalti NÃO é a 11 metros 🤯⚽ #curiosidades #futebol | 1269 | 81.48 | 23 | 3 |
+| Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts | 1313 | 74.94 | 22 | 1 |
 | A camisa 10 do Pelé foi POR ACASO 🤯⚽ #pelé #curiosidades | 1241 | 62.36999999999999 | 18 | 2 |
+| Tirou a camisa no gol? AMARELO 🟨👕 #regras #arbitragem | 1238 | 72.76 | 21 | 1 |
+| Bateu na mão é pênalti? NÃO necessariamente ✋⚽ #arbitragem #var | 1230 | 60.709999999999994 | 21 | 1 |
 | 5 times em 3 pontos: a briga contra o Z4 🔥 #corinthians #grêmio #brasi | 1230 | 72.85 | 20 | 1 |
-| Bateu na mão é pênalti? NÃO necessariamente ✋⚽ #arbitragem #var | 1229 | 60.65999999999999 | 21 | 1 |
-| Tirou a camisa no gol? AMARELO 🟨👕 #regras #arbitragem | 1225 | 73.02 | 21 | 1 |
 | O que o torcedor diz x o que ele quer dizer 😂 #futebol #resenha | 1212 | 70.52 | 24 | 1 |
+| Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shor | 1207 | 79.64 | 22 | 1 |
 | Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileir | 1187 | 45.41 | 25 | 1 |
-| Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts | 1154 | 75.1 | 22 | 1 |
+| Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts | 1159 | 50.99 | 15 | 4 |
 | Vini fez 3 em 21 MINUTOS 🔥 Brasil 7x0 Singapura #vinijr #seleção | 1151 | 62.83 | 21 | 0 |
 | PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #short | 1137 | 58.81000000000001 | 21 | 3 |
 | INTER NO Z4! A rodada que mexeu no rebaixamento 😱 #shorts | 1129 | 73.9 | 29 | 1 |
 | POV: você fazendo conta do rebaixamento 🧮😰 #futebol #resenha #brasilei | 1118 | 61.44 | 17 | 1 |
 | Por que a vitória vale 3 pontos? 🤔⚽ #curiosidades #futebol | 1110 | 67.42 | 22 | 3 |
-| Tipos de jogador na pelada 😂⚽ Qual é você? #pelada #futebol #resenha | 1078 | 79.56 | 30 | 1 |
-| 524xyH9YC74 | 1070 | 104.81 | 49 | 4 |
-| A Europa volta e tem BRASILEIRO em todo jogo grande 🇧🇷⚽ #shorts | 1056 | 48.87 | 18 | 2 |
-| Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts | 1046 | 78.14 | 25 | 2 |
+| Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts | 1100 | 59.14 | 18 | 0 |
+| Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts | 1084 | 66.26 | 18 | 0 |
+| Tipos de jogador na pelada 😂⚽ Qual é você? #pelada #futebol #resenha | 1079 | 79.56 | 30 | 1 |
 
 ## Origem do tráfego
 
-- SHORTS: 49532 views
-- YT_SEARCH: 2296 views
-- YT_CHANNEL: 162 views
-- SUBSCRIBER: 82 views
-- YT_OTHER_PAGE: 77 views
+- SHORTS: 53880 views
+- YT_SEARCH: 2670 views
+- YT_CHANNEL: 164 views
+- SUBSCRIBER: 91 views
+- YT_OTHER_PAGE: 88 views
 - RELATED_VIDEO: 56 views
-- EXT_URL: 13 views
-- NO_LINK_OTHER: 9 views
+- NO_LINK_OTHER: 19 views
+- EXT_URL: 16 views
 - NOTIFICATION: 9 views
 - SOUND_PAGE: 2 views
