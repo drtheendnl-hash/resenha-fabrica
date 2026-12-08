@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-08T00:32:07+00:00",
+ "gerado_em": "2026-12-08T22:25:16+00:00",
  "periodo": {
   "startDate": "2026-11-10",
   "endDate": "2026-12-07"
  },
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "80",
-  "views_total": "60745",
-  "videos": "62"
+  "inscritos": "81",
+  "views_total": "61864",
+  "videos": "63"
  },
  "por_dia": [
   {
@@ -292,7 +292,7 @@
    "views": 3230,
    "estimatedMinutesWatched": 655,
    "averageViewDuration": 22,
-   "averageViewPercentage": 73.16,
+   "averageViewPercentage": 72.51,
    "likes": 47,
    "comments": 6,
    "shares": 0,
@@ -301,10 +301,10 @@
   },
   {
    "day": "2026-12-04",
-   "views": 3245,
-   "estimatedMinutesWatched": 483,
+   "views": 3234,
+   "estimatedMinutesWatched": 482,
    "averageViewDuration": 17,
-   "averageViewPercentage": 58.39,
+   "averageViewPercentage": 58.35,
    "likes": 42,
    "comments": 5,
    "shares": 0,
@@ -322,18 +322,30 @@
    "shares": 3,
    "subscribersGained": 3,
    "subscribersLost": 0
+  },
+  {
+   "day": "2026-12-06",
+   "views": 2573,
+   "estimatedMinutesWatched": 463,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 68.82,
+   "likes": 47,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 56995,
-   "estimatedMinutesWatched": 11882,
+   "views": 59557,
+   "estimatedMinutesWatched": 12345,
    "averageViewDuration": 24,
-   "averageViewPercentage": 67.2,
-   "likes": 793,
-   "comments": 50,
+   "averageViewPercentage": 67.22,
+   "likes": 840,
+   "comments": 51,
    "shares": 12,
-   "subscribersGained": 89,
+   "subscribersGained": 91,
    "subscribersLost": 17
   }
  ],
@@ -375,7 +387,7 @@
    "shares": 0,
    "subscribersGained": 3,
    "subscribersLost": 0,
-   "titulo": "CR7 saiu e Portugal levou 4 😳 As 4 polêmicas da semana #cr7 #neymar"
+   "titulo": null
   },
   {
    "video": "CIY5s8P0LCE",
@@ -389,6 +401,19 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "Palmeiras campeão da Libertadores e a semana não acabou 🏆 #palmeiras #shorts"
+  },
+  {
+   "video": "F5SAsijwG8A",
+   "views": 1373,
+   "estimatedMinutesWatched": 273,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 80.67,
+   "likes": 14,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shorts"
   },
   {
    "video": "XdZYJK15GmI",
@@ -430,8 +455,21 @@
    "titulo": "A SEMANA MAIS LOUCA DO PALMEIRAS: Flamengo hoje e final da Libertadores 🏆 #shorts"
   },
   {
+   "video": "stItVYvtM4o",
+   "views": 1335,
+   "estimatedMinutesWatched": 305,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 73.11,
+   "likes": 20,
+   "comments": 4,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts"
+  },
+  {
    "video": "TWugV-tEecQ",
-   "views": 1324,
+   "views": 1326,
    "estimatedMinutesWatched": 247,
    "averageViewDuration": 19,
    "averageViewPercentage": 68.76,
@@ -441,19 +479,6 @@
    "subscribersGained": 3,
    "subscribersLost": 0,
    "titulo": "Goleiro pode adiantar no pênalti? 🧤👣 #pênalti #var #arbitragem"
-  },
-  {
-   "video": "stItVYvtM4o",
-   "views": 1313,
-   "estimatedMinutesWatched": 300,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 74.94,
-   "likes": 20,
-   "comments": 4,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts"
   },
   {
    "video": "TZqV1VIFjLk",
@@ -470,10 +495,10 @@
   },
   {
    "video": "VKf8C3J2yLc",
-   "views": 1238,
+   "views": 1240,
    "estimatedMinutesWatched": 242,
    "averageViewDuration": 21,
-   "averageViewPercentage": 72.76,
+   "averageViewPercentage": 72.79,
    "likes": 21,
    "comments": 3,
    "shares": 0,
@@ -521,19 +546,6 @@
    "titulo": "O que o torcedor diz x o que ele quer dizer 😂 #futebol #resenha"
   },
   {
-   "video": "F5SAsijwG8A",
-   "views": 1207,
-   "estimatedMinutesWatched": 227,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 79.64,
-   "likes": 13,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shorts"
-  },
-  {
    "video": "ZZk0vyzki9E",
    "views": 1187,
    "estimatedMinutesWatched": 256,
@@ -548,11 +560,11 @@
   },
   {
    "video": "YIVNESd4oPg",
-   "views": 1159,
-   "estimatedMinutesWatched": 126,
+   "views": 1176,
+   "estimatedMinutesWatched": 128,
    "averageViewDuration": 15,
-   "averageViewPercentage": 50.99,
-   "likes": 11,
+   "averageViewPercentage": 50.93,
+   "likes": 12,
    "comments": 3,
    "shares": 0,
    "subscribersGained": 4,
@@ -612,6 +624,19 @@
    "titulo": "POV: você fazendo conta do rebaixamento 🧮😰 #futebol #resenha #brasileirão"
   },
   {
+   "video": "J0yGGDbSoXo",
+   "views": 1111,
+   "estimatedMinutesWatched": 200,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 59.209999999999994,
+   "likes": 17,
+   "comments": 0,
+   "shares": 2,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts"
+  },
+  {
    "video": "ctIZ5EFUzxM",
    "views": 1110,
    "estimatedMinutesWatched": 185,
@@ -625,24 +650,24 @@
    "titulo": "Por que a vitória vale 3 pontos? 🤔⚽ #curiosidades #futebol"
   },
   {
-   "video": "J0yGGDbSoXo",
-   "views": 1100,
-   "estimatedMinutesWatched": 198,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 59.14,
-   "likes": 17,
-   "comments": 0,
-   "shares": 2,
-   "subscribersGained": 0,
+   "video": "4HnakTfubl8",
+   "views": 1096,
+   "estimatedMinutesWatched": 194,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 67.89,
+   "likes": 32,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1,
    "subscribersLost": 0,
-   "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts"
+   "titulo": "Palmeiras PENTA da Copa do Brasil: 2 x 1 no Grêmio 🏆 #copadobrasil #shorts"
   },
   {
    "video": "XhYKjfetzZU",
-   "views": 1084,
-   "estimatedMinutesWatched": 169,
+   "views": 1093,
+   "estimatedMinutesWatched": 170,
    "averageViewDuration": 18,
-   "averageViewPercentage": 66.26,
+   "averageViewPercentage": 66.07,
    "likes": 13,
    "comments": 0,
    "shares": 0,
@@ -665,7 +690,7 @@
   },
   {
    "video": "eich-0a0Bg4",
-   "views": 1078,
+   "views": 1077,
    "estimatedMinutesWatched": 195,
    "averageViewDuration": 18,
    "averageViewPercentage": 68.12,
@@ -690,6 +715,19 @@
    "titulo": null
   },
   {
+   "video": "mtYBGJl2ntM",
+   "views": 1070,
+   "estimatedMinutesWatched": 191,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 70.06,
+   "likes": 10,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shorts"
+  },
+  {
    "video": "4zVt8DUtoW0",
    "views": 1056,
    "estimatedMinutesWatched": 160,
@@ -704,10 +742,10 @@
   },
   {
    "video": "qHd_NldywgA",
-   "views": 1047,
+   "views": 1048,
    "estimatedMinutesWatched": 240,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 78.12,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 78.13,
    "likes": 16,
    "comments": 3,
    "shares": 1,
@@ -730,7 +768,7 @@
   },
   {
    "video": "yUG_6xtitl4",
-   "views": 1028,
+   "views": 1029,
    "estimatedMinutesWatched": 142,
    "averageViewDuration": 16,
    "averageViewPercentage": 57.47,
@@ -743,11 +781,11 @@
   },
   {
    "video": "BOwSNByDBxM",
-   "views": 1020,
+   "views": 1028,
    "estimatedMinutesWatched": 175,
    "averageViewDuration": 16,
    "averageViewPercentage": 52.55,
-   "likes": 19,
+   "likes": 20,
    "comments": 3,
    "shares": 0,
    "subscribersGained": 2,
@@ -768,6 +806,19 @@
    "titulo": "Quarta decide tudo: quem escapa do Z4? 😬 #brasileirao #shorts"
   },
   {
+   "video": "i-1XX9ZFyk4",
+   "views": 1017,
+   "estimatedMinutesWatched": 132,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 60.64000000000001,
+   "likes": 13,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 1,
+   "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts"
+  },
+  {
    "video": "7Y0FKKsqFQU",
    "views": 1010,
    "estimatedMinutesWatched": 402,
@@ -778,7 +829,7 @@
    "shares": 1,
    "subscribersGained": 0,
    "subscribersLost": 0,
-   "titulo": "Palmeiras a 6 jogos de algo que NINGUÉM fez 🏆🏆🏆 #palmeiras #libertadores"
+   "titulo": null
   },
   {
    "video": "RjvsgElfwYA",
@@ -869,7 +920,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "subscribersLost": 0,
-   "titulo": null
+   "titulo": "Carlos Miguel pegou 2 e o Palmeiras tá na FINAL 🧤🏆 #palmeiras #copadobrasil"
   },
   {
    "video": "njRWs0uv7WA",
@@ -924,19 +975,6 @@
    "titulo": "Tipos de GOLEIRO na pelada 🧤😂 Qual é o seu? #pelada #futebol #shorts"
   },
   {
-   "video": "i-1XX9ZFyk4",
-   "views": 866,
-   "estimatedMinutesWatched": 112,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 60.42999999999999,
-   "likes": 11,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 1,
-   "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts"
-  },
-  {
    "video": "OJON7Um_UIs",
    "views": 778,
    "estimatedMinutesWatched": 114,
@@ -961,63 +999,37 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "O GOLEIRO que fez 131 GOLS 🧤⚽🤯 #rogerioceni #curiosidades #shorts"
-  },
-  {
-   "video": "Buvkteecfl4",
-   "views": 658,
-   "estimatedMinutesWatched": 52,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 58.160000000000004,
-   "likes": 4,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Enrolou no lateral? 5 SEGUNDOS e a bola é do adversário ⏱️ #regras #arbitragem #shorts"
-  },
-  {
-   "video": "01BTRQlBsVM",
-   "views": 412,
-   "estimatedMinutesWatched": 55,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 57.22999999999999,
-   "likes": 3,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Seu braço NUNCA está impedido 🚩 #impedimento #var #arbitragem"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 53880,
-   "estimatedMinutesWatched": 11205
+   "views": 56247,
+   "estimatedMinutesWatched": 11639
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2670,
-   "estimatedMinutesWatched": 508
+   "views": 2850,
+   "estimatedMinutesWatched": 535
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 164,
+   "views": 167,
    "estimatedMinutesWatched": 54
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 91,
-   "estimatedMinutesWatched": 17
+   "views": 99,
+   "estimatedMinutesWatched": 18
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 88,
-   "estimatedMinutesWatched": 17
+   "views": 91,
+   "estimatedMinutesWatched": 18
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 56,
+   "views": 57,
    "estimatedMinutesWatched": 57
   },
   {

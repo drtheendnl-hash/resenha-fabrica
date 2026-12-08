@@ -1,21 +1,31 @@
 {
- "gerado_em": "2026-12-08T00:32:07+00:00",
+ "gerado_em": "2026-12-08T22:25:16+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "80",
-  "views_total": "60745",
-  "videos": "62"
+  "inscritos": "81",
+  "views_total": "61864",
+  "videos": "63"
  },
  "avisos": [],
  "videos": {
+  "Uz1fEuMplPs": {
+   "titulo": "Goleiro pegou 3 pênaltis e o Brasil CAIU 😳 #selecaobrasileira #shorts",
+   "publicado": "2026-12-08T14:30:23Z",
+   "privacidade": "public",
+   "duracao": "PT35S",
+   "views_total": 824,
+   "likes_total": 15,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "DW8MfbXwCu0": {
    "titulo": "Barça x City amanhã: quem fica no top 8? 🔥 #championsleague #shorts",
    "publicado": "2026-12-07T23:45:09Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 8,
-   "likes_total": 1,
+   "views_total": 109,
+   "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,9 +34,9 @@
    "publicado": "2026-12-07T14:30:04Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 867,
-   "likes_total": 12,
-   "comentarios_total": 0,
+   "views_total": 936,
+   "likes_total": 13,
+   "comentarios_total": 1,
    "fonte": "data_api"
   },
   "4HnakTfubl8": {
@@ -34,37 +44,57 @@
    "publicado": "2026-12-06T22:58:15Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1151,
+   "views_total": 1158,
    "likes_total": 34,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1096,
+    "estimatedMinutesWatched": 194,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 67.89,
+    "subscribersGained": 1,
+    "likes": 32,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "mtYBGJl2ntM": {
    "titulo": "Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shorts",
    "publicado": "2026-12-06T14:30:31Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1094,
-   "likes_total": 11,
+   "views_total": 1133,
+   "likes_total": 14,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1070,
+    "estimatedMinutesWatched": 191,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 70.06,
+    "subscribersGained": 1,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "F5SAsijwG8A": {
    "titulo": "Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shorts",
    "publicado": "2026-12-05T23:45:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1368,
+   "views_total": 1372,
    "likes_total": 14,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1207,
-    "estimatedMinutesWatched": 227,
+    "views": 1373,
+    "estimatedMinutesWatched": 273,
     "averageViewDuration": 22,
-    "averageViewPercentage": 79.64,
+    "averageViewPercentage": 80.67,
     "subscribersGained": 1,
-    "likes": 13,
+    "likes": 14,
     "comments": 1,
     "shares": 0
    }
@@ -74,15 +104,15 @@
    "publicado": "2026-12-05T14:30:11Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 1117,
-   "likes_total": 17,
+   "views_total": 1136,
+   "likes_total": 20,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1100,
-    "estimatedMinutesWatched": 198,
+    "views": 1111,
+    "estimatedMinutesWatched": 200,
     "averageViewDuration": 18,
-    "averageViewPercentage": 59.14,
+    "averageViewPercentage": 59.209999999999994,
     "subscribersGained": 0,
     "likes": 17,
     "comments": 0,
@@ -94,17 +124,17 @@
    "publicado": "2026-12-05T03:00:15Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1195,
+   "views_total": 1194,
    "likes_total": 12,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1159,
-    "estimatedMinutesWatched": 126,
+    "views": 1176,
+    "estimatedMinutesWatched": 128,
     "averageViewDuration": 15,
-    "averageViewPercentage": 50.99,
+    "averageViewPercentage": 50.93,
     "subscribersGained": 4,
-    "likes": 11,
+    "likes": 12,
     "comments": 3,
     "shares": 0
    }
@@ -119,12 +149,12 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 866,
-    "estimatedMinutesWatched": 112,
+    "views": 1017,
+    "estimatedMinutesWatched": 132,
     "averageViewDuration": 16,
-    "averageViewPercentage": 60.42999999999999,
+    "averageViewPercentage": 60.64000000000001,
     "subscribersGained": 3,
-    "likes": 11,
+    "likes": 13,
     "comments": 1,
     "shares": 0
    }
@@ -139,12 +169,12 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1020,
+    "views": 1028,
     "estimatedMinutesWatched": 175,
     "averageViewDuration": 16,
     "averageViewPercentage": 52.55,
     "subscribersGained": 2,
-    "likes": 19,
+    "likes": 20,
     "comments": 3,
     "shares": 0
    }
@@ -154,15 +184,15 @@
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1094,
+   "views_total": 1095,
    "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1084,
-    "estimatedMinutesWatched": 169,
+    "views": 1093,
+    "estimatedMinutesWatched": 170,
     "averageViewDuration": 18,
-    "averageViewPercentage": 66.26,
+    "averageViewPercentage": 66.07,
     "subscribersGained": 0,
     "likes": 13,
     "comments": 0,
@@ -179,10 +209,10 @@
    "comentarios_total": 4,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1313,
-    "estimatedMinutesWatched": 300,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 74.94,
+    "views": 1335,
+    "estimatedMinutesWatched": 305,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 73.11,
     "subscribersGained": 1,
     "likes": 20,
     "comments": 4,
@@ -199,10 +229,10 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1047,
+    "views": 1048,
     "estimatedMinutesWatched": 240,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 78.12,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 78.13,
     "subscribersGained": 2,
     "likes": 16,
     "comments": 3,
@@ -219,7 +249,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1078,
+    "views": 1077,
     "estimatedMinutesWatched": 195,
     "averageViewDuration": 18,
     "averageViewPercentage": 68.12,
@@ -248,6 +278,36 @@
     "comments": 2,
     "shares": 0
    }
+  },
+  "-llyaHJ-IJM": {
+   "titulo": "Palmeiras x Toluca amanhã: se perder, acabou 😬 #palmeiras #shorts",
+   "publicado": "2026-12-08T13:16:35Z",
+   "privacidade": "private",
+   "duracao": "PT33S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "5Iu8uKFszRc": {
+   "titulo": "Palmeiras x Toluca amanhã: se perder, acabou 😬 #palmeiras #shorts",
+   "publicado": "2026-12-08T08:25:53Z",
+   "privacidade": "private",
+   "duracao": "PT33S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "4w1K2VWVjzk": {
+   "titulo": "Goleiro pegou 3 pênaltis e o Brasil CAIU 😳 #selecaobrasileira #shorts",
+   "publicado": "2026-12-08T08:25:38Z",
+   "privacidade": "private",
+   "duracao": "PT35S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "UgHve2TTVmc": {
    "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts",
@@ -419,7 +479,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1028,
+    "views": 1029,
     "estimatedMinutesWatched": 142,
     "averageViewDuration": 16,
     "averageViewPercentage": 57.47,
@@ -534,20 +594,10 @@
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 659,
+   "views_total": 664,
    "likes_total": 4,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 658,
-    "estimatedMinutesWatched": 52,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 58.160000000000004,
-    "subscribersGained": 0,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "jVJesBzoS48": {
    "titulo": "FIM DE SEMANA INSANO: Fla campeão, Remo rebaixado, virada do Barça e goleada no United ⚽ #shorts",
@@ -574,15 +624,15 @@
    "publicado": "2026-11-23T15:14:17Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1245,
+   "views_total": 1246,
    "likes_total": 21,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1238,
+    "views": 1240,
     "estimatedMinutesWatched": 242,
     "averageViewDuration": 21,
-    "averageViewPercentage": 72.76,
+    "averageViewPercentage": 72.79,
     "subscribersGained": 1,
     "likes": 21,
     "comments": 3,
@@ -609,7 +659,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1324,
+    "views": 1326,
     "estimatedMinutesWatched": 247,
     "averageViewDuration": 19,
     "averageViewPercentage": 68.76,
@@ -839,26 +889,6 @@
     "shares": 0
    }
   },
-  "7Y0FKKsqFQU": {
-   "titulo": "Palmeiras a 6 jogos de algo que NINGUÉM fez 🏆🏆🏆 #palmeiras #libertadores",
-   "publicado": "2026-11-18T00:08:46Z",
-   "privacidade": "public",
-   "duracao": "PT46S",
-   "views_total": 1010,
-   "likes_total": 8,
-   "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1010,
-    "estimatedMinutesWatched": 402,
-    "averageViewDuration": 49,
-    "averageViewPercentage": 107.01,
-    "subscribersGained": 0,
-    "likes": 8,
-    "comments": 2,
-    "shares": 1
-   }
-  },
   "T7WIaQVrltE": {
    "titulo": "Goleiro segurou 8 segundos? ESCANTEIO 🧤⚽ #regras #arbitragem",
    "publicado": "2026-11-17T17:50:16Z",
@@ -899,26 +929,6 @@
     "shares": 0
    }
   },
-  "2lAWH35Kgno": {
-   "titulo": "CR7 saiu e Portugal levou 4 😳 As 4 polêmicas da semana #cr7 #neymar",
-   "publicado": "2026-11-16T00:11:02Z",
-   "privacidade": "public",
-   "duracao": "PT51S",
-   "views_total": 1494,
-   "likes_total": 22,
-   "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1494,
-    "estimatedMinutesWatched": 513,
-    "averageViewDuration": 36,
-    "averageViewPercentage": 72.13,
-    "subscribersGained": 3,
-    "likes": 22,
-    "comments": 3,
-    "shares": 0
-   }
-  },
   "rncBdQKdAUk": {
    "titulo": "POV: você fazendo conta do rebaixamento 🧮😰 #futebol #resenha #brasileirão",
    "publicado": "2026-11-15T17:50:37Z",
@@ -947,14 +957,24 @@
    "views_total": 412,
    "likes_total": 3,
    "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "hBM6kf-ECBw": {
+   "titulo": "Carlos Miguel pegou 2 e o Palmeiras tá na FINAL 🧤🏆 #palmeiras #copadobrasil",
+   "publicado": "2026-11-13T22:30:31Z",
+   "privacidade": "public",
+   "duracao": "PT36S",
+   "views_total": 943,
+   "likes_total": 7,
+   "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 412,
-    "estimatedMinutesWatched": 55,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 57.22999999999999,
+    "views": 943,
+    "estimatedMinutesWatched": 38,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 45.91,
     "subscribersGained": 0,
-    "likes": 3,
+    "likes": 7,
     "comments": 0,
     "shares": 0
    }
@@ -998,6 +1018,16 @@
     "comments": 0,
     "shares": 0
    }
+  },
+  "SUwArx4-Oqg": {
+   "titulo": "Palmeiras x Vasco: as 2 polêmicas da semifinal 🟥✋ #palmeiras #vasco #copadobrasil",
+   "publicado": "2026-11-12T10:51:26Z",
+   "privacidade": "public",
+   "duracao": "PT44S",
+   "views_total": 367,
+   "likes_total": 13,
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "T7ogh-q2Yzk": {
    "titulo": "Bateu na mão é pênalti? NÃO necessariamente ✋⚽ #arbitragem #var",
@@ -1044,7 +1074,7 @@
    "publicado": "2026-11-09T17:45:42Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1270,
+   "views_total": 1272,
    "likes_total": 26,
    "comentarios_total": 0,
    "fonte": "data_api"
