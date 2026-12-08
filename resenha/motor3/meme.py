@@ -321,7 +321,7 @@ def mapa_trilha(clipes, t_src):
     """Instante da trilha original -> instante no vídeo (pelo trecho que o contém)."""
     for c in clipes:
         if c["de"] - .05 <= t_src <= c["ate"] + .05:
-            return c["t"] + (t_src - c["de"])
+            return c["t"] + (t_src - c.get("de_real", c["de"]))
     return None
 
 
@@ -408,6 +408,10 @@ def montar(cfg, kit_dir, p):
 
     # vozes narradas (gera as legendas antes de desenhar)
     cfg.setdefault("legendas", [])
+    if cfg.get("audio", {}).get("clipes"):   # início real de cada trecho (preso ao ponto mais quieto) para a legenda cair na palavra
+        xa = para_wav(baixados["audio"], p / "_a.wav")
+        for c in cfg["audio"]["clipes"]:
+            c["de_real"] = recorta_trilha(xa, c["de"], c["ate"])[1]
     vozes = gera_falas(cfg, p)
     cfg["cta"].setdefault("t", round(sum(sg["saida"] for sg in cfg["segmentos"]), 3))
 
