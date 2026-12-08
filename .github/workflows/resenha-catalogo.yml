@@ -1,0 +1,82 @@
+name: Resenha FC · Catalogar material do Drive
+# Só manual. Lista TODOS os vídeos da pasta de materiais do Drive, baixa cada um só na máquina temporária e gera uma folha de quadros
+# (8 quadros espalhados, com tempo) por vídeo + lista com duração/resolução/áudio. Tudo vai como artifact privado do job (1 dia);
+# nada do material entra no repositório público.
+on:
+  workflow_dispatch:
+    inputs:
+      limite_mb:
+        description: "Ignora arquivos maiores que isto (MB)"
+        default: "120"
+permissions:
+  contents: read
+jobs:
+  catalogar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter > /dev/null
+          pip install -q google-auth requests numpy Pillow
+      - name: Catalogar
+        env:
+          DRIVE_SA_JSON: ${{ secrets.DRIVE_SA_JSON }}
+          DRIVE_PASTA_ID: ${{ secrets.DRIVE_PASTA_ID }}
+          LIMITE: ${{ inputs.limite_mb }}
+        run: |
+          mkdir -p out && cd resenha/motor3
+          python - <<'PY'
+          import os, pathlib, subprocess, json
+          import drive
+          from PIL import Image, ImageDraw, ImageFont
+          o = pathlib.Path("../../out"); tmp = pathlib.Path("/tmp/mat"); tmp.mkdir(exist_ok=True)
+          arqs = [f for f in drive.listar() if f["mimeType"].startswith("video/") or f["name"].lower().endswith((".mp4",".mov",".mkv",".webm",".m4v"))]
+          lim = float(os.environ["LIMITE"]) * 1e6
+          arqs.sort(key=lambda f: f["name"])
+          print(len(arqs), "vídeos na pasta")
+          s = drive._sessao()
+          linhas, folhas = [], []
+          fonte = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 22)
+          for i, f in enumerate(arqs, 1):
+              tam = int(f.get("size") or 0)
+              if tam > lim:
+                  linhas.append(f"{i:02d} | {f['name']} | {tam//1000000} MB | IGNORADO (grande)"); continue
+              dst = tmp / "x.bin"
+              try:
+                  with s.get(f"{drive.API}/{f['id']}", params={"alt":"media","supportsAllDrives":"true"}, stream=True, timeout=600) as r:
+                      r.raise_for_status()
+                      with open(dst, "wb") as fh:
+                          for b in r.iter_content(1 << 20): fh.write(b)
+                  p = json.loads(subprocess.run(["ffprobe","-v","error","-show_entries","stream=codec_type,width,height,r_frame_rate:format=duration","-of","json",str(dst)],capture_output=True,text=True).stdout)
+                  dur = float(p["format"]["duration"])
+                  v = next((x for x in p["streams"] if x["codec_type"]=="video"), {})
+                  aud = any(x["codec_type"]=="audio" for x in p["streams"])
+                  linhas.append(f"{i:02d} | {f['name']} | {tam//1000} KB | {dur:.1f}s | {v.get('width')}x{v.get('height')} | audio={'sim' if aud else 'nao'}")
+                  n = 8
+                  quadros = []
+                  for k in range(n):
+                      t = dur * (k + .5) / n
+                      q = tmp / f"q{k}.jpg"
+                      subprocess.run(["ffmpeg","-loglevel","error","-y","-ss",f"{t:.2f}","-i",str(dst),"-frames:v","1","-vf","scale=-2:340",str(q)],check=False)
+                      if q.exists():
+                          im = Image.open(q).convert("RGB"); d = ImageDraw.Draw(im); d.rectangle([0,0,90,28],fill=(0,0,0)); d.text((4,2), f"{t:.1f}s", font=fonte, fill=(255,230,0)); quadros.append(im); q.unlink()
+                  if quadros:
+                      w = sum(im.width for im in quadros); h = max(im.height for im in quadros)
+                      S = Image.new("RGB", (w, h + 30), (20,20,20)); x = 0
+                      for im in quadros: S.paste(im, (x, 30)); x += im.width
+                      ImageDraw.Draw(S).text((6,3), f"{i:02d}  {f['name']}  {dur:.1f}s", font=fonte, fill=(255,255,255))
+                      S.save(o / f"v{i:02d}.jpg", quality=72)
+              except Exception as e:
+                  linhas.append(f"{i:02d} | {f['name']} | ERRO {e}")
+              dst.unlink(missing_ok=True)
+          (o / "lista.txt").write_text("\n".join(linhas))
+          print("\n".join(linhas))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalogo-${{ github.run_id }}
+          path: out/
+          retention-days: 1
