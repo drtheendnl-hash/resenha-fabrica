@@ -1,6 +1,12 @@
 name: Resenha FC · Transcrever trilhas de meme (só log)
 on:
   workflow_dispatch:
+    inputs:
+      modelo:
+        default: medium
+      so:
+        description: "trecho do nome do mp3 (vazio = todos)"
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -19,4 +25,6 @@ jobs:
           DRIVE_SA_JSON: ${{ secrets.DRIVE_SA_JSON }}
           DRIVE_PASTA_ID: ${{ secrets.DRIVE_PASTA_ID }}
           PYTHONUNBUFFERED: "1"
+          MODELO: ${{ inputs.modelo }}
+          SO: ${{ inputs.so }}
         run: python resenha/motor3/transcrever.py

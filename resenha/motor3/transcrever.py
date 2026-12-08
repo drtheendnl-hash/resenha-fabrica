@@ -3,16 +3,18 @@
 Uso (Actions): python transcrever.py   -> imprime no log; nada fica no repositório."""
 import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import subprocess
+import os, subprocess
 import numpy as np
 import drive
 from faster_whisper import WhisperModel
 
-m = WhisperModel("medium", device="cpu", compute_type="int8")
+m = WhisperModel(os.environ.get("MODELO", "medium"), device="cpu", compute_type="int8")
 for f in drive.listar():
     if not f["name"].lower().endswith(".mp3"):
         continue
     dst = pathlib.Path("/tmp") / "t.mp3"
+    if os.environ.get("SO") and os.environ["SO"].lower() not in f["name"].lower():
+        continue
     if not drive.baixa(f["name"], dst):
         continue
     pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(dst), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout
