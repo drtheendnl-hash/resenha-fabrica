@@ -11,7 +11,8 @@
  "id": "rfc060",
  "video": "resenha/publicar/rfc060.mp4",
  "quando": "2026-12-08T11:30:00-03:00",
- "status": "agendado",
+ "status": "descartado",
  "youtube_id": "4w1K2VWVjzk",
- "enviado_em": "2026-12-08T08:25:39+00:00"
+ "enviado_em": "2026-12-08T08:25:39+00:00",
+ "observacao": "Substituído em 08/12/2026 por versão com imagem real (rfc063 no lugar do rfc060; rfc062 no lugar do rfc061). Vídeo deixado como privado no YouTube, não apagado."
 }
