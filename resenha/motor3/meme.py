@@ -332,6 +332,7 @@ def mapa_trilha(clipes, t_src, arq=None):
 
 
 _TRILHAS = {}
+RMS_VOZES = []
 
 
 def trilha_wav(c, baixados, p):
@@ -348,11 +349,17 @@ def misturar(cfg, total, p, baixados, vozes=()):
     if cfg.get("audio", {}).get("clipes"):   # EDIÇÃO: cada fala da trilha vai para o ponto certo do vídeo
         a = cfg["audio"]
         if a.get("ambiente"):
-            mix += ambiente(len(mix) / SR + 1)[: len(mix)] * a["ambiente"]
+            amb = ambiente(len(mix) / SR + 1)[: len(mix)] * a["ambiente"]
+            f_amb = int(cfg["cta"].get("t", total) * SR); amb[f_amb:] *= 0   # sem cama de ambiente no cartão final (a fala do CTA aparece limpa)
+            amb[max(0, f_amb - int(.3 * SR)):f_amb] *= np.linspace(1, 0, min(f_amb, int(.3 * SR)))[:, None]
+            mix += amb
         for c in a["clipes"]:
             x = trilha_wav(c, baixados, p)
             y, ini_real = recorta_trilha(x, c["de"], c["ate"])
             i = int(c["t"] * SR); y = y * c.get("g", a.get("ganho", 1.0))
+            act = y[np.abs(y).max(axis=1) > .02]
+            if len(act):
+                RMS_VOZES.append(float(np.sqrt(np.mean(act ** 2))))
             mix[i:i + len(y)] += y[: len(mix) - i]
             print(f"  trilha {c['de']:.2f}-{c['ate']:.2f} (cortada em {ini_real:.2f}) -> vídeo {c['t']:.2f}-{c['t'] + len(y) / SR:.2f}")
     elif cfg.get("audio"):
@@ -372,7 +379,13 @@ def misturar(cfg, total, p, baixados, vozes=()):
     if not (p / "_cta.mp3").exists():
         tts(c["fala"], p / "_cta.mp3")
     x = para_wav(p / "_cta.mp3", p / "_cta.wav"); i = int((c["t"] + (.1 if c.get("cartao") else 0)) * SR)
-    mix[i:i + len(x)] += x[: len(mix) - i] * 1.15
+    ativo = x[np.abs(x).max(axis=1) > .02]
+    g_cta = c.get("g", 1.15)
+    if "g_rel" in c and len(ativo) and RMS_VOZES:   # a voz do CTA fica tão forte quanto as falas do vídeo (a TTS sai bem mais baixa)
+        alvo = float(np.median(RMS_VOZES)); g_cta = min(5.0, alvo / (float(np.sqrt(np.mean(ativo ** 2))) + 1e-9) * c["g_rel"])
+        print(f"  CTA: voz {float(np.sqrt(np.mean(ativo ** 2))):.3f} rms, alvo {alvo:.3f} -> ganho {g_cta:.2f}")
+    mix[i:i + len(x)] += x[: len(mix) - i] * g_cta
+
     if c.get("cartao"):
         for dt, fn, g, pan in ((.06, pop, 1, 0), (.3, pop, 1, -.3), (.5, pop, 1, .3), (.7, ding, 1, 0)):
             y = fn() * g; j = int((c["t"] + dt) * SR); L, R = 1 - max(0, pan), 1 + min(0, pan)

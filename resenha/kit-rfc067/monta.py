@@ -28,17 +28,14 @@ def kf(*pts):
 BAT = [
     ("lance",    "v", 4.0,   1.6, dict(pan=kf((0, .60), (1.6, .64)), tilt=kf((0, .45), (1.6, .45)), zoom=kf((0, 1.1), (1.6, 1.2)))),
     ("gol1",     "v", 14.5,  2.6, dict(pan=kf((0, .55), (1.3, .60), (2.6, .64)), tilt=kf((0, .5), (2.6, .5)), zoom=kf((0, 1.1), (2.6, 1.3)))),
-    ("flaco",    "v", 19.4,  1.5, dict(pan=kf((0, .55), (1.5, .55)), tilt=kf((0, .5), (1.5, .5)), zoom=kf((0, 1.0), (1.5, 1.1)))),
+    ("flaco",    "v", 19.4,  2.2, dict(pan=kf((0, .55), (2.2, .52)), tilt=kf((0, .5), (2.2, .5)), zoom=kf((0, 1.0), (2.2, 1.15)))),
     ("sentado",  "f", 23.0,  1.9, dict(pan=kf((0, .56), (1.9, .56)), tilt=kf((0, .38), (1.9, .38)), zoom=kf((0, 1.0), (1.9, 1.3)))),
     ("gol2",     "v", 41.6,  2.9, dict(pan=kf((0, .45), (1.7, .43), (2.9, .45)), tilt=kf((0, .5), (2.9, .5)), zoom=kf((0, 1.15), (2.9, 1.3)))),
-    ("toluca",   "v", 47.25, 1.2, dict(pan=kf((0, .62), (1.2, .58)), tilt=kf((0, .5), (1.2, .5)), zoom=kf((0, 1.0), (1.2, 1.1)))),
-    ("reacao",   "v", 50.2,  0.85, dict(pan=kf((0, .35), (0.85, .35)), tilt=kf((0, .5), (0.85, .5)), zoom=kf((0, 1.2), (0.85, 1.3)))),
+    ("toluca",   "v", 47.25, 2.0, dict(pan=kf((0, .62), (2.0, .56)), tilt=kf((0, .5), (2.0, .5)), zoom=kf((0, 1.0), (2.0, 1.15)))),
     ("mergulho", "v", 62.55, 0.9, dict(pan=kf((0, .45), (0.9, .47)), tilt=kf((0, .55), (0.9, .55)), zoom=kf((0, 1.1), (0.9, 1.2)))),
     ("robao",    "f", 63.5,  1.1, dict(pan=kf((0, .54), (1.1, .54)), tilt=kf((0, .5), (1.1, .5)), zoom=kf((0, 1.1), (1.1, 1.35)))),
     ("gol3",     "v", 147.3, 1.5, dict(pan=kf((0, .47), (1.5, .42)), tilt=kf((0, .5), (1.5, .5)), zoom=kf((0, 1.2), (1.5, 1.3)))),
-    ("sosa",     "v", 148.9, 1.5, dict(pan=kf((0, .52), (1.5, .55)), tilt=kf((0, .5), (1.5, .5)), zoom=kf((0, 1.0), (1.5, 1.1)))),
-    ("slide",    "v", 151.5, 1.3, dict(pan=kf((0, .35), (1.3, .45)), tilt=kf((0, .55), (1.3, .55)), zoom=kf((0, 1.15), (1.3, 1.15)))),
-    ("pilha",    "v", 153.1, 1.2, dict(pan=kf((0, .56), (1.2, .56)), tilt=kf((0, .55), (1.2, .55)), zoom=kf((0, 1.0), (1.2, 1.1)))),
+    ("sosa",     "v", 148.9, 4.0, dict(pan=kf((0, .52), (1.5, .55), (2.6, .42), (4.0, .45)), tilt=kf((0, .5), (1.5, .5), (2.6, .55), (4.0, .55)), zoom=kf((0, 1.0), (1.5, 1.1), (2.6, 1.15), (4.0, 1.1)))),
     ("braco",    "f", 155.45, 1.85, dict(pan=kf((0, .55), (1.85, .55)), tilt=kf((0, .42), (1.85, .42)), zoom=kf((0, 1.1), (1.85, 1.4)))),
     ("area",     "v", 183.45, 0.8, dict(pan=kf((0, .70), (0.8, .70)), tilt=kf((0, .45), (0.8, .45)), zoom=kf((0, 1.2), (0.8, 1.25)))),
     ("rede",     "f", 186.3, 1.7, dict(pan=kf((0, .72), (1.7, .74)), tilt=kf((0, .55), (1.7, .55)), zoom=kf((0, 1.05), (1.7, 1.3)))),
@@ -71,7 +68,7 @@ FALAS = [
     ("toluca",   0.35, L27, 8.70, 11.00, 1.0),
     ("mergulho", 0.50, P18, 7.50, 9.05, 1.0),
     ("gol3",     0.00, RUI, 10.10, 13.00, 1.0),
-    ("slide",   -0.20, RUI, 15.90, 17.50, 1.0),
+    ("sosa",     1.30, RUI, 15.90, 17.50, 1.0),
     ("braco",   -0.10, L27, 17.50, 19.32, 1.0),
     ("rede",     0.00, P18, 12.65, 13.90, 1.0),
     ("abraco",   0.00, L27, 19.36, 20.95, 1.0),
@@ -94,16 +91,30 @@ LEG = [
     (12.82, 13.74, "EU TENTEI!", 135, P18),
     (19.42, 20.1, "não pisa pé não", 100, L27), (20.1, 20.34, "amigo", 112, L27), (20.34, 20.9, "É SACANAGEM!", 100, L27),
 ]
-legendas_trilha = [[a, b, txt, tam, 1330, arq] for a, b, txt, tam, arq in LEG]
+# altura da legenda por trecho da trilha (meio da imagem, junto do jogador, como nos modelos); rosto grande -> mais embaixo
+def y_leg(arq, a):
+    if arq == L27:
+        if a < 3: return 1020          # lance / gol do Flaco (plano aberto)
+        if a < 9: return 1240          # sentado (costas) -> número da camisa
+        if a < 11: return 1260         # reação do Toluca
+        if a < 19.3: return 1280       # jogador de braços abertos
+        return 1300                    # abraço
+    if arq == P18:
+        if a < 5: return 1040          # gol do Toluca (plano aberto)
+        if a < 10: return 1080         # goleiro / robô
+        if a < 14: return 1330         # rosto na rede
+        return 1150                    # festa do Flaco
+    return 1180                        # Ruindade: Sosa
+legendas_trilha = [[a, b, txt, tam, y_leg(arq, a), arq] for a, b, txt, tam, arq in LEG]
 
 # lances do placar: instante de saída em que a bola entra
 GOL1 = round(INI["gol1"] + (15.85 - 14.5), 2)
 GOL2 = round(INI["gol2"] + (43.35 - 41.6), 2)
 GOL3 = round(INI["gol3"] + (148.45 - 147.3), 2)
-sfx = [{"tipo": "pancada", "t": GOL1, "g": 0.9}, {"tipo": "torcida", "t": GOL1 + .1, "g": 0.9},
-       {"tipo": "pancada", "t": GOL2, "g": 0.7}, {"tipo": "torcida", "t": GOL2 + .1, "g": 0.55},
-       {"tipo": "pancada", "t": GOL3, "g": 0.9}, {"tipo": "torcida", "t": GOL3 + .1, "g": 0.9},
-       {"tipo": "torcida", "t": INI["torcida"], "g": 0.7}]
+sfx = [{"tipo": "pancada", "t": GOL1, "g": 0.6}, {"tipo": "torcida", "t": GOL1 + .1, "g": 0.4},
+       {"tipo": "pancada", "t": GOL2, "g": 0.5}, {"tipo": "torcida", "t": GOL2 + .1, "g": 0.25},
+       {"tipo": "pancada", "t": GOL3, "g": 0.6}, {"tipo": "torcida", "t": GOL3 + .1, "g": 0.4},
+       {"tipo": "torcida", "t": INI["torcida"], "g": 0.3}]
 emojis = [[INI["robao"] + .35, INI["robao"] + 1.1, "🤖", 540, 560, 300],
           [INI["braco"] + .3, INI["braco"] + 1.5, "🤦", 230, 620, 240],
           [INI["rede"] + .3, INI["rede"] + 1.5, "🥲", 850, 560, 240]]
@@ -114,11 +125,11 @@ MEME = {
     "placar": {"esq": "pal", "dir": "tol", "wiki": {"tol": "Deportivo Toluca F.C."},
                "estados": [[0, "0 x 0"], [GOL1, "1 x 0"], [GOL2, "1 x 1"], [GOL3, "2 x 1"]]},
     "segmentos": segmentos,
-    "audio": {"clipes": clipes, "ambiente": 0.35, "ganho": 1.0},
+    "audio": {"clipes": clipes, "ambiente": 0.0, "ganho": 1.0},
     "legendas_trilha": legendas_trilha, "legendas": [], "sfx": sfx, "emojis": emojis,
-    "cta": {"cartao": True, "rate": "+16%", "tipo": "seguir", "fala": "Segue o Resenha FC. Qual lance foi o mais engraçado? Comenta aí!",
+    "cta": {"cartao": True, "rate": "+16%", "tipo": "seguir", "fala": "Segue o Resenha FC! Qual lance foi o mais engraçado? Comenta aí!", "g_rel": 1.1, "dur_min": 3.2,
             "l1": "Qual lance foi o mais engraçado?", "l2": "Comenta aí", "atraso_pergunta": 2.2},
-    "previa": [0.8, 3.2, 6.0, 9.4, 13.4, 15.6, 18.0, 20.5],
+    "previa": [0.8, 3.2, 6.0, 9.4, 12.4, 14.8, 17.0, 20.0],
 }
 
 CFG = {"id": "rfc067", "quando": "agora", "meme": MEME,
