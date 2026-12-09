@@ -1,0 +1,12 @@
+# Créditos do rfc066
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Escudo Deportivo Toluca F.C.: Wikipédia (pt), uso editorial/informativo.
+- Foto res: imagem da matéria de placar.com.br (https://placar.com.br/mundial-de-clubes/palmeiras-aproveita-erro-vence-o-toluca-e-avanca-na-copa-intercontinental/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras vence o toluca e avança na copa intercontinental palmeiras vence o toluca e avança na copa intercont
+- Foto time: imagem da matéria de abcdoabc.com.br (https://abcdoabc.com.br/palmeiras-rival-do-intercontinental-2026); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras: rival do intercontinental 2026 é eliminado no mexicano
+- Foto gol1: imagem da matéria de dgabc.com.br (https://dgabc.com.br/Noticia/4373353/com-brilho-argentino-palmeiras-bate-toluca-e-avanca-no-intercontinental); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: com brilho argentino, palmeiras bate toluca e avança no intercontinental - diário do grande abc
+- Foto gol2: imagem da matéria de nossopalestra.com.br (https://nossopalestra.com.br/noticias/mundial-de-clubes/palmeiras-vence-toluca-conquista-derbi-das-americas-e-mira-proxima-fase-do-intercontinental); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras vence toluca, conquista dérbi das américas e mira próxima fase do intercontinental - nosso palestra
+- Foto prox: imagem da matéria de tribunadejundiai.com.br (https://tribunadejundiai.com.br/mais/esportes/palmeiras-no-intercontinental-2026-veja-as-datas-e-adversarios/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras no intercontinental 2026: veja as datas e adversários - tribuna de jundiaí
+- Foto toluca: imagem da matéria de flashscore.com.br (https://www.flashscore.com.br/noticias/adversario-do-palmeiras-no-intercontinental-toluca-e-eliminado-do-campeonato-mexicano/pOM30jwR/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: toluca é eliminado do mexicano antes de duelo com o palmeiras | flashscore.com.br toluca acabou derrotado pelo
+- Foto toluca2: imagem da matéria de tudn.com (https://www.tudn.com/futbol/liga-mx/toluca-no-se-va-contento-con-el-resultado-final-nico-castro-video); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: toluca no se va contento con el resultado final: nico castro
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
