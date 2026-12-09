@@ -1,0 +1,37 @@
+name: Resenha FC · Estudar vídeos-modelo de meme
+# Só manual. Baixa os vídeos-modelo da pasta MODELOS VIDEOS MEMES do Drive (na máquina temporária), faz folhas de quadros com tempo,
+# cortes, fala por palavra e energia do áudio. O resultado fica como artifact privado de 1 dia (nada vai para o repositório público).
+on:
+  workflow_dispatch:
+    inputs:
+      so:
+        description: "trecho do nome do vídeo (vazio = todos até MAX_MB)"
+        default: ""
+      fps:
+        default: "4"
+permissions:
+  contents: read
+jobs:
+  estudo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter > /dev/null
+          pip install -q google-auth requests numpy Pillow faster-whisper
+      - env:
+          DRIVE_SA_JSON: ${{ secrets.DRIVE_SA_JSON }}
+          DRIVE_PASTA_ID: ${{ secrets.DRIVE_PASTA_ID }}
+          SO: ${{ inputs.so }}
+          FPS: ${{ inputs.fps }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          mkdir -p out && cd resenha/motor3 && python estudo.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: estudo-modelos
+          path: out
+          retention-days: 1
