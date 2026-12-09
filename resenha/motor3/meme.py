@@ -313,7 +313,10 @@ def recorta_trilha(x, de, ate, folga=.12):
         a, b = max(0, int((t - folga) * SR)), min(len(x) - 1, int((t + folga) * SR))
         return a + int(np.argmin(env[a:b])) if b > a else int(t * SR)
     i, j = quieto(de), quieto(ate)
-    y = x[i:j].copy(); f = int(.012 * SR)
+    if j - i < int(.2 * SR):   # trilha mais curta que o pedido (ou pontas coladas): usa o trecho como foi pedido e avisa
+        print(f"  AVISO: trecho {de:.2f}-{ate:.2f} da trilha de {len(x) / SR:.2f} s ficou vazio; usando o recorte direto")
+        i, j = min(int(de * SR), max(0, len(x) - int(.3 * SR))), min(int(ate * SR), len(x))
+    y = x[i:j].copy(); f = max(1, min(int(.012 * SR), len(y) // 4))
     y[:f] *= np.linspace(0, 1, f)[:, None]; y[-f:] *= np.linspace(1, 0, f)[:, None]
     return y, i / SR
 
@@ -336,6 +339,7 @@ def trilha_wav(c, baixados, p):
     chave = "audio:" + c["arq"] if c.get("arq") else "audio"
     if chave not in _TRILHAS:
         _TRILHAS[chave] = para_wav(baixados[chave], p / f"_a{len(_TRILHAS)}.wav")
+        print(f"  trilha '{chave}': {len(_TRILHAS[chave]) / SR:.2f} s")
     return _TRILHAS[chave]
 
 
