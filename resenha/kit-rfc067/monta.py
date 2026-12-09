@@ -27,21 +27,21 @@ def kf(*pts):
 # (nome, tipo, fonte, duração, câmera) — tipo "v" = trecho do vídeo (ini = início na fonte); "f" = quadro congelado (ini = instante da fonte)
 BAT = [
     ("lance",    "v", 4.0,   1.6, dict(pan=kf((0, .60), (1.6, .64)), tilt=kf((0, .45), (1.6, .45)), zoom=kf((0, 1.1), (1.6, 1.2)))),
-    ("gol1",     "v", 15.5,  2.4, dict(pan=kf((0, .55), (1.2, .60), (2.4, .64)), tilt=kf((0, .5), (2.4, .5)), zoom=kf((0, 1.1), (2.4, 1.3)))),
+    ("gol1",     "v", 14.5,  2.6, dict(pan=kf((0, .55), (1.3, .60), (2.6, .64)), tilt=kf((0, .5), (2.6, .5)), zoom=kf((0, 1.1), (2.6, 1.3)))),
     ("flaco",    "v", 19.4,  1.5, dict(pan=kf((0, .50), (1.5, .52)), tilt=kf((0, .5), (1.5, .5)), zoom=kf((0, 1.0), (1.5, 1.1)))),
-    ("sentado",  "f", 23.0,  1.9, dict(pan=kf((0, .50), (1.9, .50)), tilt=kf((0, .45), (1.9, .45)), zoom=kf((0, 1.0), (1.9, 1.3)))),
-    ("gol2",     "v", 43.3,  2.6, dict(pan=kf((0, .40), (2.6, .38)), tilt=kf((0, .45), (2.6, .45)), zoom=kf((0, 1.1), (2.6, 1.25)))),
+    ("sentado",  "f", 23.0,  1.9, dict(pan=kf((0, .50), (1.9, .50)), tilt=kf((0, .38), (1.9, .38)), zoom=kf((0, 1.0), (1.9, 1.3)))),
+    ("gol2",     "v", 43.3,  2.6, dict(pan=kf((0, .47), (2.6, .45)), tilt=kf((0, .5), (2.6, .5)), zoom=kf((0, 1.2), (2.6, 1.3)))),
     ("toluca",   "v", 47.25, 1.2, dict(pan=kf((0, .62), (1.2, .58)), tilt=kf((0, .5), (1.2, .5)), zoom=kf((0, 1.0), (1.2, 1.1)))),
     ("reacao",   "v", 50.2,  0.85, dict(pan=kf((0, .35), (0.85, .35)), tilt=kf((0, .5), (0.85, .5)), zoom=kf((0, 1.2), (0.85, 1.3)))),
     ("mergulho", "v", 62.55, 0.9, dict(pan=kf((0, .45), (0.9, .47)), tilt=kf((0, .55), (0.9, .55)), zoom=kf((0, 1.1), (0.9, 1.2)))),
     ("robao",    "f", 63.5,  1.1, dict(pan=kf((0, .47), (1.1, .47)), tilt=kf((0, .5), (1.1, .5)), zoom=kf((0, 1.0), (1.1, 1.35)))),
-    ("gol3",     "v", 147.3, 1.5, dict(pan=kf((0, .40), (1.5, .35)), tilt=kf((0, .45), (1.5, .45)), zoom=kf((0, 1.15), (1.5, 1.3)))),
+    ("gol3",     "v", 147.3, 1.5, dict(pan=kf((0, .47), (1.5, .42)), tilt=kf((0, .5), (1.5, .5)), zoom=kf((0, 1.2), (1.5, 1.3)))),
     ("sosa",     "v", 148.9, 1.5, dict(pan=kf((0, .52), (1.5, .55)), tilt=kf((0, .5), (1.5, .5)), zoom=kf((0, 1.0), (1.5, 1.1)))),
     ("slide",    "v", 151.5, 1.3, dict(pan=kf((0, .35), (1.3, .45)), tilt=kf((0, .55), (1.3, .55)), zoom=kf((0, 1.15), (1.3, 1.15)))),
     ("pilha",    "v", 153.1, 1.2, dict(pan=kf((0, .50), (1.2, .50)), tilt=kf((0, .55), (1.2, .55)), zoom=kf((0, 1.0), (1.2, 1.1)))),
     ("braco",    "f", 155.45, 1.85, dict(pan=kf((0, .55), (1.85, .55)), tilt=kf((0, .42), (1.85, .42)), zoom=kf((0, 1.1), (1.85, 1.4)))),
     ("area",     "v", 183.45, 0.8, dict(pan=kf((0, .70), (0.8, .70)), tilt=kf((0, .45), (0.8, .45)), zoom=kf((0, 1.2), (0.8, 1.25)))),
-    ("rede",     "f", 186.4, 1.7, dict(pan=kf((0, .55), (1.7, .56)), tilt=kf((0, .5), (1.7, .5)), zoom=kf((0, 1.1), (1.7, 1.4)))),
+    ("rede",     "f", 186.4, 1.7, dict(pan=kf((0, .50), (1.7, .50)), tilt=kf((0, .32), (1.7, .32)), zoom=kf((0, 1.1), (1.7, 1.3)))),
     ("abraco",   "v", 229.4, 1.6, dict(pan=kf((0, .60), (1.6, .62)), tilt=kf((0, .45), (1.6, .45)), zoom=kf((0, 1.0), (1.6, 1.15)))),
     ("torcida",  "v", 231.9, 1.1, dict(pan=kf((0, .50), (1.1, .50)), tilt=kf((0, .5), (1.1, .5)), zoom=kf((0, 1.0), (1.1, 1.0)))),
 ]
@@ -72,9 +72,9 @@ FALAS = [
     ("mergulho", 0.25, P18, 7.50, 9.05, 1.0),
     ("gol3",     0.00, RUI, 10.10, 13.00, 1.0),
     ("slide",   -0.20, RUI, 15.90, 17.50, 1.0),
-    ("braco",   -0.10, L27, 17.50, 19.40, 1.0),
+    ("braco",   -0.10, L27, 17.50, 19.32, 1.0),
     ("rede",     0.00, P18, 12.65, 13.90, 1.0),
-    ("abraco",   0.00, L27, 19.30, 20.95, 1.0),
+    ("abraco",   0.00, L27, 19.36, 20.95, 1.0),
 ]
 clipes = [dict(arq=a, de=de, ate=ate, t=round(INI[b] + off, 3), g=g) for b, off, a, de, ate, g in FALAS]
 
@@ -97,7 +97,7 @@ LEG = [
 legendas_trilha = [[a, b, txt, tam, 1330, arq] for a, b, txt, tam, arq in LEG]
 
 # lances do placar: instante de saída em que a bola entra
-GOL1 = round(INI["gol1"] + (17.0 - 15.5), 2)
+GOL1 = round(INI["gol1"] + (15.85 - 14.5), 2)
 GOL2 = round(INI["gol2"] + (44.9 - 43.3), 2)
 GOL3 = round(INI["gol3"] + (148.45 - 147.3), 2)
 sfx = [{"tipo": "pancada", "t": GOL1, "g": 0.9}, {"tipo": "torcida", "t": GOL1 + .1, "g": 0.9},
@@ -105,8 +105,8 @@ sfx = [{"tipo": "pancada", "t": GOL1, "g": 0.9}, {"tipo": "torcida", "t": GOL1 +
        {"tipo": "pancada", "t": GOL3, "g": 0.9}, {"tipo": "torcida", "t": GOL3 + .1, "g": 0.9},
        {"tipo": "torcida", "t": INI["torcida"], "g": 0.7}]
 emojis = [[INI["robao"] + .35, INI["robao"] + 1.1, "🤖", 540, 560, 300],
-          [INI["braco"] + .3, INI["braco"] + 1.5, "🤦", 850, 560, 250],
-          [INI["rede"] + .3, INI["rede"] + 1.5, "🥲", 850, 520, 250]]
+          [INI["braco"] + .3, INI["braco"] + 1.5, "🤦", 230, 620, 240],
+          [INI["rede"] + .3, INI["rede"] + 1.5, "🥲", 850, 560, 240]]
 
 MEME = {
     "id": "rfc067", "video": "PALMEIRAS 2 X 1 TOLUCA", "cortes_ate": 260, "marca": "@resenhafc",
@@ -116,7 +116,7 @@ MEME = {
     "segmentos": segmentos,
     "audio": {"clipes": clipes, "ambiente": 0.35, "ganho": 1.0},
     "legendas_trilha": legendas_trilha, "legendas": [], "sfx": sfx, "emojis": emojis,
-    "cta": {"cartao": True, "rate": "+16%", "tipo": "seguir", "fala": "Segue o Resenha FC, que é de graça. Qual lance do Toluca foi o mais engraçado? Comenta aí!",
+    "cta": {"cartao": True, "rate": "+16%", "tipo": "seguir", "fala": "Segue o Resenha FC. Qual lance foi o mais engraçado? Comenta aí!",
             "l1": "Qual lance foi o mais engraçado?", "l2": "Comenta aí", "atraso_pergunta": 2.2},
     "previa": [0.8, 3.2, 6.0, 9.4, 13.4, 15.6, 18.0, 20.5],
 }
