@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc065. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.ver,K.am,K.azul];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["Contratado em setembro, Tite já saiu do Botafogo.", "saiu"], ["A saída foi decidida na sexta e oficializada na segunda, com contrato que ia até o fim de 2028.", "segunda"], ["Foram onze jogos: duas vitórias, dois empates e sete derrotas. Oito pontos de trinta e três.", "onze"], ["O Botafogo era o décimo primeiro quando ele chegou e terminou em décimo sétimo, rebaixado pra Série B.", "rebaixado"], ["O novo técnico ainda não foi anunciado. Quem você quer no comando do Botafogo?", "novo"]];
+function foto2(a,b,u,t,tom,m=.5,esc=.5){
+  const ia=FT[a],ib=FT[b];if(!ia&&!ib){fundo(t,tom);return false;}
+  fundo(t,tom);
+  if(ia&&ib){const q=cl((u-m+.08)/.16);fundoFoto(a,u,esc);if(q>0){X.save();X.globalAlpha=q;fundoFoto(b,u,esc);X.restore();}return true;}
+  return fundoFoto(ia?a:b,u,esc);}
+function c0(t,l,u){foto2('tite1','tite1',u,t,'rgba(255,255,255,.12)',.5,.42);selo(1,'ÚLTIMAS',K.am,170);
+texto('TITE SAIU',560,1,160,K.am,0);texto('DO BOTAFOGO',760,p(u,.15,.35),110,K.giz,12);rodape();}
+function c1(t,l,u){foto2('tite2','tite2',u,t,'rgba(47,107,255,.3)',.5,.45);selo(1,'OFICIAL',K.azul,170);
+texto('SEXTA: DECIDIDO',560,p(u,.05,.25),96,K.am,14);texto('SEGUNDA: OFICIAL',700,p(u,.2,.4),96,K.am,14);
+texto('CONTRATO ATÉ 2028',1250,p(u,.55,.75),84,K.giz,12);rodape();}
+function c2(t,l,u){foto2('tite3','tite3',u,t,'rgba(0,150,70,.3)',.5,.45);selo(1,'NO BOTAFOGO',K.ver,170);
+texto('11 JOGOS',560,p(u,.05,.25),150,K.am,16);texto('2V · 2E · 7D',760,p(u,.25,.45),100,K.giz,12);
+texto('8 PONTOS DE 33',1230,p(u,.5,.7),96,K.am,14);rodape();}
+function c3(t,l,u){foto2('tite4','tite4',u,t,'rgba(255,65,51,.3)',.5,.45);selo(1,'RESULTADO',K.am,170);
+texto('11º  →  17º',560,p(u,.05,.3),150,K.am,16);texto('REBAIXADO',780,p(u,.45,.65),130,K.giz,14);
+texto('SÉRIE B EM 2027',1250,p(u,.65,.85),80,K.am,12);rodape();}
+function c4(t,l,u){foto2('elenco','elenco',u,t,'rgba(47,107,255,.3)',.5,.45);selo(1,'E AGORA?',K.azul,170);
+texto('SEM TÉCNICO',560,p(u,.05,.3),130,K.am,14);texto('NOVO NOME:',760,p(u,.35,.55),80,K.giz,12);texto('NÃO ANUNCIADO',900,p(u,.5,.7),96,K.am,12);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["bot","tite1","tite2","tite3","tite4","elenco"]);
+</script></body></html>
