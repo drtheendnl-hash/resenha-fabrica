@@ -348,7 +348,7 @@ def misturar(cfg, total, p, baixados, vozes=()):
     if cfg.get("audio", {}).get("clipes"):   # EDIÇÃO: cada fala da trilha vai para o ponto certo do vídeo
         a = cfg["audio"]
         if a.get("ambiente"):
-            mix += ambiente(len(mix) / SR)[: len(mix)] * a["ambiente"]
+            mix += ambiente(len(mix) / SR + 1)[: len(mix)] * a["ambiente"]
         for c in a["clipes"]:
             x = trilha_wav(c, baixados, p)
             y, ini_real = recorta_trilha(x, c["de"], c["ate"])
@@ -397,7 +397,7 @@ def montar(cfg, kit_dir, p):
         if c.get("arq") and ("audio:" + c["arq"], c["arq"]) not in pedidos:
             pedidos.append(("audio:" + c["arq"], c["arq"]))
     for chave, nome in pedidos:
-        d = drive.baixa(nome, p / f"_{chave.replace(':', '_')[:24]}.bin")
+        d = drive.baixa(nome, p / f"_{len(baixados)}_{chave.split(':')[0]}.bin")
         if not d:
             sys.exit(f"'{nome}' não está na pasta do Drive")
         baixados[chave] = d
