@@ -76,7 +76,8 @@ def filtro_camera(seg, rotulo, W0=1920, H0=1080):
     """Câmera virtual sobre a fonte W0xH0: centro (cx, cy em 0..1 da fonte) e zoom z (1 = janela de meia largura da fonte) por keyframes.
     seg['pan'] = [[t, cx], ...]; seg['tilt'] = [[t, cy], ...] (padrão 0.5); seg['zoom'] = [[t, z], ...] (padrão 1)."""
     pan = expr_kf(seg["pan"]); tilt = expr_kf(seg.get("tilt", [[0, 0.5], [1, 0.5]])); z = expr_kf(seg.get("zoom", [[0, 1], [1, 1]]))
-    k = f"({2 * BANDA_W / W0}*({z}))"
+    k0 = BANDA_H / H0 if BANDA_H == CANVAS[1] else 2 * BANDA_W / W0   # tela cheia: zoom 1 = janela de altura inteira (608x1080 da fonte)
+    k = f"({k0}*({z}))"
     sc = f"scale=w='ceil({W0}*{k}/2)*2':h='ceil({H0}*{k}/2)*2':eval=frame"
     cx = f"clip(({pan})*{W0}*{k}-{BANDA_W // 2},0,{W0}*{k}-{BANDA_W})"
     cy = f"clip(({tilt})*{H0}*{k}-{BANDA_H / 2},0,{H0}*{k}-{BANDA_H})"
@@ -367,6 +368,9 @@ def misturar(cfg, total, p, baixados, vozes=()):
 
 # ------------------------------------------------------------------ montagem
 def montar(cfg, kit_dir, p):
+    global BANDA_W, BANDA_H, BANDA_Y
+    if cfg.get("tela") == "cheia":   # padrão dos memes-modelo: o lance ocupa a tela toda (sem faixas pretas), placar no topo
+        BANDA_W, BANDA_H, BANDA_Y = CANVAS[0], CANVAS[1], 0
     p.mkdir(parents=True, exist_ok=True)
     cred = [f"# Créditos do {cfg['id']}", ""]
     baixados = {}
@@ -429,7 +433,11 @@ def montar(cfg, kit_dir, p):
         f = p / f"legt{nl}.png"; im = texto_png(txt, tam); im.save(f)
         ims.append((f, 50, int(y - im.height / 2), round(a0, 3), round(b0 + .01, 3)))
     c = cfg["cta"]; cdur = 0.0
-    f = p / "marca.png"; texto_png(cfg["marca"], 34, (255, 255, 255, 150), 3, 700).save(f); ims.append((f, 190, 1860, 0, 999))
+    f = p / "marca.png"; texto_png(cfg["marca"], 34, (255, 255, 255, 150), 3, 700).save(f); ims.append((f, 190, cfg.get("marca_y", 1860), 0, 999))
+    for ne, (ini, fim, em, cx, cy, tam) in enumerate(cfg.get("emojis", [])):   # piada visual no instante da palavra (como a foto do careca nos modelos)
+        e = Image.new("RGBA", (136, 128), (0, 0, 0, 0)); ImageDraw.Draw(e).text((0, 0), em, font=ImageFont.truetype(EMOJI, 109), embedded_color=True)
+        e = e.resize((tam, int(tam * 128 / 136)), Image.LANCZOS); f = p / f"emo{ne}.png"; e.save(f)
+        ims.append((f, int(cx - e.width / 2), int(cy - e.height / 2), ini, fim))
     if c.get("cartao"):   # cena final padrão do canal; a duração acompanha a fala
         tts(c["fala"], p / "_cta.mp3", c.get("rate", "+8%")); cdur = max(dur(p / "_cta.mp3") + .4, c.get("dur_min", 4.0))
         for k, (im, atraso) in enumerate(cartao_camadas(c)):
