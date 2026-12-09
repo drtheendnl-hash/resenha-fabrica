@@ -12,6 +12,9 @@ from PIL import Image
 MAX_MB = float(os.environ.get("MAX_MB", "80")); FPS = os.environ.get("FPS", "4"); SO = os.environ.get("SO", "").lower()
 out = pathlib.Path("../../out"); out.mkdir(exist_ok=True)
 arqs = [f for f in drive.listar() if f["mimeType"].startswith("video/") or f["name"].lower().endswith((".mp4", ".webm", ".mov", ".mkv"))]
+print("TODOS OS ARQUIVOS:")
+for f in drive.listar():
+    print(f"  {f['mimeType']:22} {int(f.get('size', 0)) / 1e6:7.1f} MB  {f['name']}")
 print("VÍDEOS NA PASTA:")
 for f in arqs:
     print(f"  {int(f.get('size', 0)) / 1e6:7.1f} MB  {f['name']}")

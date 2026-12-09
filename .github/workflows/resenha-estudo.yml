@@ -9,6 +9,10 @@ on:
         default: ""
       fps:
         default: "4"
+      max_mb:
+        default: "80"
+      modelo_whisper:
+        default: "medium"
 permissions:
   contents: read
 jobs:
@@ -27,6 +31,8 @@ jobs:
           DRIVE_PASTA_ID: ${{ secrets.DRIVE_PASTA_ID }}
           SO: ${{ inputs.so }}
           FPS: ${{ inputs.fps }}
+          MAX_MB: ${{ inputs.max_mb }}
+          MODELO: ${{ inputs.modelo_whisper }}
           PYTHONUNBUFFERED: "1"
         run: |
           mkdir -p out && cd resenha/motor3 && python estudo.py
