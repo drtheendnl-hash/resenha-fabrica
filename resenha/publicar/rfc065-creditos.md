@@ -1,0 +1,9 @@
+# Créditos do rfc065
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto tite1: imagem da matéria de lance.com.br (https://www.lance.com.br/botafogo/presidente-o-botafogo-explica-escolha-por-tite-e-manda-recado-a-torcida.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: presidente do botafogo explica escolha por tite e manda recado à torcida tite gesticula durante treino do bota
+- Foto tite2: imagem da matéria de oliberal.com (https://www.oliberal.com/esportes/botafogo-oficializa-a-saida-do-tecnico-tite-apos-rebaixamento-para-a-serie-b-1.1202131); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: botafogo oficializa a saída do técnico tite após rebaixamento para a série b
+- Foto tite3: imagem da matéria de abola.pt (https://www.abola.pt/noticias/botafogo-oficializa-saida-de-tite-apos-despromocao-do-brasileirao-2026120720001168684); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: botafogo oficializa saída de tite após despromoção do brasileirão tite, ex-selecionador do brasil e agora anti
+- Foto tite4: imagem da matéria de flashscore.com.br (https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-botafogo-anuncia-saida-de-tite-apos-rebaixamento-a-serie-b-do-brasileirao/hAJ4DtgB/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: tite deixa botafogo e encerra ano de pesadelo no brasileirão | flashscore.com.br tite não conseguiu evitar reb
+- Foto elenco: imagem da matéria de lance.com.br (https://www.lance.com.br/botafogo/olho-nos-cofres-e-no-calendario-botafogo-ve-2027-com-planejamento-delicado-na-serie-b.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: olho nos cofres e no calendário: botafogo vê 2027 com planejamento delicado na série b elenco do botafogo reun
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
