@@ -28,7 +28,7 @@ def kf(*pts):
 BAT = [
     ("lance",    "v", 4.0,   1.6, dict(pan=kf((0, .60), (1.6, .64)), tilt=kf((0, .45), (1.6, .45)), zoom=kf((0, 1.1), (1.6, 1.2)))),
     ("gol1",     "v", 14.5,  2.6, dict(pan=kf((0, .55), (1.3, .60), (2.6, .64)), tilt=kf((0, .5), (2.6, .5)), zoom=kf((0, 1.1), (2.6, 1.3)))),
-    ("flaco",    "v", 19.4,  2.2, dict(pan=kf((0, .55), (2.2, .52)), tilt=kf((0, .5), (2.2, .5)), zoom=kf((0, 1.0), (2.2, 1.15)))),
+    ("flaco",    "v", 19.4,  1.8, dict(pan=kf((0, .55), (1.8, .52)), tilt=kf((0, .5), (1.8, .5)), zoom=kf((0, 1.0), (1.8, 1.15)))),
     ("sentado",  "f", 23.0,  1.9, dict(pan=kf((0, .56), (1.9, .56)), tilt=kf((0, .38), (1.9, .38)), zoom=kf((0, 1.0), (1.9, 1.3)))),
     ("gol2",     "v", 41.6,  2.9, dict(pan=kf((0, .45), (1.7, .43), (2.9, .45)), tilt=kf((0, .5), (2.9, .5)), zoom=kf((0, 1.15), (2.9, 1.3)))),
     ("toluca",   "v", 47.25, 2.0, dict(pan=kf((0, .62), (2.0, .56)), tilt=kf((0, .5), (2.0, .5)), zoom=kf((0, 1.0), (2.0, 1.15)))),
@@ -125,10 +125,10 @@ MEME = {
     "placar": {"esq": "pal", "dir": "tol", "wiki": {"tol": "Deportivo Toluca F.C."},
                "estados": [[0, "0 x 0"], [GOL1, "1 x 0"], [GOL2, "1 x 1"], [GOL3, "2 x 1"]]},
     "segmentos": segmentos,
-    "audio": {"clipes": clipes, "ambiente": 0.0, "ganho": 1.0},
+    "audio": {"clipes": clipes, "ambiente": 0.07, "ganho": 1.0},
     "legendas_trilha": legendas_trilha, "legendas": [], "sfx": sfx, "emojis": emojis,
-    "cta": {"cartao": True, "rate": "+16%", "tipo": "seguir", "fala": "Segue o Resenha FC! Qual lance foi o mais engraçado? Comenta aí!", "g_rel": 1.1, "dur_min": 3.2,
-            "l1": "Qual lance foi o mais engraçado?", "l2": "Comenta aí", "atraso_pergunta": 2.2},
+    "cta": {"cartao": True, "rate": "+16%", "tipo": "seguir", "fala": "Segue o Resenha FC! Qual lance foi o mais engraçado?", "g_rel": 1.1, "dur_min": 3.2,
+            "l1": "Qual lance foi o mais engraçado?", "l2": "Comenta aí", "atraso_pergunta": 1.0},
     "previa": [0.8, 3.2, 6.0, 9.4, 12.4, 14.8, 17.0, 20.0],
 }
 
