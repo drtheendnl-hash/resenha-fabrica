@@ -38,6 +38,7 @@ CFG = {
   "toluca": {"materia": ["https://www.flashscore.com.br/noticias/adversario-do-palmeiras-no-intercontinental-toluca-e-eliminado-do-campeonato-mexicano/pOM30jwR/"], "exigir": ["toluca"]},
   "toluca2": {"materia": ["https://www.tudn.com/futbol/liga-mx/toluca-no-se-va-contento-con-el-resultado-final-nico-castro-video", "https://www.clarosports.com/futbol/de-cruz-azul-al-psg-toluca-viaja-a-qatar-con-el-sueno-de-disputar-la-final-intercontinental/"], "exigir": ["toluca"]},
  },
+ "clipes": {},
  "cta": {"tipo": "seguir", "fala": "Vai dar Palmeiras contra o PSG na final? Comenta o seu palpite e segue o canal."},
  "publicar": {
   "titulo": "Palmeiras vence o Toluca e está a um jogo da final 😮 #palmeiras",
