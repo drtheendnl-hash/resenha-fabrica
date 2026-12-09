@@ -318,21 +318,35 @@ def recorta_trilha(x, de, ate, folga=.12):
     return y, i / SR
 
 
-def mapa_trilha(clipes, t_src):
-    """Instante da trilha original -> instante no vídeo (pelo trecho que o contém)."""
+def mapa_trilha(clipes, t_src, arq=None):
+    """Instante da trilha original -> instante no vídeo (pelo trecho que o contém). Com várias trilhas, 'arq' escolhe a trilha."""
     for c in clipes:
+        if arq is not None and c.get("arq") != arq:
+            continue
         if c["de"] - .05 <= t_src <= c["ate"] + .05:
             return c["t"] + (t_src - c.get("de_real", c["de"]))
     return None
 
 
+_TRILHAS = {}
+
+
+def trilha_wav(c, baixados, p):
+    """wav da trilha de um clipe: 'arq' do clipe (mistura de várias trilhas) ou a trilha principal do audio."""
+    chave = "audio:" + c["arq"] if c.get("arq") else "audio"
+    if chave not in _TRILHAS:
+        _TRILHAS[chave] = para_wav(baixados[chave], p / f"_a{len(_TRILHAS)}.wav")
+    return _TRILHAS[chave]
+
+
 def misturar(cfg, total, p, baixados, vozes=()):
     mix = np.zeros((int(total * SR) + SR, 2), np.float32)
     if cfg.get("audio", {}).get("clipes"):   # EDIÇÃO: cada fala da trilha vai para o ponto certo do vídeo
-        a = cfg["audio"]; x = para_wav(baixados["audio"], p / "_a.wav")
+        a = cfg["audio"]
         if a.get("ambiente"):
             mix += ambiente(len(mix) / SR)[: len(mix)] * a["ambiente"]
         for c in a["clipes"]:
+            x = trilha_wav(c, baixados, p)
             y, ini_real = recorta_trilha(x, c["de"], c["ate"])
             i = int(c["t"] * SR); y = y * c.get("g", a.get("ganho", 1.0))
             mix[i:i + len(y)] += y[: len(mix) - i]
@@ -374,9 +388,12 @@ def montar(cfg, kit_dir, p):
     p.mkdir(parents=True, exist_ok=True)
     cred = [f"# Créditos do {cfg['id']}", ""]
     baixados = {}
-    pedidos = [("video", cfg["video"])] + ([("audio", cfg["audio"]["arq"])] if cfg.get("audio") else [])
+    pedidos = [("video", cfg["video"])] + ([("audio", cfg["audio"]["arq"])] if cfg.get("audio", {}).get("arq") else [])
+    for c in cfg.get("audio", {}).get("clipes", []):   # mistura: cada clipe pode pedir outra trilha
+        if c.get("arq") and ("audio:" + c["arq"], c["arq"]) not in pedidos:
+            pedidos.append(("audio:" + c["arq"], c["arq"]))
     for chave, nome in pedidos:
-        d = drive.baixa(nome, p / f"_{chave}.bin")
+        d = drive.baixa(nome, p / f"_{chave.replace(':', '_')[:24]}.bin")
         if not d:
             sys.exit(f"'{nome}' não está na pasta do Drive")
         baixados[chave] = d
@@ -413,9 +430,8 @@ def montar(cfg, kit_dir, p):
     # vozes narradas (gera as legendas antes de desenhar)
     cfg.setdefault("legendas", [])
     if cfg.get("audio", {}).get("clipes"):   # início real de cada trecho (preso ao ponto mais quieto) para a legenda cair na palavra
-        xa = para_wav(baixados["audio"], p / "_a.wav")
         for c in cfg["audio"]["clipes"]:
-            c["de_real"] = recorta_trilha(xa, c["de"], c["ate"])[1]
+            c["de_real"] = recorta_trilha(trilha_wav(c, baixados, p), c["de"], c["ate"])[1]
     vozes = gera_falas(cfg, p)
     cfg["cta"].setdefault("t", round(sum(sg["saida"] for sg in cfg["segmentos"]), 3))
 
@@ -426,8 +442,9 @@ def montar(cfg, kit_dir, p):
         f = p / f"placar{k}.png"; placar_png(esc["esq"], esc["dir"], txt).save(f); ims.append((f, 0, 80, t, fim))
     for k, (ini, fim, txt, tam, y) in enumerate(cfg["legendas"]):
         f = p / f"leg{k}.png"; im = texto_png(txt, tam); im.save(f); ims.append((f, 50, int(y - im.height / 2), ini, fim))
-    for nl, (ini, fim, txt, tam, y) in enumerate(cfg.get("legendas_trilha", [])):   # legendas marcadas no tempo da trilha original
-        a0, b0 = mapa_trilha(cfg["audio"]["clipes"], ini), mapa_trilha(cfg["audio"]["clipes"], fim - .01)
+    for nl, (ini, fim, txt, tam, y, *rest) in enumerate(cfg.get("legendas_trilha", [])):   # legendas marcadas no tempo da trilha original (6º item: trilha)
+        arq_l = rest[0] if rest else None
+        a0, b0 = mapa_trilha(cfg["audio"]["clipes"], ini, arq_l), mapa_trilha(cfg["audio"]["clipes"], fim - .01, arq_l)
         if a0 is None or b0 is None:
             sys.exit(f"legenda '{txt}' fora dos trechos da trilha")
         f = p / f"legt{nl}.png"; im = texto_png(txt, tam); im.save(f)

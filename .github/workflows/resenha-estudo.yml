@@ -9,6 +9,9 @@ on:
         default: ""
       fps:
         default: "4"
+      janelas:
+        description: "só quadros finos nestas janelas, ex 17-20,44-48"
+        default: ""
       max_mb:
         default: "80"
       modelo_whisper:
@@ -32,6 +35,7 @@ jobs:
           SO: ${{ inputs.so }}
           FPS: ${{ inputs.fps }}
           MAX_MB: ${{ inputs.max_mb }}
+          JANELAS: ${{ inputs.janelas }}
           MODELO: ${{ inputs.modelo_whisper }}
           PYTHONUNBUFFERED: "1"
         run: |

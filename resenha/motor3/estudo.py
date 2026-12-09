@@ -32,6 +32,22 @@ for i, f in enumerate(arqs):
     wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height,r_frame_rate", "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip()
     (d / "info.txt").write_text(f"{f['name']}\n{wh} dur={dur:.2f}s\n")
     print(f"\n=== {f['name']} {wh} {dur:.1f}s")
+    janelas = os.environ.get("JANELAS", "").strip()
+    if janelas:   # só quadros finos (5/s) nas janelas pedidas, ex.: "17-20,44-48"; sem cortes nem fala
+        cond = "+".join(f"between(t,{a},{b})" for a, b in (j.split("-") for j in janelas.split(",")))
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-vf",
+                        f"select='({cond})*isnan(prev_selected_t)+({cond})*gte(t-prev_selected_t,{1 / float(FPS):.3f})',scale=270:-2,drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Bold.otf:text='%{{pts\\:flt}}':x=6:y=6:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.6",
+                        "-vsync", "vfr", str(d / "q_%04d.jpg")], check=True)
+        fr = sorted(d.glob("q_*.jpg")); cols, lin = 6, 4
+        for k in range(0, len(fr), cols * lin):
+            lote = fr[k:k + cols * lin]; w, h = Image.open(lote[0]).size
+            S = Image.new("RGB", (cols * w, lin * h))
+            for j, q in enumerate(lote):
+                S.paste(Image.open(q), ((j % cols) * w, (j // cols) * h))
+            S.save(d / f"folha_{k // (cols * lin) + 1}.jpg", quality=82)
+        for q in fr:
+            q.unlink()
+        continue
     # cortes de cena
     r = subprocess.run(["ffmpeg", "-i", str(src), "-vf", "select='gt(scene,0.22)',showinfo", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
     cortes = [float(x) for x in re.findall(r"pts_time:([\d.]+)", r)]
