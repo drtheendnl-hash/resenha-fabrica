@@ -1,55 +1,55 @@
-# Analytics Resenha FC — 2026-11-10 a 2026-12-07
+# Analytics Resenha FC — 2026-11-12 a 2026-12-09
 
-Gerado em 2026-12-08T22:25:16+00:00. 81 inscritos, 63 vídeos.
+Gerado em 2026-12-10T01:31:13+00:00. 94 inscritos, 68 vídeos.
 
 ## Resumo do período
 
-- Visualizações: 59557
-- Minutos assistidos: 12345
-- Duração média de visualização (s): 24
-- Percentual médio assistido: 67.22
-- Inscritos ganhos / perdidos: 91 / 17
-- Curtidas / comentários / compartilhamentos: 840 / 51 / 12
+- Visualizações: 58631
+- Minutos assistidos: 12143
+- Duração média de visualização (s): 23
+- Percentual médio assistido: 67.13
+- Inscritos ganhos / perdidos: 91 / 16
+- Curtidas / comentários / compartilhamentos: 831 / 49 / 9
 
 ## Vídeos por visualizações
 
 | Vídeo | Views | % assistido | Duração média (s) | Inscritos ganhos |
 |---|---|---|---|---|
 | SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts | 2097 | 85.19 | 29 | 2 |
-| Fz61bUZ-RR4 | 1650 | 52.839999999999996 | 27 | 3 |
-| 2lAWH35Kgno | 1494 | 72.13 | 36 | 3 |
+| FOI FALTA? Japão 3x2 Brasil e Ancelotti EXPULSO 🟥 #seleção #ancelotti | 1650 | 52.839999999999996 | 27 | 3 |
+| CR7 saiu e Portugal levou 4 😳 As 4 polêmicas da semana #cr7 #neymar | 1494 | 72.13 | 36 | 3 |
 | Palmeiras campeão da Libertadores e a semana não acabou 🏆 #palmeiras # | 1419 | 69.2 | 24 | 2 |
-| Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shor | 1373 | 80.67 | 22 | 1 |
-| Os 5 MAIORES MICOS da semana no futebol 🤡 O #1 é inacreditável #futebo | 1368 | 75.21 | 26 | 4 |
-| Palmeiras APAGOU e o Flamengo pode ser campeão NA CASA DELE 😱 #palmeir | 1362 | 50.41 | 20 | 3 |
+| Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shor | 1371 | 80.55 | 22 | 1 |
+| XdZYJK15GmI | 1368 | 75.21 | 26 | 4 |
+| l7s_3qMiucw | 1362 | 50.41 | 20 | 3 |
 | A SEMANA MAIS LOUCA DO PALMEIRAS: Flamengo hoje e final da Libertadore | 1357 | 86.93 | 34 | 5 |
-| Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts | 1335 | 73.11 | 21 | 1 |
-| Goleiro pode adiantar no pênalti? 🧤👣 #pênalti #var #arbitragem | 1326 | 68.76 | 19 | 3 |
+| Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts | 1338 | 73.11 | 21 | 1 |
+| Goleiro pode adiantar no pênalti? 🧤👣 #pênalti #var #arbitragem | 1328 | 68.76 | 19 | 3 |
+| Tirou a camisa no gol? AMARELO 🟨👕 #regras #arbitragem | 1245 | 72.66 | 21 | 1 |
 | A camisa 10 do Pelé foi POR ACASO 🤯⚽ #pelé #curiosidades | 1241 | 62.36999999999999 | 18 | 2 |
-| Tirou a camisa no gol? AMARELO 🟨👕 #regras #arbitragem | 1240 | 72.79 | 21 | 1 |
-| Bateu na mão é pênalti? NÃO necessariamente ✋⚽ #arbitragem #var | 1230 | 60.709999999999994 | 21 | 1 |
 | 5 times em 3 pontos: a briga contra o Z4 🔥 #corinthians #grêmio #brasi | 1230 | 72.85 | 20 | 1 |
 | O que o torcedor diz x o que ele quer dizer 😂 #futebol #resenha | 1212 | 70.52 | 24 | 1 |
+| Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts | 1193 | 51.95000000000001 | 15 | 4 |
 | Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileir | 1187 | 45.41 | 25 | 1 |
-| Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts | 1176 | 50.93 | 15 | 4 |
-| Vini fez 3 em 21 MINUTOS 🔥 Brasil 7x0 Singapura #vinijr #seleção | 1151 | 62.83 | 21 | 0 |
+| Palmeiras PENTA da Copa do Brasil: 2 x 1 no Grêmio 🏆 #copadobrasil #sh | 1162 | 67.87 | 19 | 1 |
+| auVfCpWJ7cA | 1151 | 62.83 | 21 | 0 |
 | PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #short | 1137 | 58.81000000000001 | 21 | 3 |
-| INTER NO Z4! A rodada que mexeu no rebaixamento 😱 #shorts | 1129 | 73.9 | 29 | 1 |
+| Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts | 1131 | 58.96 | 18 | 0 |
+| INTER NO Z4! A rodada que mexeu no rebaixamento 😱 #shorts | 1130 | 73.94 | 29 | 1 |
 | POV: você fazendo conta do rebaixamento 🧮😰 #futebol #resenha #brasilei | 1118 | 61.44 | 17 | 1 |
-| Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts | 1111 | 59.209999999999994 | 18 | 0 |
 | Por que a vitória vale 3 pontos? 🤔⚽ #curiosidades #futebol | 1110 | 67.42 | 22 | 3 |
-| Palmeiras PENTA da Copa do Brasil: 2 x 1 no Grêmio 🏆 #copadobrasil #sh | 1096 | 67.89 | 19 | 1 |
-| Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts | 1093 | 66.07 | 18 | 0 |
+| Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shor | 1108 | 70 | 20 | 2 |
+| Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts | 1094 | 66.07 | 18 | 0 |
 
 ## Origem do tráfego
 
-- SHORTS: 56247 views
-- YT_SEARCH: 2850 views
-- YT_CHANNEL: 167 views
-- SUBSCRIBER: 99 views
-- YT_OTHER_PAGE: 91 views
+- SHORTS: 55290 views
+- YT_SEARCH: 2896 views
+- YT_CHANNEL: 161 views
+- SUBSCRIBER: 101 views
+- YT_OTHER_PAGE: 83 views
 - RELATED_VIDEO: 57 views
 - NO_LINK_OTHER: 19 views
-- EXT_URL: 16 views
+- EXT_URL: 13 views
 - NOTIFICATION: 9 views
 - SOUND_PAGE: 2 views
