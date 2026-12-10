@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc069. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.azul,K.am,K.ver,K.am];
+const TRANS=['flash','faixa','glitch','faixa'];
+const LEG=[["O Real Madrid meteu quatro no Arsenal, em Londres, e o Vini Júnior não jogou nem um minuto.", "minuto"], ["Mbappé fez dois, Diomandé e Bellingham completaram. Quatro a dois, com todos os gols no primeiro tempo.", "quatro"], ["Com isso, o Real tem seis vitórias em seis jogos na Champions. Dezoito pontos, cem por cento.", "cento"], ["E sem o Vini é melhor? Mourinho disse que não acredita nisso, pediu desculpas a quem ficou no banco e garantiu o brasileiro no domingo.", "domingo"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function troca(a,b,u,t,tom,m,fa=.5,fb=.5,alt=null){
+  const q=cl((u-m+.05)/.1);if(q<1||!FT[b])quadro(a,u,t,tom,fa,alt);if(q>0&&FT[b]){X.save();if(q<1){X.globalAlpha=q;}quadro(b,u,t,tom,fb,alt);X.restore();}}
+function c0(t,l,u){troca('lance','vini',u,t,'rgba(47,107,255,.3)',.55,.4,.5,'rma');selo(1,'CHAMPIONS LEAGUE',K.azul,170);
+texto('4 NO ARSENAL',350,1,128,K.am,0);
+if(u>.55){texto('SEM VINI JR',490,p(u,.58,.7),120,K.giz,12);texto('NEM UM MINUTO',1320,p(u,.68,.8),96,K.am,12);}rodape();}
+function c1(t,l,u){quadro('trio',u,t,'rgba(47,107,255,.3)',.5,'rma');selo(1,'1º TEMPO',K.ver,170);
+escudo('ars',200,400,170,p(u,.05,.2),true);texto('2 x 4',400,p(u,.45,.6),150,K.am,14);escudo('rma',880,400,170,p(u,.1,.25),true);
+texto('6 GOLS ANTES DO INTERVALO',1320,p(u,.65,.8),62,K.giz,10);rodape();}
+function c2(t,l,u){quadro('dupla',u,t,'rgba(0,150,70,.3)',.5,'rma');selo(1,'NA CHAMPIONS',K.azul,170);
+texto('6 JOGOS',340,p(u,.1,.25),130,K.am,14);texto('6 VITÓRIAS',480,p(u,.2,.35),130,K.am,14);
+texto('18 PONTOS · 100%',1320,p(u,.6,.75),90,K.giz,12);rodape();}
+function c3(t,l,u){quadro('mou',u,t,'rgba(255,65,51,.3)',.5,'rma',.15);selo(1,'MOURINHO',K.ver,170);
+texto('MELHOR SEM VINI?',390,p(u,.02,.15),100,K.am,12);
+if(u<.62){texto('“NÃO ACREDITO”',1320,p(u,.25,.4),100,K.giz,12);}else{texto('VINI JOGA DOMINGO',1320,p(u,.64,.76),88,K.am,12);}rodape();}
+const CENAS=[c0,c1,c2,c3];
+iniciarPecas(["rma", "ars", "lance", "vini", "trio", "dupla", "mou"]);
+</script></body></html>

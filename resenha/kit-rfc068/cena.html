@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc068. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.ver];
+const TRANS=['flash','faixa','glitch','faixa'];
+const LEG=[["O campeão brasileiro está sem técnico, e acabou de levar um não.", "não"], ["André Jardine não fechou. O Flamengo ofereceu um ano de contrato, o Orlando City ofereceu três, e ele está a caminho dos Estados Unidos.", "três"], ["O clube também sondou Rafael Guanaes, mas ele está encaminhado com o São Paulo.", "Guanaes"], ["Agora aparecem Rogério Ceni e o português Rui Borges, ex-Sporting. Por enquanto, nada fechado.", "nada"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function troca(a,b,u,t,tom,m,fa=.5,fb=.5,alt=null){
+  const q=cl((u-m+.05)/.1);if(q<1||!FT[b])quadro(a,u,t,tom,fa,alt);if(q>0&&FT[b]){X.save();if(q<1){X.globalAlpha=q;}quadro(b,u,t,tom,fb,alt);X.restore();}}
+function c0(t,l,u){quadro('taca',u,t,'rgba(255,65,51,.35)',.5,'fla');selo(1,'MERCADO DA BOLA',K.ver,170);
+texto('CAMPEÃO',330,1,150,K.am,0);texto('SEM TÉCNICO',470,1,128,K.giz,0);
+texto('E LEVOU UM NÃO',1320,p(u,.45,.65),96,K.am,12);rodape();}
+function c1(t,l,u){quadro('jardine',u,t,'rgba(255,65,51,.35)',.45,'fla',.15);selo(1,'NÃO FECHOU',K.ver,170);
+texto('ANDRÉ JARDINE',390,p(u,.02,.15),110,K.am,12);
+texto('FLAMENGO: 1 ANO',500,p(u,.28,.4),80,K.giz,10);
+texto('ORLANDO: 3 ANOS',1320,p(u,.5,.62),90,K.am,12);rodape();}
+function c2(t,l,u){quadro('guanaes',u,t,'rgba(47,107,255,.3)',.5,'sao',.2);selo(1,'OUTRO NOME',K.azul,170);
+texto('GUANAES',390,p(u,.02,.2),150,K.am,14);
+texto('ENCAMINHADO COM',1300,p(u,.4,.6),84,K.giz,10);escudo('sao',W/2,1170,150,p(u,.55,.75),true);rodape();}
+function c3(t,l,u){troca('mesa','borges',u,t,'rgba(255,65,51,.3)',.45,.55,.3,'fla');selo(1,'E AGORA?',K.am,170);
+if(u<.45){texto('QUEM VEM?',390,p(u,.02,.15),140,K.am,14);}else{texto('RUI BORGES',390,p(u,.48,.6),130,K.am,14);}
+texto('NADA FECHADO',1320,p(u,.7,.85),100,K.giz,12);rodape();}
+const CENAS=[c0,c1,c2,c3];
+iniciarPecas(["fla", "sao", "taca", "jardine", "guanaes", "borges", "mesa"]);
+</script></body></html>
