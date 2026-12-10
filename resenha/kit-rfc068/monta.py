@@ -4,7 +4,7 @@ Fontes (09 e 10/12/2026; duas ou mais concordam):
   - Flamengo campeão brasileiro de 2026: CBF, Flashscore (21/11), Diário do Rio.
   - Jardine não fechou; Flamengo ofereceu 1 ano, Orlando City 3: TV Sim, VAVEL, Super Rádio Tupi, Goal. (Orlando ainda sem anúncio oficial: 'a caminho'.)
   - Flamengo sondou Guanaes, que está encaminhado com o São Paulo: Super Rádio Tupi, NETFLA/Itatiaia; São Paulo: CNN, VAVEL, DGABC.
-  - Leonardo Jardim saiu: Super Rádio Tupi, VAVEL. Nomes: Rogério Ceni (VAVEL, Lance!, Sim Notícias; Ceni disse não ter sido procurado) e Rui Borges (Lance!, Terra, Tupi: oferecido, sem negociação).
+  - Leonardo Jardim saiu: Super Rádio Tupi, VAVEL. Nomes: Rogério Ceni (VAVEL, Lance!, Sim Notícias; Ceni negou contato: Placar e O Tempo 29/11, TV Sim 09/12) e Rui Borges (Lance!, Terra, Tupi: oferecido, sem negociação).
 """
 import json, pathlib, sys
 
@@ -18,7 +18,7 @@ CFG = json.loads(r'''{
   "O campeão brasileiro está sem técnico, e acabou de levar um não.",
   "André Jardine não fechou. O Flamengo ofereceu um ano de contrato, o Orlando City ofereceu três, e ele está a caminho dos Estados Unidos.",
   "O clube também sondou Rafael Guanaes, mas ele está encaminhado com o São Paulo.",
-  "Agora aparecem Rogério Ceni e o português Rui Borges, ex-Sporting. Por enquanto, nada fechado."
+  "Rogério Ceni, que já negou contato, e o português Rui Borges, ex-Sporting, são citados. Por enquanto, nada fechado."
  ],
  "escudos": [
   "fla",
@@ -26,6 +26,7 @@ CFG = json.loads(r'''{
  ],
  "quando": "2026-12-10T11:30:00-03:00",
  "retratos": {
+  "ceni": {"materia": ["https://placar.com.br/brasileirao/rogerio-ceni-nega-contato-com-flamengo-e-foca-no-bahia/"], "exigir": ["ceni"]},
   "taca": {
    "materia": [
     "https://www.flashscore.com.br/noticias/bicampeao-flamengo-empata-com-palmeiras-e-conquista-brasileirao/nXCSMb9e/",
@@ -79,7 +80,7 @@ CFG = json.loads(r'''{
  },
  "publicar": {
   "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo",
-  "descricao": "O Flamengo, campeão brasileiro de 2026, segue sem técnico para 2027. André Jardine não chegou a um acordo (o clube ofereceu um ano; o Orlando City, três). Rafael Guanaes está encaminhado com o São Paulo, e nomes como Rogério Ceni e Rui Borges aparecem, sem acerto até a gravação (10/12).\n\nQuem você quer no comando do Flamengo? Comenta 👇\n\nFontes: TV Sim Brasil, VAVEL, Super Rádio Tupi, Goal, Lance!, Terra, NETFLA, Flashscore e CBF (21/11 a 10/12/2026).\nFotos: Flashscore, Bolavip, CNN Brasil e Super Rádio Tupi (uso editorial).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
+  "descricao": "O Flamengo, campeão brasileiro de 2026, segue sem técnico para 2027. André Jardine não chegou a um acordo (o clube ofereceu um ano; o Orlando City, três). Rafael Guanaes está encaminhado com o São Paulo, e nomes como Rogério Ceni e Rui Borges aparecem, sem acerto até a gravação (10/12).\n\nQuem você quer no comando do Flamengo? Comenta 👇\n\nFontes: TV Sim Brasil, VAVEL, Super Rádio Tupi, Goal, Lance!, Terra, NETFLA, Placar, Flashscore e CBF (21/11 a 10/12/2026).\nFotos: Flashscore, Bolavip, CNN Brasil, Placar e Super Rádio Tupi (uso editorial).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
   "tags": [
    "flamengo",
    "andré jardine",

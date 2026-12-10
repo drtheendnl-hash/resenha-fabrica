@@ -11,7 +11,7 @@ const VIDSEG=[];
 const FOTOS=[];
 const ACENTO=[K.ver,K.am,K.azul,K.ver];
 const TRANS=['flash','faixa','glitch','faixa'];
-const LEG=[["O campeão brasileiro está sem técnico, e acabou de levar um não.", "não"], ["André Jardine não fechou. O Flamengo ofereceu um ano de contrato, o Orlando City ofereceu três, e ele está a caminho dos Estados Unidos.", "três"], ["O clube também sondou Rafael Guanaes, mas ele está encaminhado com o São Paulo.", "Guanaes"], ["Agora aparecem Rogério Ceni e o português Rui Borges, ex-Sporting. Por enquanto, nada fechado.", "nada"]];
+const LEG=[["O campeão brasileiro está sem técnico, e acabou de levar um não.", "não"], ["André Jardine não fechou. O Flamengo ofereceu um ano de contrato, o Orlando City ofereceu três, e ele está a caminho dos Estados Unidos.", "três"], ["O clube também sondou Rafael Guanaes, mas ele está encaminhado com o São Paulo.", "Guanaes"], ["Rogério Ceni, que já negou contato, e o português Rui Borges, ex-Sporting, são citados. Por enquanto, nada fechado.", "nada"]];
 // foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
 function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
   fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
@@ -21,7 +21,7 @@ function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
   X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
 function troca(a,b,u,t,tom,m,fa=.5,fb=.5,alt=null){
   const q=cl((u-m+.05)/.1);if(q<1||!FT[b])quadro(a,u,t,tom,fa,alt);if(q>0&&FT[b]){X.save();if(q<1){X.globalAlpha=q;}quadro(b,u,t,tom,fb,alt);X.restore();}}
-function c0(t,l,u){quadro('taca',u,t,'rgba(255,65,51,.35)',.5,'fla');selo(1,'MERCADO DA BOLA',K.ver,170);
+function c0(t,l,u){troca('taca','mesa',u,t,'rgba(255,65,51,.35)',.55,.5,.55,'fla');selo(1,'MERCADO DA BOLA',K.ver,170);
 texto('CAMPEÃO',330,1,150,K.am,0);texto('SEM TÉCNICO',470,1,128,K.giz,0);
 texto('E LEVOU UM NÃO',1320,p(u,.45,.65),96,K.am,12);rodape();}
 function c1(t,l,u){quadro('jardine',u,t,'rgba(255,65,51,.35)',.45,'fla',.15);selo(1,'NÃO FECHOU',K.ver,170);
@@ -31,9 +31,9 @@ texto('ORLANDO: 3 ANOS',1320,p(u,.5,.62),90,K.am,12);rodape();}
 function c2(t,l,u){quadro('guanaes',u,t,'rgba(47,107,255,.3)',.5,'sao',.2);selo(1,'OUTRO NOME',K.azul,170);
 texto('GUANAES',390,p(u,.02,.2),150,K.am,14);
 texto('ENCAMINHADO COM',1300,p(u,.4,.6),84,K.giz,10);escudo('sao',W/2,1170,150,p(u,.55,.75),true);rodape();}
-function c3(t,l,u){troca('mesa','borges',u,t,'rgba(255,65,51,.3)',.45,.55,.3,'fla');selo(1,'E AGORA?',K.am,170);
-if(u<.45){texto('QUEM VEM?',390,p(u,.02,.15),140,K.am,14);}else{texto('RUI BORGES',390,p(u,.48,.6),130,K.am,14);}
+function c3(t,l,u){troca('ceni','borges',u,t,'rgba(255,65,51,.3)',.42,.4,.3,'fla');selo(1,'E AGORA?',K.am,170);
+if(u<.42){texto('ROGÉRIO CENI',390,p(u,.02,.15),115,K.am,14);texto('NEGOU CONTATO',500,p(u,.12,.25),70,K.giz,10);}else{texto('RUI BORGES',390,p(u,.44,.55),130,K.am,14);}
 texto('NADA FECHADO',1320,p(u,.7,.85),100,K.giz,12);rodape();}
 const CENAS=[c0,c1,c2,c3];
-iniciarPecas(["fla", "sao", "taca", "jardine", "guanaes", "borges", "mesa"]);
+iniciarPecas(["fla", "sao", "taca", "jardine", "guanaes", "borges", "mesa", "ceni"]);
 </script></body></html>
