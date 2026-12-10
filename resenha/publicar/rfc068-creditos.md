@@ -1,0 +1,10 @@
+# Créditos do rfc068
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto ceni: imagem da matéria de placar.com.br (https://placar.com.br/brasileirao/rogerio-ceni-nega-contato-com-flamengo-e-foca-no-bahia/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: rogério ceni nega contato com flamengo e foca no bahia rogério ceni nega contato com flamengo e foca no bahia
+- Foto taca: imagem da matéria de flashscore.com.br (https://www.flashscore.com.br/noticias/bicampeao-flamengo-empata-com-palmeiras-e-conquista-brasileirao/nXCSMb9e/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: bicampeão! flamengo empata com palmeiras e conquista brasileirão | flashscore.com.br lino fez o gol do título 
+- Foto jardine: imagem da matéria de br.bolavip.com (https://br.bolavip.com/flamengo/postura-do-flamengo-afasta-jardine-de-acordo-e-aproxima-tecnico-do-orlando-city); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: postura do flamengo afasta jardine e abre caminho para o orlando city andré jardine atuando como treinador do 
+- Foto guanaes: imagem da matéria de cnnbrasil.com.br (https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-para-ter-rafael-guanaes-como-tecnico-em-2027/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: são paulo avança para ter rafael guanaes como técnico em 2027 | cnn brasil
+- Foto borges: imagem da matéria de flashscore.pt (https://www.flashscore.pt/noticias/futebol-serie-a-rui-borges-apontado-ao-comando-tecnico-do-flamengo/tGeL1YD4/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: flamengo equaciona ex-técnico do sporting como plano b, mas é caro | flashscore.pt rui borges deixou comando t
+- Foto mesa: imagem da matéria de tupi.fm (https://www.tupi.fm/esportes/flamengo/flamengo-perde-jardine-guanaes-sem-tecnico-2027/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: flamengo perde jardine e segue sem técnico para 2027 flamengo perde jardine e segue sem técnico para 2027 - su
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
