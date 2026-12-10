@@ -1,0 +1,9 @@
+# Créditos do rfc069
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto lance: imagem da matéria de lbc.co.uk (https://www.lbc.co.uk/article/arsenal-real-madrid-champions-league-5HjdpFR_2/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: mbappe stars as real madrid stun arsenal with 4-2 champions league win at the emirates | lbc
+- Foto vini: imagem da matéria de thenationalnews.com (https://www.thenationalnews.com/sport/football/2026/12/09/arsenal-v-real-madrid-struggles-go-on-for-vinicius-junior-as-gunners-search-for-cutting-edge-up-front/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: arsenal v real madrid: struggles go on for vinicius junior as gunners search for cutting edge up front | the n
+- Foto trio: imagem da matéria de record.com.mx (https://www.record.com.mx/historia/champions-league-2026-27-resultados-mas-destacados-de-hoy-miercoles-9-diciembre-2026-2026120922254732340); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: champions league 2026-27: resultados más destacados de hoy miércoles 9 diciembre 2026 champions league 2026-27
+- Foto dupla: imagem da matéria de terra.com.br (https://www.terra.com.br/esportes/futebol/internacional/real-madrid-vence-arsenal-e-mantem-100-na-champions,1e61b5f7036394edbc0550ef0b0df4f82osjxuv5.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: real madrid vence arsenal e mantém 100% na champions
+- Foto mou: imagem da matéria de realmadrid.com (https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/mourinho-arsenal-real-madrid-09-12-2026); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: mourinho: “los jugadores han hecho un partido extraordinario”
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
