@@ -2,6 +2,7 @@
 """Short rfc071 — Prévia de véspera: Palmeiras x Mamelodi Sundowns (11/12/2026).
 Fontes (09 a 11/12/2026; duas ou mais concordam):
   - 12/12, 14h de Brasília, Doha; vencedor pega o PSG na final em 16/12 (quarta): Itatiaia, Terra, CNN Brasil, GP1, GCMais.
+  - Palmeiras 2 x 1 Toluca (09/12): Placar, DGABC, Nosso Palestra.
   - Apelido 'The Brazilians', uniforme amarelo e azul: Terra, CNN Brasil, Portal do Palestra, Bolavip, 365Scores.
   - Campeão da Liga dos Campeões da África 2025/26: Terra, CNN, Bolavip, 365Scores.
   - 0 x 0 com o Fluminense no Mundial de Clubes 2025: Portal do Palestra e Bolavip.
@@ -20,6 +21,7 @@ CFG = json.loads(r'''{
   "É o apelido do Mamelodi Sundowns, o campeão africano, que joga de amarelo e azul.",
   "No Mundial do ano passado, eles seguraram o Fluminense no zero a zero.",
   "E o ataque tem um brasileiro de verdade: Arthur Sales, ex-Vasco e Bahia.",
+  "Já o Verdão chega depois de bater o Toluca por dois a um.",
   "É duas da tarde, em Doha. Quem vencer pega o PSG na final de quarta."
  ],
  "escudos": [
@@ -88,7 +90,7 @@ CFG = json.loads(r'''{
  },
  "publicar": {
   "titulo": "Palmeiras pega os \"BRASILEIROS\" da África amanhã 😳 #palmeiras",
-  "descricao": "Copa Intercontinental: Palmeiras x Mamelodi Sundowns, sábado (12/12), às 14h de Brasília, em Doha. O Sundowns, apelidado de The Brazilians, é o campeão africano de 2025/26, empatou em 0 a 0 com o Fluminense no Mundial de Clubes de 2025 e tem o atacante brasileiro Arthur Sales (ex-Vasco e Bahia). O vencedor pega o PSG na final, quarta (16/12).\n\nO Palmeiras passa? Comenta o placar 👇\n\nFontes: Terra, CNN Brasil, Itatiaia, GP1, GCMais, Bolavip, Portal do Palestra, 365Scores e FutVasco (09 a 11/12/2026).\nFotos das matérias citadas: Terra, Bolavip (Getty Images), 365Scores, Itatiaia e Placar (uso editorial; imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
+  "descricao": "Copa Intercontinental: Palmeiras x Mamelodi Sundowns, sábado (12/12), às 14h de Brasília, em Doha. O Sundowns, apelidado de The Brazilians, é o campeão africano de 2025/26, empatou em 0 a 0 com o Fluminense no Mundial de Clubes de 2025 e tem o atacante brasileiro Arthur Sales (ex-Vasco e Bahia). O Palmeiras chega depois do 2 a 1 no Toluca. O vencedor pega o PSG na final, quarta (16/12).\n\nO Palmeiras passa? Comenta o placar 👇\n\nFontes: Terra, CNN Brasil, Itatiaia, GP1, GCMais, Bolavip, Portal do Palestra, 365Scores e FutVasco (09 a 11/12/2026).\nFotos das matérias citadas: Terra, Bolavip (Getty Images), 365Scores, Itatiaia e Placar (uso editorial; imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
   "tags": [
    "palmeiras",
    "mamelodi sundowns",
@@ -167,6 +169,18 @@ CFG = json.loads(r'''{
    4,
    0.7,
    "ding",
+   0.55
+  ],
+  [
+   5,
+   0.06,
+   "pop",
+   0.45
+  ],
+  [
+   5,
+   0.7,
+   "impacto",
    0.55
   ]
  ]

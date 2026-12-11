@@ -4,14 +4,14 @@
 <script src="../base.js"></script><script src="../pecas.js"></script>
 <script>
 // rfc071. Fontes no monta.py.
-const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
-const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0, 31.2]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7], [26.25, 30.9]]/*FIMVZ*/;
 const IMP=/*IMP*/[]/*FIMIMP*/;
 const VIDSEG=[];
 const FOTOS=[];
-const ACENTO=[K.am,K.azul,K.ver,K.am,K.azul];
-const TRANS=["flash", "faixa", "glitch", "faixa", "flash"];
-const LEG=[["Amanhã o Palmeiras enfrenta os Brasileiros. Da África do Sul!", "Brasileiros"], ["É o apelido do Mamelodi Sundowns, o campeão africano, que joga de amarelo e azul.", "campeão"], ["No Mundial do ano passado, eles seguraram o Fluminense no zero a zero.", "Fluminense"], ["E o ataque tem um brasileiro de verdade: Arthur Sales, ex-Vasco e Bahia.", "Arthur"], ["É duas da tarde, em Doha. Quem vencer pega o PSG na final de quarta.", "PSG"]];
+const ACENTO=[K.am,K.azul,K.ver,K.am,K.azul,K.am];
+const TRANS=["flash", "faixa", "glitch", "faixa", "flash", "faixa"];
+const LEG=[["Amanhã o Palmeiras enfrenta os Brasileiros. Da África do Sul!", "Brasileiros"], ["É o apelido do Mamelodi Sundowns, o campeão africano, que joga de amarelo e azul.", "campeão"], ["No Mundial do ano passado, eles seguraram o Fluminense no zero a zero.", "Fluminense"], ["E o ataque tem um brasileiro de verdade: Arthur Sales, ex-Vasco e Bahia.", "Arthur"], ["Já o Verdão chega depois de bater o Toluca por dois a um.", "Toluca"], ["É duas da tarde, em Doha. Quem vencer pega o PSG na final de quarta.", "PSG"]];
 // foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
 function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
   fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
@@ -33,10 +33,12 @@ escudo('flu',W/2,1350,150,p(u,.3,.48),true);texto('SEGURARAM O FLU',1480,p(u,.45
 function c3(t,l,u){quadro('sales',u,t,'rgba(0,150,70,.35)',.3,'mam',.2);selo(1,'TEM BRASILEIRO',K.azul,170);
 texto('ARTHUR SALES',420,p(u,.4,.56),118,K.am,14);
 texto('EX-VASCO E BAHIA',1340,p(u,.65,.8),88,K.giz,12);rodape();}
-function c4(t,l,u){troca('treino','verdao',u,t,'rgba(0,150,70,.35)',.45,.5,.5,'pal');selo(1,'SÁBADO · 12/12',K.ver,170);
+function c4(t,l,u){quadro('verdao',u,t,'rgba(0,150,70,.35)',.5,'pal',.3);selo(1,'O VERDÃO',K.azul,170);
+texto('2 x 1',420,p(u,.45,.6),180,K.am,18);escudo('pal',W/2,1370,170,p(u,.1,.28),true);texto('NO TOLUCA',1520,p(u,.6,.75),80,K.giz,10);rodape();}
+function c5(t,l,u){quadro('treino',u,t,'rgba(0,150,70,.35)',.5,'pal',.4);selo(1,'SÁBADO · 12/12',K.ver,170);
 if(u<.45){texto('14H',390,p(u,.02,.15),210,K.am,18);texto('BRASÍLIA · EM DOHA',1340,p(u,.15,.3),76,K.giz,10);}
 else{texto('FINAL NA QUARTA',390,p(u,.47,.6),96,K.am,12);escudo('psg',W/2,1370,190,p(u,.55,.72),true);texto('CONTRA O PSG',1520,p(u,.62,.78),80,K.giz,10);}rodape();}
 
-const CENAS=[c0,c1,c2,c3,c4];
+const CENAS=[c0,c1,c2,c3,c4,c5];
 iniciarPecas(["pal", "flu", "mam", "psg", "time", "africa", "tecnico", "sales", "treino", "verdao"]);
 </script></body></html>
