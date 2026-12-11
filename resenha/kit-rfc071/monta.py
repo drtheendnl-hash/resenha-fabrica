@@ -22,7 +22,7 @@ CFG = json.loads(r'''{
   "No Mundial do ano passado, eles seguraram o Fluminense no zero a zero.",
   "E o ataque tem um brasileiro de verdade: Arthur Sales, ex-Vasco e Bahia.",
   "Já o Verdão chega depois de bater o Toluca por dois a um.",
-  "É duas da tarde, em Doha. Quem vencer pega o PSG na final de quarta."
+  "O jogo é às duas da tarde, em Doha. Quem vencer pega o PSG na final de quarta."
  ],
  "escudos": [
   "pal",

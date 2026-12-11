@@ -22,7 +22,7 @@ function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
 function troca(a,b,u,t,tom,m,fa=.5,fb=.5,alt=null){
   const q=cl((u-m+.05)/.1);if(q<1||!FT[b])quadro(a,u,t,tom,fa,alt);if(q>0&&FT[b]){X.save();if(q<1){X.globalAlpha=q;}quadro(b,u,t,tom,fb,alt);X.restore();}}
 function c0(t,l,u){quadro('grupo',u,t,'rgba(255,65,51,.35)',.45,'cor',.5);selo(1,'ATENÇÃO, FIEL',K.ver,170);
-texto('REBAIXADO?',390,1,150,K.am,0);escudo('cor',W/2,520,150,1,true);
+texto('REBAIXADO?',390,1,150,K.am,0);escudo('cor',W/2,520,120,1,true);
 texto('FORA DE CAMPO',1340,p(u,.4,.6),104,K.giz,12);rodape();}
 function c1(t,l,u){quadro('campo',u,t,'rgba(255,65,51,.35)',.3,'cor',.5);selo(1,'BRASILEIRÃO 2026',K.azul,170);
 texto('12º · 47 PONTOS',420,p(u,.05,.2),104,K.giz,12);
@@ -38,7 +38,7 @@ texto('R$ 65 MILHÕES',420,p(u,.3,.48),112,K.am,14);
 texto('ADIANTAMENTO ACERTADO',1340,p(u,.55,.72),64,K.giz,10);rodape();}
 function c5(t,l,u){quadro('andre',u,t,'rgba(255,65,51,.35)',.5,'cor',.15);selo(1,'E TEM MAIS',K.ver,170);
 texto('ANDRÉ',420,p(u,.15,.3),170,K.am,16);
-texto('LIMINAR PRA SAIR',1330,p(u,.45,.62),92,K.giz,12);texto('DECISÃO PROVISÓRIA',1430,p(u,.6,.75),48,'rgba(242,241,234,.85)',8);rodape();}
+texto('LIMINAR PRA SAIR',1330,p(u,.45,.62),92,K.giz,12);texto('DECISÃO PROVISÓRIA',525,p(u,.6,.75),52,'rgba(242,241,234,.9)',8);rodape();}
 
 const CENAS=[c0,c1,c2,c3,c4,c5];
 iniciarPecas(["cor", "bot", "grupo", "campo", "botafogo", "sede", "diretoria", "andre"]);
