@@ -12,7 +12,9 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 06/12 (dom) | ~18h | Resultado da final | Campeão da Copa do Brasil | rfc057 (vigia; Palmeiras 2 x 1 Grêmio, publicado 06/12 ~19h50) |
 | 09/12 (qua) | 14h | Copa Intercontinental: Palmeiras x Toluca, Doha | Estreia do campeão da Libertadores | rfc043 (agenda); rfc056 (caminho até o PSG); rfc061 (prévia de véspera, agendada 08/12 20h45). Resultado 2 x 1: rfc066 e rfc067 (meme) |
 | 10/12 (qui) | — | Flamengo sem técnico para 2027 / Real 4 x 2 Arsenal sem Vini | Notícia do dia | rfc068 (11h30), rfc069 (19h30) |
-| 12/12 (sáb) | 14h | Copa Intercontinental: Palmeiras x Mamelodi Sundowns (vencedor pega o PSG) | Evento com prazo: prévia curta na véspera (11/12, 20h30–21h30) | |
+| 12/12 (sáb) | 14h | Copa Intercontinental: Palmeiras x Mamelodi Sundowns (vencedor pega o PSG) | Evento com prazo: prévia curta na véspera (11/12, 20h30–21h30) | rfc071 (prévia, agendada 11/12 20h45) |
+| 11/12 (sex) | — | Corinthians pode perder 6 pontos e cair fora de campo (prazo 31/12) | Pagamento até 31/12 pode virar vídeo se houver fato novo | rfc070 (11h30) |
+| 16/12 (qua) | 13h (conferir) | Final da Copa Intercontinental: PSG x vencedor de Palmeiras/Sundowns, Al Rayyan | Título mundial: prévia na véspera se o Palmeiras passar | |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
 Além disso, o vigia olha todo dia: Champions, Libertadores, Premier League, LaLiga, brasileiros na Europa e polêmicas de arbitragem.
