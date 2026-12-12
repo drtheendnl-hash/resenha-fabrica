@@ -31,7 +31,6 @@ CFG = {
   "penalti": {"materia": ["https://tmc.com.br/esporte/palmeiras-sucumbe-a-goleiro-do-mamelodi-e-e-eliminado-do-mundial/"], "exigir": ["eliminado"]},
   "jogo":    {"materia": ["https://sbtnews.sbt.com.br/noticia/esportes/palmeiras-eliminado-mamelodi-sundowns-penaltis"], "exigir": ["palmeiras"]},
   "sosa":    {"materia": ["https://www.lance.com.br/palmeiras/palmeiras-x-mamelodi-siga-ao-vivo-ao-duelo-pela-copa-intercontinental.html"], "exigir": ["sosa", "palmeiras"]},
-  "chance":  {"materia": ["https://www.lance.com.br/fora-de-campo/gol-perdido-em-palmeiras-x-mamelodi-no-intercontinental-repercute-piada.html"], "exigir": ["palmeiras"]},
   "final":   {"materia": ["https://www.365scores.com/pt-br/news/magazine/palmeiras-perde-penaltis-mamelodi-intercontinental/", "https://jovempan.com.br/esportes/futebol/palmeiras/palmeiras-desperdica-chances-cai-nos-penaltis-e-adia-mais-uma-vez-o-sonho-do-mundial/"], "exigir": ["palmeiras"]},
   "queda":   {"materia": ["https://tribunadejundiai.com.br/mais/esportes/palmeiras-perde-chances-e-cai-nos-penaltis-para-o-mamelodi-no-intercontinental/"], "exigir": ["palmeiras"]},
  },
