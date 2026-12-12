@@ -21,10 +21,10 @@ function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
   X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
 function troca(a,b,u,t,tom,m,fa=.5,fb=.5,alt=null){
   const q=cl((u-m+.05)/.1);if(q<1||!FT[b])quadro(a,u,t,tom,fa,alt);if(q>0&&FT[b]){X.save();if(q<1){X.globalAlpha=q;}quadro(b,u,t,tom,fb,alt);X.restore();}}
-function c0(t,l,u){troca('jogo','poster',u,t,'rgba(255,65,51,.35)',.55,.5,.5,'fla');selo(1,'NOVO TÉCNICO',K.ver,170);
+function c0(t,l,u){troca('jogo','poster',u,t,'rgba(255,65,51,.35)',.55,.5,.5,'fla',.12);selo(1,'NOVO TÉCNICO',K.ver,170);
 if(u<.55){texto('ELIMINADO…',390,1,130,K.giz,14);texto('LIBERTADORES 2026',1340,p(u,.1,.25),80,K.am,10);}
 else{texto('CONTRATADO!',390,p(u,.55,.68),140,K.am,16);texto('PELO FLAMENGO',1340,p(u,.62,.76),100,K.giz,12);}
-escudo('fla',W/2,505,120,1,true);rodape();}
+rodape();}
 function c1(t,l,u){quadro('papa',u,t,'rgba(255,65,51,.35)',.5,'fla',.2);selo(1,'O ESCOLHIDO',K.ver,170);
 texto('JOAQUÍN PAPA',400,p(u,.1,.25),118,K.am,14);
 texto('URUGUAIO · 40 ANOS',1340,p(u,.3,.45),84,K.giz,10);texto('ATÉ 2028',525,p(u,.6,.75),90,K.giz,10);rodape();}

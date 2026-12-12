@@ -22,21 +22,21 @@ function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
 function troca(a,b,u,t,tom,m,fa=.5,fb=.5,alt=null){
   const q=cl((u-m+.05)/.1);if(q<1||!FT[b])quadro(a,u,t,tom,fa,alt);if(q>0&&FT[b]){X.save();if(q<1){X.globalAlpha=q;}quadro(b,u,t,tom,fb,alt);X.restore();}}
 function c0(t,l,u){quadro('olhar',u,t,'rgba(255,65,51,.35)',.5,'flu',.3);selo(1,'MERCADO DA BOLA',K.ver,170);
-texto('GANSO FORA',390,1,140,K.am,16);escudo('flu',W/2,505,120,1,true);
+texto('GANSO FORA',390,1,140,K.am,16);escudo('flu',W/2,530,90,1,true);
 texto('APÓS 8 TEMPORADAS',1340,p(u,.45,.62),84,K.giz,10);rodape();}
 function c1(t,l,u){quadro('bola',u,t,'rgba(47,107,255,.3)',.45,'flu',.3);selo(1,'PELO FLUMINENSE',K.azul,170);
 texto('341 JOGOS',400,p(u,.1,.25),150,K.am,16);
-texto('30 GOLS',1340,p(u,.45,.62),150,K.giz,16);rodape();}
+texto('30 GOLS',1340,p(u,.45,.62),110,K.giz,12);rodape();}
 function c2(t,l,u){quadro('taca',u,t,'rgba(255,65,51,.35)',.5,'flu',.2);selo(1,'AS TAÇAS',K.ver,170);
 texto('LIBERTADORES 2023',400,p(u,.1,.28),92,K.am,12);
 texto('+ RECOPA E 2 CARIOCAS',1340,p(u,.55,.72),74,K.giz,10);rodape();}
-function c3(t,l,u){quadro('maestro',u,t,'rgba(47,107,255,.3)',.5,'flu',.5);selo(1,'A DESPEDIDA',K.azul,170);
+function c3(t,l,u){quadro('festa',u,t,'rgba(47,107,255,.3)',.25,'flu',.2);selo(1,'A DESPEDIDA',K.azul,170);
 texto('SEM ACORDO',400,p(u,.05,.2),130,K.giz,14);
 texto('“OBRIGADO, MAESTRO!”',1340,p(u,.6,.75),76,K.am,10);rodape();}
 function c4(t,l,u){troca('antiga','dupla',u,t,'rgba(242,241,234,.2)',.5,.5,.5,'san');selo(1,'E AGORA?',K.ver,170);
-texto('SANTOS?',390,p(u,.5,.65),160,K.am,18);escudo('san',W/2,505,120,p(u,.5,.65),true);
+texto('SANTOS?',390,p(u,.5,.65),160,K.am,18);escudo('san',W/2,530,90,p(u,.5,.65),true);
 texto('37 ANOS · LIVRE',1340,p(u,.1,.25),100,K.giz,12);rodape();}
 
 const CENAS=[c0,c1,c2,c3,c4];
-iniciarPecas(["flu", "san", "olhar", "bola", "taca", "maestro", "dupla", "antiga"]);
+iniciarPecas(["flu", "san", "olhar", "bola", "taca", "festa", "dupla", "antiga"]);
 </script></body></html>

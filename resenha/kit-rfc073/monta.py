@@ -6,7 +6,7 @@ Fontes (11/12/2026; duas ou mais concordam):
   - Campeonato, copa e supercopa do Equador em 2026: El Universo, Rádio Clube, Metrópoles.
   - Eliminado pelo Flamengo nas quartas da Libertadores 2026: Metrópoles, El Universo, BioBio.
   - Bap: "é um maluco como a gente": Portal Anativa e ABCD Jornal (Rádio Clube traz "como nós").
-  - Fotos: Primicias, ABCD Jornal, El Comercio, CONMEBOL, Itatiaia.
+  - Fotos: Primicias, ABCD Jornal, El Comercio, Itatiaia.
 """
 import json, pathlib, sys
 
@@ -61,7 +61,7 @@ CFG = json.loads(r'''{
   },
   "banco": {
    "materia": [
-    "https://gol.conmebol.com/libertadores/en/news/joaquin-papas-impressive-numbers-helm-independiente-del-valle"
+    "https://www.primicias.ec/deportes/futbol/joaquin-papa-idv-independiente-valle-flamengo-derrota-copa-libertadores-132336/"
    ],
    "exigir": [
     "papa"
@@ -82,7 +82,7 @@ CFG = json.loads(r'''{
  },
  "publicar": {
   "titulo": "Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo",
-  "descricao": "O Flamengo anunciou em 11/12 o uruguaio Joaquín Papa, de 40 anos, como novo técnico, com contrato de dois anos (até o fim de 2028). Em 2026, pelo Independiente del Valle, ele conquistou o campeonato, a copa e a supercopa do Equador e foi eliminado pelo próprio Flamengo nas quartas da Libertadores. Foram 55 jogos, com 75% de aproveitamento.\n\nGostou do nome, Nação? Comenta 👇\n\nFontes: Metrópoles, Band, El Universo, Rádio Clube do Pará, ABCD Jornal, Portal Anativa e BioBio (11/12/2026).\nFotos: Primicias, ABCD Jornal/Flamengo, El Comercio, CONMEBOL e Itatiaia (uso editorial; imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
+  "descricao": "O Flamengo anunciou em 11/12 o uruguaio Joaquín Papa, de 40 anos, como novo técnico, com contrato de dois anos (até o fim de 2028). Em 2026, pelo Independiente del Valle, ele conquistou o campeonato, a copa e a supercopa do Equador e foi eliminado pelo próprio Flamengo nas quartas da Libertadores. Foram 55 jogos, com 75% de aproveitamento.\n\nGostou do nome, Nação? Comenta 👇\n\nFontes: Metrópoles, Band, El Universo, Rádio Clube do Pará, ABCD Jornal, Portal Anativa e BioBio (11/12/2026).\nFotos: Primicias, ABCD Jornal/Flamengo, El Comercio e Itatiaia (uso editorial; imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
   "tags": [
    "flamengo",
    "joaquín papa",

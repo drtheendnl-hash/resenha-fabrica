@@ -6,7 +6,7 @@ Fontes (11/12/2026; duas ou mais concordam):
   - Libertadores 2023, Recopa 2024, Cariocas 2022 e 2023: Placar, CartaCapital, Diário do Pará.
   - Sem acordo de renovação: CartaCapital, Terra, Jornal Opinião. "Obrigado, Maestro!": comunicado (Placar, CartaCapital, Jornal Opinião).
   - Santos como possível destino (conversas/especulação, sem acerto): CartaCapital, Placar, Diário do Pará, O Liberal, Flashscore.
-  - Fotos: CartaCapital, ABC do ABC, Diário do Pará, Jornal Opinião, O Liberal, Flashscore.
+  - Fotos: CartaCapital, ABC do ABC, Diário do Pará, Placar, O Liberal, Flashscore.
 """
 import json, pathlib, sys
 
@@ -41,8 +41,7 @@ CFG = json.loads(r'''{
   },
   "bola": {
    "materia": [
-    "https://abcdoabc.com.br/ganso-e-alvo-do-santos-para-2027/",
-    "https://placar.com.br/placar/fluminense-confirma-saida-de-ganso-especulado-no-santos/"
+    "https://abcdoabc.com.br/ganso-e-alvo-do-santos-para-2027/"
    ],
    "exigir": [
     "ganso"
@@ -56,9 +55,9 @@ CFG = json.loads(r'''{
     "ganso"
    ]
   },
-  "maestro": {
+  "festa": {
    "materia": [
-    "https://jornalopiniao.net/fluminense-anuncia-saida-de-ganso"
+    "https://placar.com.br/placar/fluminense-confirma-saida-de-ganso-especulado-no-santos/"
    ],
    "exigir": [
     "ganso"
@@ -87,7 +86,7 @@ CFG = json.loads(r'''{
  },
  "publicar": {
   "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense",
-  "descricao": "O Fluminense confirmou em 11/12 a saída de Paulo Henrique Ganso, 37 anos, depois de oito temporadas: 341 jogos, 30 gols, a Libertadores de 2023, a Recopa de 2024 e os Cariocas de 2022 e 2023. Não houve acordo para renovar, e o contrato vai até o fim de dezembro. O Santos, de Neymar, é apontado como possível destino; não há anúncio de acerto.\n\nGanso no Santos dá certo? Comenta 👇\n\nFontes: Placar, CartaCapital, Terra, Diário do Pará, Jornal Opinião (11/12/2026), O Liberal e Flashscore.\nFotos: CartaCapital, ABC do ABC, Diário do Pará, Jornal Opinião, O Liberal e Flashscore (uso editorial; imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
+  "descricao": "O Fluminense confirmou em 11/12 a saída de Paulo Henrique Ganso, 37 anos, depois de oito temporadas: 341 jogos, 30 gols, a Libertadores de 2023, a Recopa de 2024 e os Cariocas de 2022 e 2023. Não houve acordo para renovar, e o contrato vai até o fim de dezembro. O Santos, de Neymar, é apontado como possível destino; não há anúncio de acerto.\n\nGanso no Santos dá certo? Comenta 👇\n\nFontes: Placar, CartaCapital, Terra, Diário do Pará, Jornal Opinião (11/12/2026), O Liberal e Flashscore.\nFotos: CartaCapital, ABC do ABC, Diário do Pará, Placar (Marcelo Gonçalves/Fluminense), O Liberal e Flashscore (uso editorial; imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
   "tags": [
    "ganso",
    "fluminense",
