@@ -1,0 +1,10 @@
+# Créditos do rfc073
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto jogo: imagem da matéria de primicias.ec (https://www.primicias.ec/deportes/futbol/envivo-flamengo-independiente-valle-copa-libertadores-cuartos-final-resultado-ver-partido-tv-132639/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: independiente del valle empata con flamengo en río y queda eliminado de la copa libertadores
+- Foto poster: imagem da matéria de abcdjornal.com.br (https://abcdjornal.com.br/esporte/noticia/2026/12/11/flamengo-anuncia-novo-tecnico-para-a-proxima-temporada/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: flamengo anuncia novo técnico para a próxima temporada flamengo
+- Foto papa: imagem da matéria de elcomercio.com (https://www.elcomercio.com/deportes/futbol/joaquin-papa-pulveriza-estadisticas-campeones/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: joaquín papa pulveriza las estadísticas de dos campeones nacionales
+- Foto titulos: imagem da matéria de primicias.ec (https://www.primicias.ec/deportes/ligapro/independiente-del-valle/independiente-valle-bicampeon-liga-pro-136686/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: ¡festejo! independiente del valle se proclama bicampeón de la ligapro antes de enfrentarse con aucas
+- Foto banco: imagem da matéria de primicias.ec (https://www.primicias.ec/deportes/futbol/joaquin-papa-idv-independiente-valle-flamengo-derrota-copa-libertadores-132336/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: joaquín papa, tras la derrota de idv ante flamengo: 
+- Foto bap: imagem da matéria de itatiaia.com.br (https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/flamengo/bap-avalia-janela-e-revela-preco-de-camisa-9-dos-sonhos-do-flamengo/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: bap avalia janela e revela preço de 'camisa 9 dos sonhos' do flamengo | rádio itatiaia
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
