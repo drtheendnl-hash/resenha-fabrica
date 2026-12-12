@@ -14,6 +14,7 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 10/12 (qui) | — | Flamengo sem técnico para 2027 / Real 4 x 2 Arsenal sem Vini | Notícia do dia | rfc068 (11h30), rfc069 (19h30) |
 | 12/12 (sáb) | 14h | Copa Intercontinental: Palmeiras x Mamelodi Sundowns (vencedor pega o PSG) | Evento com prazo: prévia curta na véspera (11/12, 20h30–21h30) | rfc071 (prévia, agendada 11/12 20h45) |
 | 11/12 (sex) | — | Corinthians pode perder 6 pontos e cair fora de campo (prazo 31/12) | Pagamento até 31/12 pode virar vídeo se houver fato novo | rfc070 (11h30) |
+| 12/12 (sáb) | — | Flamengo anuncia Joaquín Papa (11/12) e Ganso deixa o Fluminense | Notícia do dia | rfc073 (11h30), rfc074 (19h30) |
 | 16/12 (qua) | 13h (conferir) | Final da Copa Intercontinental: PSG x vencedor de Palmeiras/Sundowns, Al Rayyan | Título mundial: prévia na véspera se o Palmeiras passar | |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
