@@ -1,21 +1,41 @@
 {
- "gerado_em": "2026-12-11T04:25:26+00:00",
+ "gerado_em": "2026-12-12T04:12:36+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "97",
-  "views_total": "70321",
-  "videos": "70"
+  "inscritos": "99",
+  "views_total": "71580",
+  "videos": "72"
  },
  "avisos": [],
  "videos": {
+  "sNjeC0SNM_8": {
+   "titulo": "Palmeiras pega os \"BRASILEIROS\" da África amanhã 😳 #palmeiras #shorts",
+   "publicado": "2026-12-11T21:51:04Z",
+   "privacidade": "public",
+   "duracao": "PT31S",
+   "views_total": 1033,
+   "likes_total": 11,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "kJlsMQRlhtw": {
+   "titulo": "Corinthians ainda pode ser REBAIXADO fora de campo 😳 #corinthians #shorts",
+   "publicado": "2026-12-11T14:30:12Z",
+   "privacidade": "public",
+   "duracao": "PT30S",
+   "views_total": 901,
+   "likes_total": 12,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "57jHDz6AjG4": {
    "titulo": "Real meteu 4 no Arsenal com Vini no BANCO 😳 #realmadrid #shorts",
    "publicado": "2026-12-10T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 992,
-   "likes_total": 22,
+   "views_total": 1216,
+   "likes_total": 25,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,8 +44,8 @@
    "publicado": "2026-12-10T14:30:26Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1000,
-   "likes_total": 27,
+   "views_total": 1096,
+   "likes_total": 29,
    "comentarios_total": 1,
    "fonte": "data_api"
   },
@@ -34,57 +54,97 @@
    "publicado": "2026-12-09T23:05:24Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 1053,
-   "likes_total": 19,
+   "views_total": 1068,
+   "likes_total": 21,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1013,
+    "estimatedMinutesWatched": 203,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 54.25,
+    "subscribersGained": 2,
+    "likes": 18,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "XukThzBsA34": {
    "titulo": "Palmeiras vence o Toluca e está a um jogo da final 😮 #palmeiras #shorts",
    "publicado": "2026-12-09T19:25:41Z",
    "privacidade": "public",
    "duracao": "PT36S",
-   "views_total": 998,
-   "likes_total": 16,
+   "views_total": 1013,
+   "likes_total": 19,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 993,
+    "estimatedMinutesWatched": 186,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 55.88000000000001,
+    "subscribersGained": 1,
+    "likes": 13,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "iqRHfSRCHkE": {
    "titulo": "Tite deixa o Botafogo após 11 jogos e 8 pontos 😳 #botafogo #shorts",
    "publicado": "2026-12-09T14:30:07Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 867,
-   "likes_total": 6,
+   "views_total": 1020,
+   "likes_total": 7,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 859,
+    "estimatedMinutesWatched": 85,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 51.019999999999996,
+    "subscribersGained": 1,
+    "likes": 5,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "Sr18vsCoaYE": {
    "titulo": "A final da Copa do Brasil, versão resenha 😂 Palmeiras 2x1 Grêmio #palmeiras #shorts",
    "publicado": "2026-12-09T10:50:31Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1106,
+   "views_total": 1108,
    "likes_total": 13,
    "comentarios_total": 2,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1095,
+    "estimatedMinutesWatched": 183,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 57.269999999999996,
+    "subscribersGained": 8,
+    "likes": 13,
+    "comments": 1,
+    "shares": 1
+   }
   },
   "-llyaHJ-IJM": {
    "titulo": "Palmeiras x Toluca amanhã: se perder, acabou 😬 #palmeiras #shorts",
    "publicado": "2026-12-08T23:45:05Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 2127,
-   "likes_total": 39,
+   "views_total": 2129,
+   "likes_total": 40,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1714,
-    "estimatedMinutesWatched": 390,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 59.75,
+    "views": 2075,
+    "estimatedMinutesWatched": 487,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 62.82,
     "subscribersGained": 3,
-    "likes": 26,
+    "likes": 38,
     "comments": 0,
     "shares": 0
    }
@@ -94,15 +154,15 @@
    "publicado": "2026-12-08T14:30:23Z",
    "privacidade": "public",
    "duracao": "PT35S",
-   "views_total": 1049,
+   "views_total": 1053,
    "likes_total": 16,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 966,
-    "estimatedMinutesWatched": 184,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 52.15,
+    "views": 976,
+    "estimatedMinutesWatched": 199,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 57.42,
     "subscribersGained": 1,
     "likes": 15,
     "comments": 0,
@@ -124,15 +184,15 @@
    "publicado": "2026-12-07T14:30:04Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1020,
+   "views_total": 1023,
    "likes_total": 15,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1007,
-    "estimatedMinutesWatched": 195,
+    "views": 1015,
+    "estimatedMinutesWatched": 196,
     "averageViewDuration": 20,
-    "averageViewPercentage": 76.67,
+    "averageViewPercentage": 76.82,
     "subscribersGained": 3,
     "likes": 15,
     "comments": 1,
@@ -149,10 +209,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1162,
-    "estimatedMinutesWatched": 205,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 67.87,
+    "views": 1156,
+    "estimatedMinutesWatched": 204,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 67.83,
     "subscribersGained": 1,
     "likes": 34,
     "comments": 1,
@@ -169,10 +229,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1140,
-    "estimatedMinutesWatched": 204,
+    "views": 1157,
+    "estimatedMinutesWatched": 206,
     "averageViewDuration": 20,
-    "averageViewPercentage": 69.61,
+    "averageViewPercentage": 69.6,
     "subscribersGained": 2,
     "likes": 14,
     "comments": 0,
@@ -189,53 +249,13 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1372,
-    "estimatedMinutesWatched": 273,
+    "views": 1375,
+    "estimatedMinutesWatched": 274,
     "averageViewDuration": 22,
-    "averageViewPercentage": 80.44,
+    "averageViewPercentage": 80.42,
     "subscribersGained": 1,
-    "likes": 14,
+    "likes": 15,
     "comments": 1,
-    "shares": 0
-   }
-  },
-  "J0yGGDbSoXo": {
-   "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts",
-   "publicado": "2026-12-05T14:30:11Z",
-   "privacidade": "public",
-   "duracao": "PT31S",
-   "views_total": 1150,
-   "likes_total": 19,
-   "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1146,
-    "estimatedMinutesWatched": 204,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 58.78,
-    "subscribersGained": 0,
-    "likes": 19,
-    "comments": 0,
-    "shares": 2
-   }
-  },
-  "YIVNESd4oPg": {
-   "titulo": "Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts",
-   "publicado": "2026-12-05T03:00:15Z",
-   "privacidade": "public",
-   "duracao": "PT30S",
-   "views_total": 1194,
-   "likes_total": 12,
-   "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1193,
-    "estimatedMinutesWatched": 131,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 51.95000000000001,
-    "subscribersGained": 4,
-    "likes": 12,
-    "comments": 3,
     "shares": 0
    }
   },
@@ -259,6 +279,46 @@
    "comentarios_total": 0,
    "fonte": "data_api"
   },
+  "J0yGGDbSoXo": {
+   "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts",
+   "publicado": "2026-12-05T14:30:11Z",
+   "privacidade": "public",
+   "duracao": "PT31S",
+   "views_total": 1150,
+   "likes_total": 19,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1150,
+    "estimatedMinutesWatched": 205,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 58.86,
+    "subscribersGained": 0,
+    "likes": 19,
+    "comments": 0,
+    "shares": 2
+   }
+  },
+  "YIVNESd4oPg": {
+   "titulo": "Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts",
+   "publicado": "2026-12-05T03:00:15Z",
+   "privacidade": "public",
+   "duracao": "PT30S",
+   "views_total": 1194,
+   "likes_total": 12,
+   "comentarios_total": 3,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1194,
+    "estimatedMinutesWatched": 131,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 51.95000000000001,
+    "subscribersGained": 4,
+    "likes": 12,
+    "comments": 3,
+    "shares": 0
+   }
+  },
   "i-1XX9ZFyk4": {
    "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts",
    "publicado": "2026-12-04T22:30:24Z",
@@ -269,7 +329,7 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1017,
+    "views": 1018,
     "estimatedMinutesWatched": 132,
     "averageViewDuration": 16,
     "averageViewPercentage": 60.64000000000001,
@@ -289,7 +349,7 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1028,
+    "views": 1029,
     "estimatedMinutesWatched": 175,
     "averageViewDuration": 16,
     "averageViewPercentage": 52.55,
@@ -304,15 +364,15 @@
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1098,
+   "views_total": 1102,
    "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1096,
+    "views": 1098,
     "estimatedMinutesWatched": 171,
     "averageViewDuration": 18,
-    "averageViewPercentage": 66.17,
+    "averageViewPercentage": 66.07,
     "subscribersGained": 0,
     "likes": 13,
     "comments": 0,
@@ -369,7 +429,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1077,
+    "views": 1078,
     "estimatedMinutesWatched": 195,
     "averageViewDuration": 18,
     "averageViewPercentage": 68.12,
@@ -389,7 +449,7 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1017,
+    "views": 1018,
     "estimatedMinutesWatched": 155,
     "averageViewDuration": 17,
     "averageViewPercentage": 56.02,
@@ -467,17 +527,7 @@
    "views_total": 709,
    "likes_total": 12,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 709,
-    "estimatedMinutesWatched": 51,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 58.67,
-    "subscribersGained": 1,
-    "likes": 12,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "CIY5s8P0LCE": {
    "titulo": "Palmeiras campeão da Libertadores e a semana não acabou 🏆 #palmeiras #shorts",
@@ -589,10 +639,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 992,
+    "views": 993,
     "estimatedMinutesWatched": 175,
     "averageViewDuration": 19,
-    "averageViewPercentage": 52.800000000000004,
+    "averageViewPercentage": 52.7,
     "subscribersGained": 1,
     "likes": 20,
     "comments": 1,
@@ -634,7 +684,7 @@
    "publicado": "2026-11-26T14:30:38Z",
    "privacidade": "public",
    "duracao": "PT42S",
-   "views_total": 1012,
+   "views_total": 1013,
    "likes_total": 9,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -714,7 +764,7 @@
    "publicado": "2026-11-23T15:14:17Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1246,
+   "views_total": 1251,
    "likes_total": 21,
    "comentarios_total": 3,
    "fonte": "data_api",
@@ -749,10 +799,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1329,
-    "estimatedMinutesWatched": 247,
+    "views": 1330,
+    "estimatedMinutesWatched": 248,
     "averageViewDuration": 19,
-    "averageViewPercentage": 68.8,
+    "averageViewPercentage": 68.85,
     "subscribersGained": 3,
     "likes": 17,
     "comments": 0,
@@ -809,7 +859,7 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1357,
+    "views": 1358,
     "estimatedMinutesWatched": 423,
     "averageViewDuration": 34,
     "averageViewPercentage": 86.93,
@@ -817,26 +867,6 @@
     "likes": 13,
     "comments": 1,
     "shares": 0
-   }
-  },
-  "DDXryeGqhyk": {
-   "titulo": "SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts",
-   "publicado": "2026-11-21T00:21:59Z",
-   "privacidade": "public",
-   "duracao": "PT35S",
-   "views_total": 2097,
-   "likes_total": 27,
-   "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 2097,
-    "estimatedMinutesWatched": 561,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 85.19,
-    "subscribersGained": 2,
-    "likes": 27,
-    "comments": 1,
-    "shares": 1
    }
   },
   "HZSdLJlROS8": {
@@ -854,6 +884,46 @@
     "averageViewDuration": 24,
     "averageViewPercentage": 70.52,
     "subscribersGained": 1,
+    "likes": 18,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "l7s_3qMiucw": {
+   "titulo": "Palmeiras APAGOU e o Flamengo pode ser campeão NA CASA DELE 😱 #palmeiras #flamengo",
+   "publicado": "2026-11-19T16:24:35Z",
+   "privacidade": "public",
+   "duracao": "PT41S",
+   "views_total": 1362,
+   "likes_total": 14,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1362,
+    "estimatedMinutesWatched": 298,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 50.41,
+    "subscribersGained": 3,
+    "likes": 14,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "XdZYJK15GmI": {
+   "titulo": "Os 5 MAIORES MICOS da semana no futebol 🤡 O #1 é inacreditável #futebol #resenha",
+   "publicado": "2026-11-18T22:30:21Z",
+   "privacidade": "public",
+   "duracao": "PT35S",
+   "views_total": 1369,
+   "likes_total": 18,
+   "comentarios_total": 0,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1369,
+    "estimatedMinutesWatched": 331,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 75.18,
+    "subscribersGained": 4,
     "likes": 18,
     "comments": 0,
     "shares": 0
@@ -944,7 +1014,7 @@
    "publicado": "2026-11-16T17:50:39Z",
    "privacidade": "public",
    "duracao": "PT38S",
-   "views_total": 1080,
+   "views_total": 1081,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -1047,17 +1117,7 @@
    "views_total": 1070,
    "likes_total": 15,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1070,
-    "estimatedMinutesWatched": 425,
-    "averageViewDuration": 49,
-    "averageViewPercentage": 104.81,
-    "subscribersGained": 4,
-    "likes": 15,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "hBM6kf-ECBw": {
    "titulo": "Carlos Miguel pegou 2 e o Palmeiras tá na FINAL 🧤🏆 #palmeiras #copadobrasil",
@@ -1067,17 +1127,7 @@
    "views_total": 943,
    "likes_total": 7,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 943,
-    "estimatedMinutesWatched": 38,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 45.91,
-    "subscribersGained": 0,
-    "likes": 7,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "OJON7Um_UIs": {
    "titulo": "Tipos de torcedor na reta final 😂 Qual é você? #futebol #resenha",
@@ -1087,17 +1137,7 @@
    "views_total": 778,
    "likes_total": 11,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 778,
-    "estimatedMinutesWatched": 114,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 66.77,
-    "subscribersGained": 1,
-    "likes": 11,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "ufTMEc6yX2o": {
    "titulo": "5 times em 3 pontos: a briga contra o Z4 🔥 #corinthians #grêmio #brasileirão",
