@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc075. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.ver,K.am];
+const TRANS=["flash", "faixa", "glitch", "faixa", "faixa"];
+const LEG=[["Cento e vinte minutos sem gol, e o sonho do Palmeiras parou nas mãos de um goleiro.", "goleiro"], ["Teve gol do Sosa anulado por impedimento, e bola na trave do Giay e do Maurício.", "trave"], ["Zero a zero com o Mamelodi Sundowns, em Doha. E aí vieram os pênaltis.", "pênaltis"], ["Ronwen Williams pegou as cobranças do Gustavo Gómez e do Felipe Anderson.", "Williams"], ["Carlos Miguel até defendeu uma, mas deu cinco a quatro. Quem encara o PSG na final é o Mamelodi, quarta, à uma da tarde.", "final"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function c0(t,l,u){quadro('penalti',u,t,'rgba(255,65,51,.3)',.5,'pal',.3);selo(1,'COPA INTERCONTINENTAL',K.ver,170);
+texto('120 MINUTOS',390,1,130,K.am,0);texto('SEM GOL',1340,p(u,.15,.35),150,K.giz,12);rodape();}
+function c1(t,l,u){quadro(u<.5?'sosa':'chance',u,t,'rgba(0,150,70,.35)',.5,'pal',.25);selo(1,'BOLA NÃO ENTROU',K.azul,170);
+texto('GOL ANULADO',390,p(u,.05,.2),124,K.am,14);texto('E 2x NA TRAVE',1340,p(u,.55,.7),112,K.giz,12);rodape();}
+function c2(t,l,u){quadro('jogo',u,t,'rgba(47,107,255,.3)',.5,'pal',.3);selo(1,'EM DOHA',K.ver,170);
+texto('PÊNALTIS',390,p(u,.6,.75),160,K.am,16);
+escudo('pal',230,1340,130,p(u,.1,.25),true);texto('0 x 0',1340,p(u,.2,.35),130,K.giz,12);escudo('mam',850,1340,130,p(u,.15,.3),true);rodape();}
+function c3(t,l,u){quadro('queda',u,t,'rgba(255,65,51,.3)',.5,'pal',.3);selo(1,'O NOME DO JOGO',K.azul,170);
+texto('2 DEFESAS',390,p(u,.1,.25),140,K.am,14);texto('GÓMEZ',1330,p(u,.45,.6),100,K.giz,12);texto('F. ANDERSON',1440,p(u,.65,.8),86,K.giz,12);rodape();}
+function c4(t,l,u){quadro('placar',u,t,'rgba(0,150,70,.35)',.5,'pal',.3);selo(1,'ELIMINADO',K.ver,170);
+texto('5 x 4 NOS PÊNALTIS',390,p(u,.1,.25),90,K.am,14);
+escudo('mam',250,1340,140,p(u,.45,.6),true);texto('x',1340,p(u,.5,.65),90,K.giz,0);escudo('psg',830,1340,140,p(u,.55,.7),true);
+texto('QUARTA · 13H',1500,p(u,.75,.9),70,K.giz,10);rodape();}
+
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["pal", "mam", "psg", "penalti", "jogo", "sosa", "chance", "placar", "queda"]);
+</script></body></html>
