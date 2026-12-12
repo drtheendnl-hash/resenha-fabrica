@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc073. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.am,K.ver];
+const TRANS=["flash", "faixa", "glitch", "faixa", "flash"];
+const LEG=[["O Flamengo contratou o técnico que ele mesmo eliminou da Libertadores!", "eliminou"], ["É o uruguaio Joaquín Papa, de quarenta anos, com contrato até o fim de dois mil e vinte e oito.", "Papa"], ["Neste ano, no Independiente del Valle, ele ganhou o campeonato, a copa e a supercopa do Equador.", "supercopa"], ["Foram cinquenta e cinco jogos, com setenta e cinco por cento de aproveitamento.", "cento"], ["O presidente Bap já avisou: é um maluco como a gente.", "maluco"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function troca(a,b,u,t,tom,m,fa=.5,fb=.5,alt=null){
+  const q=cl((u-m+.05)/.1);if(q<1||!FT[b])quadro(a,u,t,tom,fa,alt);if(q>0&&FT[b]){X.save();if(q<1){X.globalAlpha=q;}quadro(b,u,t,tom,fb,alt);X.restore();}}
+function c0(t,l,u){troca('jogo','poster',u,t,'rgba(255,65,51,.35)',.55,.5,.5,'fla');selo(1,'NOVO TÉCNICO',K.ver,170);
+if(u<.55){texto('ELIMINADO…',390,1,130,K.giz,14);texto('LIBERTADORES 2026',1340,p(u,.1,.25),80,K.am,10);}
+else{texto('CONTRATADO!',390,p(u,.55,.68),140,K.am,16);texto('PELO FLAMENGO',1340,p(u,.62,.76),100,K.giz,12);}
+escudo('fla',W/2,505,120,1,true);rodape();}
+function c1(t,l,u){quadro('papa',u,t,'rgba(255,65,51,.35)',.5,'fla',.2);selo(1,'O ESCOLHIDO',K.ver,170);
+texto('JOAQUÍN PAPA',400,p(u,.1,.25),118,K.am,14);
+texto('URUGUAIO · 40 ANOS',1340,p(u,.3,.45),84,K.giz,10);texto('ATÉ 2028',525,p(u,.6,.75),90,K.giz,10);rodape();}
+function c2(t,l,u){quadro('titulos',u,t,'rgba(47,107,255,.3)',.5,'fla',.4);selo(1,'EM 2026, NO DEL VALLE',K.azul,170);
+texto('3 TÍTULOS',400,p(u,.2,.35),150,K.am,16);
+texto('LIGA · COPA · SUPERCOPA',1340,p(u,.55,.72),72,K.giz,10);rodape();}
+function c3(t,l,u){quadro('banco',u,t,'rgba(47,107,255,.3)',.45,'fla',.3);selo(1,'OS NÚMEROS',K.ver,170);
+texto('55 JOGOS',400,p(u,.1,.25),150,K.giz,16);
+texto('75% DE APROVEITAMENTO',1340,p(u,.45,.62),70,K.am,10);rodape();}
+function c4(t,l,u){quadro('bap',u,t,'rgba(255,65,51,.35)',.45,'fla',.3);selo(1,'PALAVRA DO PRESIDENTE',K.ver,170);
+texto('“MALUCO',380,p(u,.4,.55),140,K.am,16);texto('COMO A GENTE”',500,p(u,.55,.7),100,K.am,12);
+texto('BAP',1340,p(u,.1,.25),120,K.giz,12);rodape();}
+
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["fla", "jogo", "poster", "papa", "titulos", "banco", "bap"]);
+</script></body></html>
