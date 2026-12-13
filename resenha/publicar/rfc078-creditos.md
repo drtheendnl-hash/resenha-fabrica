@@ -1,0 +1,9 @@
+# Créditos do rfc078
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto jesus: imagem da matéria de 365scores.com (https://www.365scores.com/pt-br/news/magazine/raphinha-gabriel-jesus-barcelona-goleia-malaga-laliga/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: raphinha e gabriel jesus marcam, e barcelona goleia o málaga gabriel jesus comemorando gol pelo barcelona
+- Foto dupla: imagem da matéria de lance.com.br (https://www.lance.com.br/fora-de-campo/europeus-reagem-a-atuacao-de-gabriel-jesus-em-malaga-x-barcelona-obrigado.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: europeus reagem à atuação de gabriel jesus pelo barcelona: ' gabriel jesus celebra com como mãos formando um c
+- Foto raphinha: imagem da matéria de lance.com.br (https://www.lance.com.br/futebol-internacional/gabriel-jesus-brilha-barcelona-vence-malaga-e-abre-11-pontos-na-lideranca-da-la-liga.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: gabriel jesus brilha , barcelona vence málaga e abre 11 pontos na liderança da la liga raphinha comemora gol m
+- Foto coracao: imagem da matéria de tsn.ca (https://www.tsn.ca/soccer/la-liga/article/jesus-scores-brace-as-barcelona-rout-malaga-for-10th-straight-win-n1-50745734/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: jesus scores brace as barcelona rout málaga for 10th straight win barcelona's gabriel jesus celebrates after s
+- Foto camisa: imagem da matéria de aljazeera.com (https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: barcelona beat malaga 6-0 to move 11 points clear of real madrid in la liga barcelona beat malaga 6-0 to move 
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
