@@ -16,6 +16,8 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 11/12 (sex) | — | Corinthians pode perder 6 pontos e cair fora de campo (prazo 31/12) | Pagamento até 31/12 pode virar vídeo se houver fato novo | rfc070 (11h30) |
 | 12/12 (sáb) | — | Flamengo anuncia Joaquín Papa (11/12) e Ganso deixa o Fluminense | Notícia do dia | rfc073 (11h30), rfc074 (19h30) |
 | 12/12 (sáb) | 19h | Final do Clausura argentino: River 0 x 0 Rosario Central (4 x 2 pên.), La Plata | Almada (ex-Botafogo) decidiu; Di María do outro lado | rfc076 (vigia; publicado 13/12 ~00h08) |
+| 11/12 (sex) | — | Liminar libera Yuri Alberto do Corinthians (provisória; cabe recurso) | Desdobramento (recurso, novo clube) pode virar vídeo | rfc077 (13/12 11h30) |
+| 12/12 (sáb) | 14h30 | Málaga 0 x 6 Barcelona, dois gols de Gabriel Jesus | Brasileiro em alta | rfc078 (13/12 19h30) |
 | 16/12 (qua) | 13h | Final da Copa Intercontinental: PSG x Mamelodi Sundowns, Al Rayyan | Título mundial (Palmeiras eliminado na semifinal) | |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
