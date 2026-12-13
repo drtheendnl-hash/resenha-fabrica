@@ -28,15 +28,7 @@ CFG = {
  "escudos_wiki": {},
  "quando": "2026-12-13T19:30:00-03:00",
  "retratos": {
-  "jesus": {
-   "materia": [
-    "https://www.metropoles.com/esportes/espanhol-barcelona-domina-goleia-malaga-e-abre-boa-vantagem-na-lideranca"
-   ],
-   "exigir": [
-    "barcelona",
-    "gabriel jesus"
-   ]
-  },
+  "jesus": {"materia": ["https://www.metropoles.com/esportes/espanhol-barcelona-domina-goleia-malaga-e-abre-boa-vantagem-na-lideranca", "https://www.365scores.com/pt-br/news/magazine/raphinha-gabriel-jesus-barcelona-goleia-malaga-laliga/", "https://www.lance.com.br/fora-de-campo/europeus-reagem-a-atuacao-de-gabriel-jesus-em-malaga-x-barcelona-obrigado.html"], "exigir": ["barcelona", "gabriel jesus"]},
   "dupla": {"materia": ["https://www.vavel.com/br/futebol-internacional/2026/12/12/espanha/1283576-barcelona-goleia-o-malaga-e-segue-lider-isolado-de-laliga.html", "https://www.lance.com.br/fora-de-campo/europeus-reagem-a-atuacao-de-gabriel-jesus-em-malaga-x-barcelona-obrigado.html", "https://www.365scores.com/pt-br/news/magazine/raphinha-gabriel-jesus-barcelona-goleia-malaga-laliga/"], "exigir": ["barcelona"]},
   "raphinha": {
    "materia": [
