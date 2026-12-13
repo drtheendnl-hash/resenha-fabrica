@@ -1,0 +1,9 @@
+# Créditos do rfc077
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto gol: imagem da matéria de terra.com.br (https://www.terra.com.br/esportes/corinthians/justica-toma-decisao-oficial-sobre-yuri-alberto-no-corinthians,6ac4868ed1d28ef25c57f8c762d59d44azil0im3.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: justiça toma decisão oficial sobre yuri alberto no corinthians
+- Foto jogo: imagem da matéria de futebolinterior.com.br (https://www.futebolinterior.com.br/yuri-alberto-liminar-corinthians/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: yuri alberto obtém liminar para rescindir com o corinthians yuri alberto julio cesar stjd corinthians
+- Foto treino: imagem da matéria de vavel.com (https://www.vavel.com/br/futebol/2026/12/11/corinthians/1283338-justica-concede-liminar-e-determina-liberacao-imediata-de-yuri-alberto-pelo-corinthians.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: justiça concede liminar e determina liberação imediata de yuri alberto pelo corinthians
+- Foto costas: imagem da matéria de mixvale.com.br (https://www.mixvale.com.br/2026/12/12/justica-libera-yuri-alberto-do-corinthians-apos-clube-citar-flamengo-e-multa-de-r-500-milhoes/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: justiça libera yuri alberto do corinthians após clube citar flamengo e multa de r$ 500 milhões yuri alberto - 
+- Foto serio: imagem da matéria de colunadofla.com (https://colunadofla.com/2026/12/corinthians-cita-flamengo-na-justica-e-detona-yuri-alberto); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: corinthians cita flamengo na justiça e detona yuri alberto
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
