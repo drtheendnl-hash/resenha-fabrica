@@ -37,14 +37,7 @@ CFG = {
     "gabriel jesus"
    ]
   },
-  "dupla": {
-   "materia": [
-    "https://www.vavel.com/br/futebol-internacional/2026/12/12/espanha/1283576-barcelona-goleia-o-malaga-e-segue-lider-isolado-de-laliga.html"
-   ],
-   "exigir": [
-    "barcelona"
-   ]
-  },
+  "dupla": {"materia": ["https://www.vavel.com/br/futebol-internacional/2026/12/12/espanha/1283576-barcelona-goleia-o-malaga-e-segue-lider-isolado-de-laliga.html", "https://www.lance.com.br/fora-de-campo/europeus-reagem-a-atuacao-de-gabriel-jesus-em-malaga-x-barcelona-obrigado.html", "https://www.365scores.com/pt-br/news/magazine/raphinha-gabriel-jesus-barcelona-goleia-malaga-laliga/"], "exigir": ["barcelona"]},
   "raphinha": {
    "materia": [
     "https://www.lance.com.br/futebol-internacional/gabriel-jesus-brilha-barcelona-vence-malaga-e-abre-11-pontos-na-lideranca-da-la-liga.html"
@@ -77,7 +70,7 @@ CFG = {
  },
  "publicar": {
   "titulo": "Gabriel Jesus sai do banco e mete 2 pelo Barça 😳 #barcelona #shorts",
-  "descricao": "LaLiga, sábado (12/12): Málaga 0 x 6 Barcelona. Gabriel Jesus saiu do banco e marcou duas vezes; Fermín López (2), Raphinha (pênalti) e Adeyemi completaram. Foi a décima vitória seguida do Barça, que abriu 11 pontos sobre o Real Madrid com um jogo a mais.\n\nGabriel Jesus tem que ser titular? Comenta 👇\n\nFontes: ESPN, Metrópoles, Lance!, Vavel e TSN.\nFotos: Metrópoles, Vavel, Lance!, TSN e Al Jazeera (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
+  "descricao": "LaLiga, sábado (12/12): Málaga 0 x 6 Barcelona. Gabriel Jesus saiu do banco e marcou duas vezes; Fermín López (2), Raphinha (pênalti) e Adeyemi completaram. Foi a décima vitória seguida do Barça, que abriu 11 pontos sobre o Real Madrid com um jogo a mais.\n\nGabriel Jesus tem que ser titular? Comenta 👇\n\nFontes: ESPN, Metrópoles, Lance!, Vavel e TSN.\nFotos: Metrópoles, Vavel, Lance!, TSN, 365Scores e Al Jazeera (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
   "tags": [
    "gabriel jesus",
    "barcelona",
