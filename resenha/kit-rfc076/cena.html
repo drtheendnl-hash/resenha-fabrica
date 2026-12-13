@@ -19,18 +19,19 @@ function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
   X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
   X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
   X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
-function c0(t,l,u){quadro('almada',u,t,'rgba(255,65,51,.3)',.45,'riv',.2);selo(1,'ACABOU AGORA',K.ver,170);
+function c0(t,l,u){quadro('almada',u,t,'rgba(255,65,51,.3)',.45,'riv',.2);selo(1,'FINAL NA ARGENTINA',K.ver,170);
 texto('EX-BOTAFOGO',390,1,120,K.am,14);texto('DECIDIU',1340,p(u,.3,.45),150,K.giz,12);rodape();}
 function c1(t,l,u){quadro('taca',u,t,'rgba(255,65,51,.3)',.5,'riv',.3);selo(1,'CLAUSURA 2026',K.azul,170);
 texto('RIVER',390,p(u,.45,.6),160,K.am,16);texto('CAMPEÃO',1340,p(u,.55,.7),140,K.giz,12);rodape();}
 function c2(t,l,u){quadro('dimaria',u,t,'rgba(47,107,255,.3)',.35,'cen',.3);selo(1,'A FINAL',K.ver,170);
-texto('120 MINUTOS',390,p(u,.1,.25),120,K.am,14);
-escudo('riv',230,1340,110,p(u,.3,.45),true);texto('0 x 0',1340,p(u,.35,.5),130,K.giz,12);escudo('cen',850,1340,110,p(u,.4,.55),true);rodape();}
+texto('120 MINUTOS',340,p(u,.1,.25),110,K.am,14);
+escudo('riv',250,485,62,p(u,.3,.45),true);texto('0 x 0',485,p(u,.35,.5),110,K.giz,12);escudo('cen',830,485,62,p(u,.4,.55),true);rodape();}
 function c3(t,l,u){quadro('tensao',u,t,'rgba(47,107,255,.3)',.5,'riv',.2);selo(1,'NOS PÊNALTIS',K.azul,170);
-texto('2 DEFESAS',390,p(u,.35,.5),140,K.am,14);texto('SANTIAGO BELTRÁN',1340,p(u,.2,.35),80,K.giz,10);rodape();}
+texto('2 DEFESAS',390,p(u,.35,.5),140,K.am,14);texto('PARA O RIVER',500,p(u,.2,.35),64,K.giz,10);rodape();}
 function c4(t,l,u){quadro('festa',u,t,'rgba(255,65,51,.3)',.5,'riv',.3);selo(1,'É CAMPEÃO',K.ver,170);
-texto('NOS PÊNALTIS',390,p(u,.4,.55),110,K.am,14);
-escudo('riv',230,1340,110,p(u,.5,.65),true);texto('4 x 2',1340,p(u,.55,.7),130,K.giz,12);escudo('cen',850,1340,110,p(u,.6,.75),true);rodape();}
+texto('NOS PÊNALTIS',340,p(u,.4,.55),90,K.am,12);
+
+escudo('riv',250,485,62,p(u,.5,.65),true);texto('4 x 2',485,p(u,.55,.7),110,K.giz,12);escudo('cen',830,485,62,p(u,.6,.75),true);rodape();}
 
 const CENAS=[c0,c1,c2,c3,c4];
 iniciarPecas(["riv", "cen", "almada", "taca", "dimaria", "tensao", "festa"]);
