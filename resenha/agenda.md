@@ -15,6 +15,7 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 12/12 (sáb) | 14h | Copa Intercontinental: Palmeiras x Mamelodi Sundowns (vencedor pega o PSG) | Evento com prazo: prévia curta na véspera (11/12, 20h30–21h30) | rfc071 (prévia, agendada 11/12 20h45); rfc075 (vigia; 0x0, Mamelodi 5x4 nos pên., publicado 12/12 ~17h20) |
 | 11/12 (sex) | — | Corinthians pode perder 6 pontos e cair fora de campo (prazo 31/12) | Pagamento até 31/12 pode virar vídeo se houver fato novo | rfc070 (11h30) |
 | 12/12 (sáb) | — | Flamengo anuncia Joaquín Papa (11/12) e Ganso deixa o Fluminense | Notícia do dia | rfc073 (11h30), rfc074 (19h30) |
+| 12/12 (sáb) | 19h | Final do Clausura argentino: River 0 x 0 Rosario Central (4 x 2 pên.), La Plata | Almada (ex-Botafogo) decidiu; Di María do outro lado | rfc076 (vigia; publicado 13/12 ~00h08) |
 | 16/12 (qua) | 13h | Final da Copa Intercontinental: PSG x Mamelodi Sundowns, Al Rayyan | Título mundial (Palmeiras eliminado na semifinal) | |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
