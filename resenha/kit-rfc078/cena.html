@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc078. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.ver,K.am];
+const TRANS=["flash", "faixa", "glitch", "faixa", "faixa"];
+const LEG=[["Gabriel Jesus saiu do banco e meteu dois gols pelo Barcelona.", "dois"], ["Foi no seis a zero em cima do Málaga, fora de casa, neste sábado.", "seis"], ["Fermín também fez dois, o Raphinha marcou de pênalti e o Adeyemi fechou.", "Raphinha"], ["Foi a décima vitória seguida do time catalão na temporada.", "décima"], ["Com o resultado, abriu onze pontos na ponta, mas com um jogo a mais que o Real.", "onze"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function c0(t,l,u){quadro('jesus',u,t,'rgba(255,65,51,.3)',.4,'bar',.2);selo(1,'BARCELONA',K.ver,170);
+texto('GABRIEL JESUS',390,1,104,K.am,14);texto('DO BANCO: 2 GOLS',1340,p(u,.3,.45),84,K.giz,10);rodape();}
+function c1(t,l,u){quadro('dupla',u,t,'rgba(47,107,255,.3)',.5,'bar',.3);selo(1,'LALIGA',K.azul,170);
+texto('6 x 0',390,p(u,.2,.35),170,K.am,16);texto('NO MÁLAGA, FORA',1340,p(u,.4,.55),84,K.giz,10);rodape();}
+function c2(t,l,u){quadro('raphinha',u,t,'rgba(255,65,51,.3)',.6,'bar',.2);selo(1,'QUEM MARCOU',K.ver,170);
+texto('RAPHINHA',390,p(u,.35,.5),130,K.am,14);texto('DE PÊNALTI',1340,p(u,.5,.65),96,K.giz,10);rodape();}
+function c3(t,l,u){quadro('coracao',u,t,'rgba(47,107,255,.3)',.55,'bar',.2);selo(1,'EMBALADO',K.azul,170);
+texto('10 SEGUIDAS',390,p(u,.2,.35),120,K.am,14);texto('DO BARÇA',1340,p(u,.45,.6),96,K.giz,10);rodape();}
+function c4(t,l,u){quadro('camisa',u,t,'rgba(255,65,51,.3)',.45,'bar',.2);selo(1,'TABELA',K.ver,170);
+texto('+11 PONTOS',390,p(u,.2,.35),130,K.am,14);texto('1 JOGO A MAIS',1340,p(u,.65,.8),90,K.giz,10);rodape();}
+
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["bar", "jesus", "dupla", "raphinha", "coracao", "camisa"]);
+</script></body></html>

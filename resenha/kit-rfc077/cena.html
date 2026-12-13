@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc077. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.ver,K.am];
+const TRANS=["flash", "faixa", "glitch", "faixa", "faixa"];
+const LEG=[["Yuri Alberto ganhou na Justiça o direito de deixar o Corinthians. Por enquanto.", "Justiça"], ["Ele cobra salários e FGTS atrasados, e saiu uma liminar na sexta.", "liminar"], ["Com essa decisão, o atacante já pode assinar com outro clube.", "outro"], ["O Corinthians fala em oportunismo, pra sair sem pagar quinhentos milhões de cláusula.", "quinhentos"], ["O clube citou o Flamengo no processo, mas não há proposta confirmada. E ainda cabe recurso.", "Flamengo"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function c0(t,l,u){quadro('gol',u,t,'rgba(255,65,51,.3)',.45,'cor',.2);selo(1,'CORINTHIANS',K.ver,170);
+texto('YURI ALBERTO',390,1,110,K.am,14);texto('LIBERADO',1340,p(u,.3,.45),140,K.giz,12);rodape();}
+function c1(t,l,u){quadro('jogo',u,t,'rgba(255,65,51,.3)',.5,'cor',.2);selo(1,'NA JUSTIÇA',K.azul,170);
+texto('LIMINAR',390,p(u,.45,.6),150,K.am,16);texto('SALÁRIOS E FGTS',1340,p(u,.1,.25),84,K.giz,10);rodape();}
+function c2(t,l,u){quadro('treino',u,t,'rgba(47,107,255,.3)',.65,'cor',.2);selo(1,'E AGORA?',K.ver,170);
+texto('PODE ASSINAR',390,p(u,.35,.5),110,K.am,14);texto('COM OUTRO CLUBE',1340,p(u,.5,.65),84,K.giz,10);rodape();}
+function c3(t,l,u){quadro('costas',u,t,'rgba(47,107,255,.3)',.8,'cor',.3);selo(1,'O CLUBE DIZ',K.azul,170);
+texto('R$ 500 MI',390,p(u,.55,.7),150,K.am,14);texto('DE CLÁUSULA',1340,p(u,.65,.8),96,K.giz,10);rodape();}
+function c4(t,l,u){quadro('serio',u,t,'rgba(255,65,51,.3)',.5,'cor',.2);selo(1,'CUIDADO',K.ver,170);
+texto('FLAMENGO?',390,p(u,.15,.3),140,K.am,14);texto('AINDA CABE RECURSO',1340,p(u,.65,.8),72,K.giz,10);rodape();}
+
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["cor", "gol", "jogo", "treino", "costas", "serio"]);
+</script></body></html>
