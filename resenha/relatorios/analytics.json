@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-13T02:55:16+00:00",
+ "gerado_em": "2026-12-14T02:29:39+00:00",
  "periodo": {
-  "startDate": "2026-11-15",
-  "endDate": "2026-12-12"
+  "startDate": "2026-11-16",
+  "endDate": "2026-12-13"
  },
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "100",
-  "views_total": "73904",
-  "videos": "75"
+  "inscritos": "104",
+  "views_total": "78179",
+  "videos": "78"
  },
  "por_dia": [
-  {
-   "day": "2026-11-15",
-   "views": 2797,
-   "estimatedMinutesWatched": 699,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 67.01,
-   "likes": 41,
-   "comments": 2,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0
-  },
   {
    "day": "2026-11-16",
    "views": 1449,
@@ -301,8 +289,8 @@
   },
   {
    "day": "2026-12-09",
-   "views": 4422,
-   "estimatedMinutesWatched": 781,
+   "views": 4412,
+   "estimatedMinutesWatched": 780,
    "averageViewDuration": 18,
    "averageViewPercentage": 58.56,
    "likes": 63,
@@ -322,29 +310,41 @@
    "shares": 0,
    "subscribersGained": 5,
    "subscribersLost": 1
+  },
+  {
+   "day": "2026-12-11",
+   "views": 2444,
+   "estimatedMinutesWatched": 412,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 59.47,
+   "likes": 33,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 1
   }
  ],
  "total": [
   {
-   "views": 62284,
-   "estimatedMinutesWatched": 12704,
+   "views": 61921,
+   "estimatedMinutesWatched": 12416,
    "averageViewDuration": 22,
-   "averageViewPercentage": 65.79,
-   "likes": 918,
-   "comments": 54,
+   "averageViewPercentage": 65.47,
+   "likes": 910,
+   "comments": 52,
    "shares": 10,
    "subscribersGained": 104,
-   "subscribersLost": 18
+   "subscribersLost": 19
   }
  ],
  "por_video": [
   {
    "video": "-llyaHJ-IJM",
-   "views": 2135,
-   "estimatedMinutesWatched": 501,
+   "views": 2130,
+   "estimatedMinutesWatched": 499,
    "averageViewDuration": 20,
-   "averageViewPercentage": 62.3,
-   "likes": 39,
+   "averageViewPercentage": 62.27,
+   "likes": 40,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 3,
@@ -363,19 +363,6 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts"
-  },
-  {
-   "video": "2lAWH35Kgno",
-   "views": 1494,
-   "estimatedMinutesWatched": 513,
-   "averageViewDuration": 36,
-   "averageViewPercentage": 72.13,
-   "likes": 22,
-   "comments": 3,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "CR7 saiu e Portugal levou 4 😳 As 4 polêmicas da semana #cr7 #neymar"
   },
   {
    "video": "CIY5s8P0LCE",
@@ -440,7 +427,7 @@
    "shares": 0,
    "subscribersGained": 5,
    "subscribersLost": 0,
-   "titulo": null
+   "titulo": "A SEMANA MAIS LOUCA DO PALMEIRAS: Flamengo hoje e final da Libertadores 🏆 #shorts"
   },
   {
    "video": "stItVYvtM4o",
@@ -470,10 +457,10 @@
   },
   {
    "video": "VKf8C3J2yLc",
-   "views": 1248,
+   "views": 1251,
    "estimatedMinutesWatched": 243,
    "averageViewDuration": 21,
-   "averageViewPercentage": 72.57,
+   "averageViewPercentage": 72.45,
    "likes": 21,
    "comments": 3,
    "shares": 0,
@@ -493,6 +480,19 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "A camisa 10 do Pelé foi POR ACASO 🤯⚽ #pelé #curiosidades"
+  },
+  {
+   "video": "57jHDz6AjG4",
+   "views": 1234,
+   "estimatedMinutesWatched": 214,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 69.22,
+   "likes": 25,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "titulo": "Real meteu 4 no Arsenal com Vini no BANCO 😳 #realmadrid #shorts"
   },
   {
    "video": "HZSdLJlROS8",
@@ -548,7 +548,7 @@
   },
   {
    "video": "mtYBGJl2ntM",
-   "views": 1157,
+   "views": 1156,
    "estimatedMinutesWatched": 206,
    "averageViewDuration": 20,
    "averageViewPercentage": 69.6,
@@ -600,7 +600,7 @@
   },
   {
    "video": "YCKKVwNQgfk",
-   "views": 1131,
+   "views": 1132,
    "estimatedMinutesWatched": 284,
    "averageViewDuration": 29,
    "averageViewPercentage": 73.94,
@@ -610,19 +610,6 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "INTER NO Z4! A rodada que mexeu no rebaixamento 😱 #shorts"
-  },
-  {
-   "video": "rncBdQKdAUk",
-   "views": 1118,
-   "estimatedMinutesWatched": 154,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 61.44,
-   "likes": 14,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "POV: você fazendo conta do rebaixamento 🧮😰 #futebol #resenha #brasileirão"
   },
   {
    "video": "ctIZ5EFUzxM",
@@ -639,8 +626,8 @@
   },
   {
    "video": "Sr18vsCoaYE",
-   "views": 1109,
-   "estimatedMinutesWatched": 185,
+   "views": 1108,
+   "estimatedMinutesWatched": 184,
    "averageViewDuration": 15,
    "averageViewPercentage": 56.88999999999999,
    "likes": 13,
@@ -652,10 +639,10 @@
   },
   {
    "video": "XhYKjfetzZU",
-   "views": 1098,
+   "views": 1102,
    "estimatedMinutesWatched": 171,
    "averageViewDuration": 18,
-   "averageViewPercentage": 66.07,
+   "averageViewPercentage": 65.84,
    "likes": 13,
    "comments": 0,
    "shares": 0,
@@ -664,11 +651,24 @@
    "titulo": "Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts"
   },
   {
+   "video": "Ca9xYUxCwsI",
+   "views": 1099,
+   "estimatedMinutesWatched": 208,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 70.23,
+   "likes": 29,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo #shorts"
+  },
+  {
    "video": "NGKQV57HYP8",
-   "views": 1080,
-   "estimatedMinutesWatched": 350,
+   "views": 1081,
+   "estimatedMinutesWatched": 351,
    "averageViewDuration": 30,
-   "averageViewPercentage": 79.56,
+   "averageViewPercentage": 79.59,
    "likes": 15,
    "comments": 0,
    "shares": 0,
@@ -690,6 +690,19 @@
    "titulo": "Final da Copa do Brasil em JOGO ÚNICO pela 1ª vez 🏆 #copadobrasil #shorts"
   },
   {
+   "video": "aia3x2YWqrg",
+   "views": 1068,
+   "estimatedMinutesWatched": 212,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 54.120000000000005,
+   "likes": 21,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts"
+  },
+  {
    "video": "4zVt8DUtoW0",
    "views": 1056,
    "estimatedMinutesWatched": 160,
@@ -703,30 +716,30 @@
    "titulo": "A Europa volta e tem BRASILEIRO em todo jogo grande 🇧🇷⚽ #shorts"
   },
   {
-   "video": "aia3x2YWqrg",
-   "views": 1056,
-   "estimatedMinutesWatched": 210,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 54.04,
-   "likes": 20,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts"
-  },
-  {
    "video": "Uz1fEuMplPs",
-   "views": 1049,
+   "views": 1053,
    "estimatedMinutesWatched": 215,
    "averageViewDuration": 20,
-   "averageViewPercentage": 57.46,
+   "averageViewPercentage": 57.47,
    "likes": 16,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Goleiro pegou 3 pênaltis e o Brasil CAIU 😳 #selecaobrasileira #shorts"
+  },
+  {
+   "video": "sNjeC0SNM_8",
+   "views": 1053,
+   "estimatedMinutesWatched": 183,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 52.72,
+   "likes": 11,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Palmeiras pega os \"BRASILEIROS\" da África amanhã 😳 #palmeiras #shorts"
   },
   {
    "video": "qHd_NldywgA",
@@ -781,24 +794,11 @@
    "titulo": "Por que a bola é PRETA E BRANCA? 📺⚽ Culpa da TV! #curiosidades #futebol #shorts"
   },
   {
-   "video": "57jHDz6AjG4",
-   "views": 1026,
-   "estimatedMinutesWatched": 171,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 68.5,
-   "likes": 22,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "Real meteu 4 no Arsenal com Vini no BANCO 😳 #realmadrid #shorts"
-  },
-  {
    "video": "3ArdlPhszHE",
-   "views": 1021,
-   "estimatedMinutesWatched": 197,
+   "views": 1023,
+   "estimatedMinutesWatched": 198,
    "averageViewDuration": 20,
-   "averageViewPercentage": 76.91,
+   "averageViewPercentage": 77.13,
    "likes": 15,
    "comments": 1,
    "shares": 0,
@@ -820,6 +820,19 @@
    "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts"
   },
   {
+   "video": "iqRHfSRCHkE",
+   "views": 1019,
+   "estimatedMinutesWatched": 102,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 50.75999999999999,
+   "likes": 7,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Tite deixa o Botafogo após 11 jogos e 8 pontos 😳 #botafogo #shorts"
+  },
+  {
    "video": "0USrwxNe-MI",
    "views": 1018,
    "estimatedMinutesWatched": 155,
@@ -833,24 +846,11 @@
    "titulo": "Quarta decide tudo: quem escapa do Z4? 😬 #brasileirao #shorts"
   },
   {
-   "video": "Ca9xYUxCwsI",
-   "views": 1016,
-   "estimatedMinutesWatched": 195,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 71.19,
-   "likes": 27,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo #shorts"
-  },
-  {
    "video": "RjvsgElfwYA",
-   "views": 1012,
-   "estimatedMinutesWatched": 252,
+   "views": 1013,
+   "estimatedMinutesWatched": 253,
    "averageViewDuration": 28,
-   "averageViewPercentage": 67.49,
+   "averageViewPercentage": 67.37,
    "likes": 9,
    "comments": 0,
    "shares": 0,
@@ -860,11 +860,11 @@
   },
   {
    "video": "XukThzBsA34",
-   "views": 1012,
+   "views": 1013,
    "estimatedMinutesWatched": 190,
    "averageViewDuration": 20,
    "averageViewPercentage": 55.89999999999999,
-   "likes": 18,
+   "likes": 19,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1,
@@ -963,6 +963,19 @@
    "titulo": "Goleiro segurou 8 segundos? ESCANTEIO 🧤⚽ #regras #arbitragem"
   },
   {
+   "video": "kJlsMQRlhtw",
+   "views": 908,
+   "estimatedMinutesWatched": 151,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 68.22,
+   "likes": 13,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "titulo": "Corinthians ainda pode ser REBAIXADO fora de campo 😳 #corinthians #shorts"
+  },
+  {
    "video": "l6egsmQcDj8",
    "views": 900,
    "estimatedMinutesWatched": 90,
@@ -974,46 +987,33 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts"
-  },
-  {
-   "video": "1_kE97mbdXE",
-   "views": 892,
-   "estimatedMinutesWatched": 72,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 71,
-   "likes": 5,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Tipos de GOLEIRO na pelada 🧤😂 Qual é o seu? #pelada #futebol #shorts"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 58724,
-   "estimatedMinutesWatched": 11945
+   "views": 58369,
+   "estimatedMinutesWatched": 11670
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 3110,
-   "estimatedMinutesWatched": 595
+   "views": 3122,
+   "estimatedMinutesWatched": 590
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 157,
-   "estimatedMinutesWatched": 47
+   "views": 138,
+   "estimatedMinutesWatched": 38
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 112,
-   "estimatedMinutesWatched": 22
+   "views": 118,
+   "estimatedMinutesWatched": 23
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 81,
-   "estimatedMinutesWatched": 16
+   "views": 75,
+   "estimatedMinutesWatched": 15
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -1022,8 +1022,8 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 17,
-   "estimatedMinutesWatched": 11
+   "views": 16,
+   "estimatedMinutesWatched": 10
   },
   {
    "insightTrafficSourceType": "EXT_URL",
