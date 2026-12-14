@@ -18,7 +18,9 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 12/12 (sáb) | 19h | Final do Clausura argentino: River 0 x 0 Rosario Central (4 x 2 pên.), La Plata | Almada (ex-Botafogo) decidiu; Di María do outro lado | rfc076 (vigia; publicado 13/12 ~00h08) |
 | 11/12 (sex) | — | Liminar libera Yuri Alberto do Corinthians (provisória; cabe recurso) | Desdobramento (recurso, novo clube) pode virar vídeo | rfc077 (13/12 11h30) |
 | 12/12 (sáb) | 14h30 | Málaga 0 x 6 Barcelona, dois gols de Gabriel Jesus | Brasileiro em alta | rfc078 (13/12 19h30) |
-| 16/12 (qua) | 13h | Final da Copa Intercontinental: PSG x Mamelodi Sundowns, Al Rayyan | Título mundial (Palmeiras eliminado na semifinal) | |
+| 13/12 (dom) | 17h | Real Madrid 5 x 0 Osasuna, golaço de Vini Jr. | Brasileiro em alta | rfc080 (14/12 19h30) |
+| 14/12 (seg) | — | Inter encaminha Jair Ventura para a Série B (sem anúncio oficial na manhã de 14/12) | Anúncio oficial só rende novo vídeo com fato novo | rfc079 (14/12 11h30) |
+| 16/12 (qua) | 13h | Final da Copa Intercontinental: PSG x Mamelodi Sundowns, Al Rayyan | Título mundial (Palmeiras eliminado na semifinal) | prévia de véspera: 15/12, 20h30–21h30 |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
 Além disso, o vigia olha todo dia: Champions, Libertadores, Premier League, LaLiga, brasileiros na Europa e polêmicas de arbitragem.
