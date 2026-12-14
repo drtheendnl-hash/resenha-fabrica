@@ -1,0 +1,9 @@
+# Créditos do rfc079
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto banco: imagem da matéria de flashscore.com.br (https://www.flashscore.com.br/noticias/internacional-encaminha-contratacao-de-jair-ventura-apos-eleicao-de-roberto-melo/4Y23exOh/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: jair ventura ganha força no inter após eleição de roberto melo | flashscore.com.br ventura deixou o vitória na
+- Foto melo: imagem da matéria de lance.com.br (https://www.lance.com.br/internacional/novo-presidente-do-inter-tem-acordo-encaminhado-com-tecnico-ex-corinthians-e-botafogo.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: presidente do inter encaminha acerto com técnico ex-corinthians e botafogo presidente eleito do inter
+- Foto curriculo: imagem da matéria de terra.com.br (https://www.terra.com.br/esportes/internacional/jair-ventura-e-o-novo-tecnico-do-internacional,d8faeee794a957b7b91f4f11cfa325fb45af588l.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: jair ventura é o novo técnico do internacional
+- Foto bone: imagem da matéria de itatiaia.com.br (https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/internacional/jair-ventura-ganha-forca-para-assumir-comando-tecnico-do-internacional-apos-eleicao/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: jair ventura ganha força para assumir comando técnico do internacional após eleição | rádio itatiaia
+- Foto arena: imagem da matéria de terra.com.br (https://www.terra.com.br/esportes/internacional/novo-presidente-do-internacional-tem-acerto-encaminhado-com-jair-ventura,7c77324358a6f6e1ebdf31097a68ce5bo1pywejy.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: novo presidente do internacional tem acerto encaminhado com jair ventura
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
