@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Short rfc080 — Real Madrid 5 x 0 Osasuna (LaLiga, 13/12/2026, jogo encerrado), golaço de Vini Jr.
 Fontes (conferidas em 14/12/2026):
-  - Placar 5 x 0 no Bernabéu; Mbappé (pênalti), Bernardo Silva, Güler, Vini Jr. e Espí: Metrópoles, ESPN, Brasil 247, Yahoo/OneFootball.
+  - Placar 5 x 0 no Bernabéu; Mbappé (pênalti), Bernardo Silva, Güler, Vini Jr. e Espí: Metrópoles, ESPN, Brasil 247, Yahoo/OneFootball; jogo também relatado por Real Madrid (oficial) e 101 Great Goals.
   - Gol do Vini de fora da área, no ângulo: Metrópoles, ESPN, Brasil 247. Passe dele para o 5º: ESPN, Metrópoles, Brasil 247.
   - Real 2º com 40 pontos, 8 atrás do Barcelona (48): Metrópoles, ESPN, Brasil 247.
 """
@@ -39,25 +39,8 @@ CFG = {
     "vinícius"
    ]
   },
-  "festa": {
-   "materia": [
-    "https://www.espn.com.br/futebol/laliga/artigo/_/id/17637623/real-madrid-atropela-osasuna-com-golaco-de-vini-jr-e-segue-perseguicao-ao-lider-barcelona",
-    "https://www.flashscore.com.br/noticias/real-madrid-atropela-osasuna-com-golaco-de-vini-jr-e-se-mantem-na-caca-ao-barcelona/04GyUg2E/"
-   ],
-   "exigir": [
-    "vini",
-    "vinícius"
-   ]
-  },
-  "time": {
-   "materia": [
-    "https://ncnews.com.br/2026/12/13/real-madrid-goleia-osasuna-5-0-la-liga-pressiona-barca/",
-    "https://www.espn.com.br/futebol/laliga/artigo/_/id/17637623/real-madrid-atropela-osasuna-com-golaco-de-vini-jr-e-segue-perseguicao-ao-lider-barcelona"
-   ],
-   "exigir": [
-    "real madrid"
-   ]
-  },
+  "festa": {"materia": ["https://www.101greatgoals.com/match-reports/real-madrid-5-0-osasuna-report-result-goals/", "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026"], "exigir": ["real madrid", "vini"]},
+  "time": {"materia": ["https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026", "https://www.101greatgoals.com/match-reports/real-madrid-5-0-osasuna-report-result-goals/"], "exigir": ["bernabéu", "real madrid"]},
   "gesto": {
    "materia": [
     "https://sports.yahoo.com/soccer/articles/vini-jr-scores-stunner-real-220900989.html",
@@ -85,7 +68,7 @@ CFG = {
  },
  "publicar": {
   "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
-  "descricao": "LaLiga, domingo (13/12): Real Madrid 5 x 0 Osasuna. Mbappé (pênalti), Bernardo Silva, Arda Güler, Vini Jr. e Espí marcaram. Vini fez o quarto de fora da área e deu o passe para o quinto. O Real tem 40 pontos, 8 atrás do Barcelona.\\n\\nDá pra buscar o Barça? Comenta 👇\\n\\nFontes: ESPN, Metrópoles, Brasil 247 e Yahoo Sports.\\nFotos: Flashscore, ESPN, NC News, Yahoo Sports e Brasil 247 (imagens ilustrativas).\\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
+  "descricao": "LaLiga, domingo (13/12): Real Madrid 5 x 0 Osasuna. Mbappé (pênalti), Bernardo Silva, Arda Güler, Vini Jr. e Espí marcaram. Vini fez o quarto de fora da área e deu o passe para o quinto. O Real tem 40 pontos, 8 atrás do Barcelona.\n\nDá pra buscar o Barça? Comenta 👇\n\nFontes: Real Madrid, ESPN, Metrópoles, Brasil 247 e Yahoo Sports.\nFotos: Flashscore, 101 Great Goals, Real Madrid, Yahoo Sports e Brasil 247.\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
   "tags": [
    "vini jr",
    "real madrid",

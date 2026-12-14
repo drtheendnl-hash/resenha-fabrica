@@ -47,12 +47,13 @@ CFG = {
     "presidente"
    ]
   },
-  "melo2": {
+ "curriculo": {
    "materia": [
-    "https://www.terra.com.br/esportes/internacional/roberto-melo-e-o-novo-presidente-do-internacional,a16d2408c39fb711122b7a65ea9e1d5980rleaq4.html"
+    "https://www.terra.com.br/esportes/internacional/jair-ventura-e-o-novo-tecnico-do-internacional,d8faeee794a957b7b91f4f11cfa325fb45af588l.html",
+    "https://br.bolavip.com/internacional/inter-contratacao-jair-ventura"
    ],
    "exigir": [
-    "roberto melo"
+    "ventura"
    ]
   },
   "bone": {
@@ -81,8 +82,8 @@ CFG = {
   "fala": "Jair Ventura é o nome certo pra subir o Inter? Comenta e segue o canal."
  },
  "publicar": {
-  "titulo": "Inter escolhe o técnico da Série B: Jair Ventura 😳 #internacional",
-  "descricao": "O Internacional tem acerto encaminhado com Jair Ventura para a Série B de 2027 (situação na manhã de 14/12, sem anúncio oficial). Roberto Melo foi eleito presidente no sábado (12/12) com 77,97% dos votos. Ventura saiu do Vitória em novembro e já comandou Atlético-GO e Avaí na Série B.\\n\\nÉ o nome certo? Comenta 👇\\n\\nFontes: Itatiaia, Lance!, Flashscore, Terra e Bolavip.\\nFotos: Flashscore, Lance!, Terra, Itatiaia e Bolavip (imagens ilustrativas).\\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
+  "titulo": "Inter escolhe o técnico: Jair Ventura 😳 #internacional #shorts",
+  "descricao": "O Internacional tem acerto encaminhado com Jair Ventura para a Série B de 2027 (situação na manhã de 14/12, sem anúncio oficial). Roberto Melo foi eleito presidente no sábado (12/12) com 77,97% dos votos. Ventura saiu do Vitória em novembro e já comandou Atlético-GO e Avaí na Série B.\n\nÉ o nome certo? Comenta 👇\n\nFontes: Itatiaia, Lance!, Flashscore, Terra e Bolavip.\nFotos: Flashscore, Lance!, Terra, Itatiaia e Bolavip (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos.",
   "tags": [
    "internacional",
    "inter",
