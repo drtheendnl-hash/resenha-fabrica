@@ -73,6 +73,7 @@ CFG = {
     "https://www.nmas.com.mx/deportes/psg-vs-mamelodi-sundowns-cuando-se-juega-la-final-de-la-copa-intercontinentalfifa-2026/",
     "https://www.sortiraparis.com/en/what-to-do-in-paris/psg/articles/360294-psg-will-face-mamelodi-sundowns-in-the-2026-intercontinental-cup-final"
    ],
+   "q": "Paris Saint-Germain Luis Enrique team celebrating",
    "exigir": [
     "paris saint-germain",
     "psg"
