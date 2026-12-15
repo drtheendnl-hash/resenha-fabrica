@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc081. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8, 26.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5], [21.05, 25.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.ver,K.am,K.azul];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["O Arsenal estava seis jogos sem ganhar, e o Bruno Guimarães fez gol na volta da vitória.", "vitória"], ["Foi quatro a um no Bournemouth, no domingo, no Emirates.", "quatro"], ["Havertz abriu de pênalti, o Hill empatou, e o Ødegaard virou, também de pênalti.", "virou"], ["Aí o Bruno Guimarães completou o rebote do goleiro e fez o terceiro. O Ødegaard fechou.", "rebote"], ["O Arsenal foi a trinta e quatro pontos e abriu seis de vantagem sobre o City.", "seis"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function c0(t,l,u){quadro('bruno',u,t,'rgba(255,65,51,.3)',.5,'ars',.2);selo(1,'ARSENAL',K.verm||K.azul,170);
+texto('BRUNO G. NO GOL',390,1,100,K.am,14);texto('6 JOGOS SEM GANHAR',1340,p(u,.3,.45),84,K.giz,12);rodape();}
+function c1(t,l,u){quadro('time',u,t,'rgba(255,65,51,.25)',.5,'ars',.25);selo(1,'PREMIER LEAGUE',K.azul,170);
+texto('4 x 1',390,p(u,.1,.25),170,K.am,16);texto('NO BOURNEMOUTH',1340,p(u,.4,.55),90,K.giz,12);rodape();}
+function c2(t,l,u){quadro('pen',u,t,'rgba(255,65,51,.25)',.5,'ars',.25);selo(1,'PÊNALTIS',K.ver,170);
+texto('HAVERTZ + ØDEGAARD',390,p(u,.05,.2),88,K.am,14);texto('DE PÊNALTI',1340,p(u,.5,.65),100,K.giz,10);rodape();}
+function c3(t,l,u){quadro('gol',u,t,'rgba(255,200,0,.25)',.55,'ars',.2);selo(1,'BRUNO GUIMARÃES',K.azul,170);
+texto('NO REBOTE',390,p(u,.25,.4),124,K.am,14);texto('3 x 1 DO ARSENAL',1340,p(u,.6,.75),84,K.giz,10);rodape();}
+function c4(t,l,u){quadro('tab',u,t,'rgba(255,65,51,.25)',.5,'ars',.2);selo(1,'TABELA',K.ver,170);
+texto('34 PONTOS',390,p(u,.1,.25),130,K.am,14);texto('+6 SOBRE O CITY',1340,p(u,.55,.7),90,K.giz,12);rodape();}
+const CENAS=[c0,c1,c2,c3,c4];
+iniciarPecas(["ars", "bruno", "time", "pen", "gol", "tab"]);
+</script></body></html>
