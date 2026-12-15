@@ -49,8 +49,8 @@ CFG = {
   },
   "pen": {
    "materia": [
-    "https://abcdoabc.com.br/arsenal-goleia-bournemouth-vantagem-ingles/",
-    "https://www.oliberal.com/esportes/bruno-guimaraes-marca-e-arsenal-goleia-bournemouth-pela-premier-league-1.1203979"
+    "https://www.flashscore.com.br/noticias/futebol-premier-league-bruno-guimaraes-marca-arsenal-goleia-e-abre-6-pontos-na-lideranca-na-premier-league/CEOQEhfA/",
+    "https://br.soccerway.com/noticias/futebol-premier-league-bruno-guimaraes-marca-arsenal-goleia-e-abre-6-pontos-na-lideranca-na-premier-league/CEOQEhfA/"
    ],
    "exigir": [
     "arsenal"
