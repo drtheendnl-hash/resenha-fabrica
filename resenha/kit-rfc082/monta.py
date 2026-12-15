@@ -68,8 +68,10 @@ CFG = {
   "psg": {
    "materia": [
     "https://www.afrik-foot.com/en-za/who-are-psg-sundowns-intercontinental-cup-final-opponents",
-    "https://www.sortiraparis.com/en/what-to-do-in-paris/psg/articles/360294-psg-will-face-mamelodi-sundowns-in-the-2026-intercontinental-cup-final",
-    "https://www.psg.fr/en/content/paris-saint-germain-to-face-mamelodi-sundowns-in-intercontinental-cup-final"
+    "https://fr.hespress.com/500204-le-psg-face-a-mamelodi-sundowns-pour-conserver-sa-couronne-intercontinentale.html",
+    "https://www.psg.fr/content/le-psg-affrontera-les-mamelodi-sundowns-en-finale-de-la-coupe-intercontinentale-psg-fifa-coupe-intercontinentale-2026-2027",
+    "https://www.nmas.com.mx/deportes/psg-vs-mamelodi-sundowns-cuando-se-juega-la-final-de-la-copa-intercontinentalfifa-2026/",
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/psg/articles/360294-psg-will-face-mamelodi-sundowns-in-the-2026-intercontinental-cup-final"
    ],
    "exigir": [
     "paris saint-germain",
