@@ -22,6 +22,8 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 14/12 (seg) | — | Inter encaminha Jair Ventura para a Série B (sem anúncio oficial na manhã de 14/12) | Anúncio oficial só rende novo vídeo com fato novo | rfc079 (14/12 11h30) |
 | 16/12 (qua) | 13h | Final da Copa Intercontinental: PSG x Mamelodi Sundowns, Al Rayyan | Título mundial (Palmeiras eliminado na semifinal) | rfc082 (prévia de véspera, agendada 15/12 20h45) |
 | 13/12 (dom) | 11h | Arsenal 4 x 1 Bournemouth, gol de Bruno Guimarães | Brasileiro em alta | rfc081 (15/12 11h30) |
+| 15/12 (ter) | — | TRT-2 suspende (provisório) a rescisão de Yuri Alberto com o Corinthians | Mérito não julgado; novidade pode virar vídeo | rfc083 (16/12 11h30) |
+| 31/12 (qui) | — | Fim do contrato de Neymar com o Santos (renovação não anunciada em 16/12) | Anúncio oficial rende vídeo | rfc084 (16/12 19h30) |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
 Além disso, o vigia olha todo dia: Champions, Libertadores, Premier League, LaLiga, brasileiros na Europa e polêmicas de arbitragem.
