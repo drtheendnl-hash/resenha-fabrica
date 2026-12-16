@@ -31,7 +31,6 @@ CFG = {
  "retratos": {
   "a": {
    "materia": [
-    "https://jornaldaorla.com.br/noticias/santos-avanca-para-manter-neymar-apos-temporada-de-21-participacoes-em-gols/",
     "https://somosfanaticos.fans/br/futebol-brasileiro/santos/neymar-futuro-carreira"
    ],
    "exigir": [
@@ -40,8 +39,7 @@ CFG = {
   },
   "b": {
    "materia": [
-    "https://www.lance.com.br/santos/santos-encaminha-renovacao-com-neymar-ate-2027.html",
-    "https://www.cnnbrasil.com.br/esportes/futebol/santos/ele-fica-santos-anuncia-renovacao-com-neymar-ate-dezembro-de-2026/"
+    "https://www.lance.com.br/santos/santos-encaminha-renovacao-com-neymar-ate-2027.html"
    ],
    "exigir": [
     "neymar"
@@ -65,8 +63,8 @@ CFG = {
   },
   "e": {
    "materia": [
-    "https://somosfanaticos.fans/br/futebol-brasileiro/santos/neymar-futuro-carreira",
-    "https://www.cnnbrasil.com.br/esportes/futebol/santos/ele-fica-santos-anuncia-renovacao-com-neymar-ate-dezembro-de-2026/"
+    "https://www.cnnbrasil.com.br/esportes/futebol/santos/ele-fica-santos-anuncia-renovacao-com-neymar-ate-dezembro-de-2026/",
+    "https://jornaldaorla.com.br/noticias/santos-avanca-para-manter-neymar-apos-temporada-de-21-participacoes-em-gols/"
    ],
    "exigir": [
     "neymar"
