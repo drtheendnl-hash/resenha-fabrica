@@ -1,20 +1,40 @@
 {
- "gerado_em": "2026-12-15T08:40:29+00:00",
+ "gerado_em": "2026-12-16T05:02:02+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "109",
-  "views_total": "80608",
-  "videos": "80"
+  "inscritos": "111",
+  "views_total": "82778",
+  "videos": "82"
  },
  "avisos": [],
  "videos": {
+  "sBGwr17CIc4": {
+   "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts",
+   "publicado": "2026-12-15T22:00:19Z",
+   "privacidade": "public",
+   "duracao": "PT32S",
+   "views_total": 1097,
+   "likes_total": 10,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "24XvMcStWps": {
+   "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts",
+   "publicado": "2026-12-15T14:30:06Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
+   "views_total": 902,
+   "likes_total": 10,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "HJD61u4nrcY": {
    "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
    "publicado": "2026-12-14T21:45:17Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 876,
+   "views_total": 884,
    "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -24,7 +44,7 @@
    "publicado": "2026-12-14T13:45:15Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 989,
+   "views_total": 1043,
    "likes_total": 7,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -34,47 +54,77 @@
    "publicado": "2026-12-13T20:45:22Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1173,
+   "views_total": 1183,
    "likes_total": 17,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1079,
+    "estimatedMinutesWatched": 132,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 52.849999999999994,
+    "subscribersGained": 3,
+    "likes": 15,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "2moXjn0L4lE": {
    "titulo": "Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts",
    "publicado": "2026-12-13T13:07:52Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1099,
+   "views_total": 1116,
    "likes_total": 11,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1067,
+    "estimatedMinutesWatched": 159,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 66.71,
+    "subscribersGained": 1,
+    "likes": 10,
+    "comments": 0,
+    "shares": 1
+   }
   },
   "HBarVzKAFcg": {
    "titulo": "O ex-Botafogo que o Fla queria decidiu o título 😳 #river #shorts",
    "publicado": "2026-12-13T03:09:12Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1025,
+   "views_total": 1024,
    "likes_total": 13,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1027,
+    "estimatedMinutesWatched": 140,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 54.61,
+    "subscribersGained": 0,
+    "likes": 13,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "gaX-XJzDkFA": {
    "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shorts",
    "publicado": "2026-12-12T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 1088,
-   "likes_total": 19,
+   "views_total": 1111,
+   "likes_total": 20,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 948,
-    "estimatedMinutesWatched": 129,
+    "views": 1023,
+    "estimatedMinutesWatched": 140,
     "averageViewDuration": 18,
-    "averageViewPercentage": 69.39,
+    "averageViewPercentage": 69.43,
     "subscribersGained": 0,
-    "likes": 14,
+    "likes": 16,
     "comments": 0,
     "shares": 0
    }
@@ -84,15 +134,15 @@
    "publicado": "2026-12-12T20:17:44Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 1055,
+   "views_total": 1062,
    "likes_total": 9,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1025,
-    "estimatedMinutesWatched": 215,
+    "views": 1047,
+    "estimatedMinutesWatched": 218,
     "averageViewDuration": 20,
-    "averageViewPercentage": 67.6,
+    "averageViewPercentage": 67.28,
     "subscribersGained": 0,
     "likes": 9,
     "comments": 3,
@@ -104,17 +154,17 @@
    "publicado": "2026-12-12T14:30:28Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 1112,
+   "views_total": 1116,
    "likes_total": 22,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1063,
-    "estimatedMinutesWatched": 164,
+    "views": 1105,
+    "estimatedMinutesWatched": 170,
     "averageViewDuration": 15,
-    "averageViewPercentage": 60.870000000000005,
+    "averageViewPercentage": 60.9,
     "subscribersGained": 1,
-    "likes": 20,
+    "likes": 22,
     "comments": 0,
     "shares": 0
    }
@@ -129,8 +179,8 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1098,
-    "estimatedMinutesWatched": 187,
+    "views": 1103,
+    "estimatedMinutesWatched": 188,
     "averageViewDuration": 16,
     "averageViewPercentage": 52.300000000000004,
     "subscribersGained": 0,
@@ -144,17 +194,17 @@
    "publicado": "2026-12-11T14:30:12Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1077,
+   "views_total": 1079,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1039,
-    "estimatedMinutesWatched": 173,
+    "views": 1052,
+    "estimatedMinutesWatched": 176,
     "averageViewDuration": 20,
-    "averageViewPercentage": 66.99,
+    "averageViewPercentage": 67.32,
     "subscribersGained": 3,
-    "likes": 16,
+    "likes": 17,
     "comments": 0,
     "shares": 0
    }
@@ -169,7 +219,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1300,
+    "views": 1302,
     "estimatedMinutesWatched": 226,
     "averageViewDuration": 20,
     "averageViewPercentage": 68.71,
@@ -189,10 +239,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1127,
+    "views": 1131,
     "estimatedMinutesWatched": 212,
     "averageViewDuration": 20,
-    "averageViewPercentage": 69.91,
+    "averageViewPercentage": 69.74,
     "subscribersGained": 2,
     "likes": 29,
     "comments": 1,
@@ -204,17 +254,17 @@
    "publicado": "2026-12-09T23:05:24Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 1083,
+   "views_total": 1084,
    "likes_total": 22,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1075,
-    "estimatedMinutesWatched": 213,
+    "views": 1081,
+    "estimatedMinutesWatched": 214,
     "averageViewDuration": 17,
-    "averageViewPercentage": 54.02,
+    "averageViewPercentage": 54.03,
     "subscribersGained": 2,
-    "likes": 21,
+    "likes": 22,
     "comments": 1,
     "shares": 0
    }
@@ -259,32 +309,12 @@
     "shares": 0
    }
   },
-  "sBGwr17CIc4": {
-   "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts",
-   "publicado": "2026-12-15T08:33:45Z",
-   "privacidade": "private",
-   "duracao": "PT32S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
-  "24XvMcStWps": {
-   "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts",
-   "publicado": "2026-12-15T08:33:25Z",
-   "privacidade": "private",
-   "duracao": "PT29S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
   "Sr18vsCoaYE": {
    "titulo": "A final da Copa do Brasil, versão resenha 😂 Palmeiras 2x1 Grêmio #palmeiras #shorts",
    "publicado": "2026-12-09T10:50:31Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1108,
+   "views_total": 1109,
    "likes_total": 13,
    "comentarios_total": 2,
    "fonte": "data_api",
@@ -292,7 +322,7 @@
     "views": 1108,
     "estimatedMinutesWatched": 184,
     "averageViewDuration": 15,
-    "averageViewPercentage": 56.88999999999999,
+    "averageViewPercentage": 56.879999999999995,
     "subscribersGained": 8,
     "likes": 13,
     "comments": 1,
@@ -312,7 +342,7 @@
     "views": 2130,
     "estimatedMinutesWatched": 499,
     "averageViewDuration": 20,
-    "averageViewPercentage": 62.27,
+    "averageViewPercentage": 62.23,
     "subscribersGained": 3,
     "likes": 40,
     "comments": 0,
@@ -324,7 +354,7 @@
    "publicado": "2026-12-08T14:30:23Z",
    "privacidade": "public",
    "duracao": "PT35S",
-   "views_total": 1053,
+   "views_total": 1054,
    "likes_total": 16,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -374,15 +404,15 @@
    "publicado": "2026-12-07T14:30:04Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1038,
+   "views_total": 1040,
    "likes_total": 15,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1023,
-    "estimatedMinutesWatched": 198,
+    "views": 1032,
+    "estimatedMinutesWatched": 200,
     "averageViewDuration": 20,
-    "averageViewPercentage": 77.13,
+    "averageViewPercentage": 77.14,
     "subscribersGained": 3,
     "likes": 15,
     "comments": 1,
@@ -637,17 +667,7 @@
    "views_total": 971,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 971,
-    "estimatedMinutesWatched": 165,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 65.8,
-    "subscribersGained": 2,
-    "likes": 8,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "6-zVhKKv668": {
    "titulo": "Goleiro pode fazer gol com a mão? 🧤🤔 #regrasdofutebol #shorts",
@@ -657,17 +677,7 @@
    "views_total": 974,
    "likes_total": 7,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 974,
-    "estimatedMinutesWatched": 135,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 57.31,
-    "subscribersGained": 1,
-    "likes": 7,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "TFeIAbEPtaY": {
    "titulo": "O gol do tetra, versão resenha 😂 Palmeiras 1x0 Estudiantes #palmeiras #shorts",
@@ -779,10 +789,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1029,
+    "views": 1030,
     "estimatedMinutesWatched": 142,
     "averageViewDuration": 16,
-    "averageViewPercentage": 57.47,
+    "averageViewPercentage": 57.34,
     "subscribersGained": 3,
     "likes": 12,
     "comments": 1,
@@ -839,13 +849,13 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1018,
-    "estimatedMinutesWatched": 253,
+    "views": 1020,
+    "estimatedMinutesWatched": 255,
     "averageViewDuration": 28,
-    "averageViewPercentage": 67.17,
+    "averageViewPercentage": 67.23,
     "subscribersGained": 0,
     "likes": 9,
-    "comments": 0,
+    "comments": 1,
     "shares": 0
    }
   },
@@ -864,7 +874,7 @@
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 666,
+   "views_total": 667,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -899,10 +909,10 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1253,
+    "views": 1256,
     "estimatedMinutesWatched": 243,
     "averageViewDuration": 21,
-    "averageViewPercentage": 72.45,
+    "averageViewPercentage": 72.44,
     "subscribersGained": 1,
     "likes": 21,
     "comments": 3,
@@ -924,15 +934,15 @@
    "publicado": "2026-11-22T17:50:24Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1333,
+   "views_total": 1334,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1331,
+    "views": 1332,
     "estimatedMinutesWatched": 248,
     "averageViewDuration": 19,
-    "averageViewPercentage": 68.85,
+    "averageViewPercentage": 68.8,
     "subscribersGained": 3,
     "likes": 17,
     "comments": 0,
@@ -984,7 +994,7 @@
    "publicado": "2026-11-21T15:17:15Z",
    "privacidade": "public",
    "duracao": "PT40S",
-   "views_total": 1358,
+   "views_total": 1359,
    "likes_total": 13,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -1167,17 +1177,7 @@
    "views_total": 1010,
    "likes_total": 8,
    "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1010,
-    "estimatedMinutesWatched": 402,
-    "averageViewDuration": 49,
-    "averageViewPercentage": 107.01,
-    "subscribersGained": 0,
-    "likes": 8,
-    "comments": 2,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "T7WIaQVrltE": {
    "titulo": "Goleiro segurou 8 segundos? ESCANTEIO 🧤⚽ #regras #arbitragem",
@@ -1194,7 +1194,7 @@
    "publicado": "2026-11-16T17:50:39Z",
    "privacidade": "public",
    "duracao": "PT38S",
-   "views_total": 1088,
+   "views_total": 1089,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api"
