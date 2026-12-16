@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc085. Fontes no monta.py.
+const RR=/*RR*/[0.0, 4.0, 9.0, 13.0, 21.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 3.7], [4.25, 8.7], [9.25, 12.7], [13.25, 20.7]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.am,K.azul,K.ver,K.am,K.azul];
+const TRANS=['flash','faixa','glitch','faixa','faixa'];
+const LEG=[["O time que eliminou o Palmeiras não segurou o PSG.", "PSG"], ["Ferran Torres abriu o placar no fim do primeiro tempo, com passe de Nuno Mendes.", "Ferran"], ["No fim do segundo, Ndjantou fez dois a zero e matou a final.", "dois"], ["Com Marquinhos na zaga, o PSG leva a Intercontinental pelo segundo ano seguido. No ano passado, a vítima foi o Flamengo.", "seguido"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function c0(t,l,u){quadro('acao',u,t,'rgba(47,107,255,.3)',.45,'psg',.3);selo(1,'ACABOU',K.ver,170);
+texto('ELIMINOU O PALMEIRAS',390,1,84,K.am,14);texto('MAS NÃO O PSG',1340,p(u,.3,.45),100,K.giz,12);rodape();}
+function c1(t,l,u){quadro('ferran',u,t,'rgba(47,107,255,.25)',.35,'psg',.2);selo(1,'1º GOL',K.azul,170);
+texto('FERRAN TORRES',390,p(u,.05,.2),104,K.am,14);texto('PSG 1 x 0',1340,p(u,.45,.6),120,K.giz,12);rodape();}
+function c2(t,l,u){quadro('festa',u,t,'rgba(255,200,0,.25)',.55,'psg',.4);selo(1,'2º GOL',K.ver,170);
+texto('NDJANTOU',390,p(u,.1,.25),130,K.am,16);texto('PSG 2 x 0 MAMELODI',1340,p(u,.3,.45),90,K.giz,10);rodape();}
+function c3(t,l,u){quadro('marq',u,t,'rgba(255,200,0,.25)',.3,'psg',.2);selo(1,'CAMPEÃO',K.azul,170);
+texto('BI SEGUIDO',390,p(u,.2,.35),130,K.am,14);texto('2025: FLAMENGO',1340,p(u,.65,.8),96,K.giz,10);rodape();}
+const CENAS=[c0,c1,c2,c3];
+iniciarPecas(["psg", "mam", "acao", "ferran", "festa", "marq"]);
+</script></body></html>
