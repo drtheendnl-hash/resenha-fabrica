@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-16T20:18:01+00:00",
+ "gerado_em": "2026-12-17T17:13:29+00:00",
  "periodo": {
-  "startDate": "2026-11-18",
-  "endDate": "2026-12-15"
+  "startDate": "2026-11-19",
+  "endDate": "2026-12-16"
  },
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "115",
-  "views_total": "84997",
-  "videos": "84"
+  "inscritos": "119",
+  "views_total": "88346",
+  "videos": "86"
  },
  "por_dia": [
-  {
-   "day": "2026-11-18",
-   "views": 3763,
-   "estimatedMinutesWatched": 969,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 84.95,
-   "likes": 40,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 6,
-   "subscribersLost": 4
-  },
   {
    "day": "2026-11-19",
    "views": 3045,
@@ -304,7 +292,7 @@
    "views": 4117,
    "estimatedMinutesWatched": 653,
    "averageViewDuration": 17,
-   "averageViewPercentage": 62.4,
+   "averageViewPercentage": 62.419999999999995,
    "likes": 60,
    "comments": 4,
    "shares": 0,
@@ -338,15 +326,15 @@
  ],
  "total": [
   {
-   "views": 68027,
-   "estimatedMinutesWatched": 13071,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 64.87,
-   "likes": 998,
+   "views": 64264,
+   "estimatedMinutesWatched": 12101,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 63.65,
+   "likes": 958,
    "comments": 56,
    "shares": 10,
-   "subscribersGained": 113,
-   "subscribersLost": 20
+   "subscribersGained": 107,
+   "subscribersLost": 16
   }
  ],
  "por_video": [
@@ -401,19 +389,6 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shorts"
-  },
-  {
-   "video": "XdZYJK15GmI",
-   "views": 1369,
-   "estimatedMinutesWatched": 331,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 75.18,
-   "likes": 18,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 4,
-   "subscribersLost": 0,
-   "titulo": "Os 5 MAIORES MICOS da semana no futebol 🤡 O #1 é inacreditável #futebol #resenha"
   },
   {
    "video": "l7s_3qMiucw",
@@ -598,19 +573,6 @@
    "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts"
   },
   {
-   "video": "auVfCpWJ7cA",
-   "views": 1151,
-   "estimatedMinutesWatched": 266,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 62.83,
-   "likes": 11,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Vini fez 3 em 21 MINUTOS 🔥 Brasil 7x0 Singapura #vinijr #seleção"
-  },
-  {
    "video": "ph7xnLZqCnQ",
    "views": 1137,
    "estimatedMinutesWatched": 233,
@@ -654,7 +616,7 @@
    "views": 1117,
    "estimatedMinutesWatched": 171,
    "averageViewDuration": 15,
-   "averageViewPercentage": 60.94,
+   "averageViewPercentage": 60.97,
    "likes": 22,
    "comments": 0,
    "shares": 0,
@@ -674,19 +636,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "Palmeiras pega os \"BRASILEIROS\" da África amanhã 😳 #palmeiras #shorts"
-  },
-  {
-   "video": "ctIZ5EFUzxM",
-   "views": 1110,
-   "estimatedMinutesWatched": 185,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 67.42,
-   "likes": 15,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "Por que a vitória vale 3 pontos? 🤔⚽ #curiosidades #futebol"
   },
   {
    "video": "Sr18vsCoaYE",
@@ -732,7 +681,7 @@
    "views": 1089,
    "estimatedMinutesWatched": 153,
    "averageViewDuration": 18,
-   "averageViewPercentage": 69.41,
+   "averageViewPercentage": 69.54,
    "likes": 19,
    "comments": 0,
    "shares": 0,
@@ -797,7 +746,7 @@
    "views": 1054,
    "estimatedMinutesWatched": 220,
    "averageViewDuration": 20,
-   "averageViewPercentage": 67.03,
+   "averageViewPercentage": 66.98,
    "likes": 9,
    "comments": 3,
    "shares": 0,
@@ -985,7 +934,7 @@
    "shares": 0,
    "subscribersGained": 1,
    "subscribersLost": 0,
-   "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts"
+   "titulo": null
   },
   {
    "video": "HgIFDuWRHwo",
@@ -999,32 +948,71 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Inter escolhe o técnico: Jair Ventura 😳 #internacional #shorts"
+  },
+  {
+   "video": "x0l8fzUgi08",
+   "views": 984,
+   "estimatedMinutesWatched": 214,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 58.71999999999999,
+   "likes": 16,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 4,
+   "subscribersLost": 0,
+   "titulo": null
+  },
+  {
+   "video": "6-zVhKKv668",
+   "views": 974,
+   "estimatedMinutesWatched": 135,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 57.31,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Goleiro pode fazer gol com a mão? 🧤🤔 #regrasdofutebol #shorts"
+  },
+  {
+   "video": "UgHve2TTVmc",
+   "views": 971,
+   "estimatedMinutesWatched": 165,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 65.8,
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 64225,
-   "estimatedMinutesWatched": 12303
+   "views": 60662,
+   "estimatedMinutesWatched": 11396
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 3341,
-   "estimatedMinutesWatched": 610
+   "views": 3151,
+   "estimatedMinutesWatched": 560
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 148,
+   "views": 147,
    "estimatedMinutesWatched": 30
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 128,
-   "estimatedMinutesWatched": 34
+   "views": 107,
+   "estimatedMinutesWatched": 22
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 78,
+   "views": 75,
    "estimatedMinutesWatched": 14
   },
   {
@@ -1034,7 +1022,7 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 21,
+   "views": 20,
    "estimatedMinutesWatched": 10
   },
   {
@@ -1049,7 +1037,7 @@
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
-   "views": 4,
+   "views": 5,
    "estimatedMinutesWatched": 1
   },
   {

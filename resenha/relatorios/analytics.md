@@ -1,15 +1,15 @@
-# Analytics Resenha FC — 2026-11-18 a 2026-12-15
+# Analytics Resenha FC — 2026-11-19 a 2026-12-16
 
-Gerado em 2026-12-16T20:18:01+00:00. 115 inscritos, 84 vídeos.
+Gerado em 2026-12-17T17:13:29+00:00. 119 inscritos, 86 vídeos.
 
 ## Resumo do período
 
-- Visualizações: 68027
-- Minutos assistidos: 13071
-- Duração média de visualização (s): 21
-- Percentual médio assistido: 64.87
-- Inscritos ganhos / perdidos: 113 / 20
-- Curtidas / comentários / compartilhamentos: 998 / 56 / 10
+- Visualizações: 64264
+- Minutos assistidos: 12101
+- Duração média de visualização (s): 20
+- Percentual médio assistido: 63.65
+- Inscritos ganhos / perdidos: 107 / 16
+- Curtidas / comentários / compartilhamentos: 958 / 56 / 10
 
 ## Vídeos por visualizações
 
@@ -19,7 +19,6 @@ Gerado em 2026-12-16T20:18:01+00:00. 115 inscritos, 84 vídeos.
 | SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts | 2100 | 85.19 | 29 | 2 |
 | Palmeiras campeão da Libertadores e a semana não acabou 🏆 #palmeiras # | 1419 | 69.2 | 24 | 2 |
 | Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shor | 1375 | 80.42 | 22 | 1 |
-| Os 5 MAIORES MICOS da semana no futebol 🤡 O #1 é inacreditável #futebo | 1369 | 75.18 | 26 | 4 |
 | Palmeiras APAGOU e o Flamengo pode ser campeão NA CASA DELE 😱 #palmeir | 1362 | 50.41 | 20 | 3 |
 | A SEMANA MAIS LOUCA DO PALMEIRAS: Flamengo hoje e final da Libertadore | 1358 | 86.93 | 34 | 5 |
 | Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts | 1338 | 73.11 | 21 | 1 |
@@ -34,23 +33,24 @@ Gerado em 2026-12-16T20:18:01+00:00. 115 inscritos, 84 vídeos.
 | Palmeiras PENTA da Copa do Brasil: 2 x 1 no Grêmio 🏆 #copadobrasil #sh | 1158 | 67.83 | 18 | 1 |
 | Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shor | 1156 | 69.6 | 20 | 2 |
 | Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts | 1151 | 58.86 | 18 | 0 |
-| Vini fez 3 em 21 MINUTOS 🔥 Brasil 7x0 Singapura #vinijr #seleção | 1151 | 62.83 | 21 | 0 |
 | PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #short | 1137 | 58.81000000000001 | 21 | 3 |
 | Flamengo campeão está SEM técnico 😳 #flamengo #shorts | 1133 | 69.89 | 20 | 2 |
 | INTER NO Z4! A rodada que mexeu no rebaixamento 😱 #shorts | 1132 | 73.94 | 29 | 1 |
-| Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo #shorts | 1117 | 60.94 | 15 | 1 |
+| Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo #shorts | 1117 | 60.97 | 15 | 1 |
 | Palmeiras pega os "BRASILEIROS" da África amanhã 😳 #palmeiras #shorts | 1115 | 52.35999999999999 | 16 | 0 |
+| A final da Copa do Brasil, versão resenha 😂 Palmeiras 2x1 Grêmio #palm | 1108 | 56.879999999999995 | 15 | 8 |
+| Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts | 1105 | 67.23 | 18 | 1 |
 
 ## Origem do tráfego
 
-- SHORTS: 64225 views
-- YT_SEARCH: 3341 views
-- SUBSCRIBER: 148 views
-- YT_CHANNEL: 128 views
-- YT_OTHER_PAGE: 78 views
+- SHORTS: 60662 views
+- YT_SEARCH: 3151 views
+- SUBSCRIBER: 147 views
+- YT_CHANNEL: 107 views
+- YT_OTHER_PAGE: 75 views
 - RELATED_VIDEO: 57 views
-- NO_LINK_OTHER: 21 views
+- NO_LINK_OTHER: 20 views
 - EXT_URL: 15 views
 - NOTIFICATION: 9 views
-- PLAYLIST: 4 views
+- PLAYLIST: 5 views
 - SOUND_PAGE: 1 views

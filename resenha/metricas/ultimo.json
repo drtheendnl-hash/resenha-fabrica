@@ -1,21 +1,41 @@
 {
- "gerado_em": "2026-12-16T20:18:01+00:00",
+ "gerado_em": "2026-12-17T17:13:29+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "115",
-  "views_total": "84997",
-  "videos": "84"
+  "inscritos": "119",
+  "views_total": "88346",
+  "videos": "86"
  },
  "avisos": [],
  "videos": {
+  "Fm-n0y-t6WY": {
+   "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras",
+   "publicado": "2026-12-17T14:09:30Z",
+   "privacidade": "public",
+   "duracao": "PT25S",
+   "views_total": 223,
+   "likes_total": 3,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "geH_jvRBloY": {
+   "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts",
+   "publicado": "2026-12-16T22:30:37Z",
+   "privacidade": "public",
+   "duracao": "PT25S",
+   "views_total": 1066,
+   "likes_total": 16,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "2WfyAjpizFI": {
    "titulo": "Quem tirou o Palmeiras não segurou o PSG 🏆 #psg #shorts",
    "publicado": "2026-12-16T18:06:48Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 572,
-   "likes_total": 16,
+   "views_total": 1147,
+   "likes_total": 18,
    "comentarios_total": 1,
    "fonte": "data_api"
   },
@@ -24,8 +44,8 @@
    "publicado": "2026-12-16T14:07:33Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 432,
-   "likes_total": 13,
+   "views_total": 962,
+   "likes_total": 20,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -34,7 +54,7 @@
    "publicado": "2026-12-15T22:00:19Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 1248,
+   "views_total": 1296,
    "likes_total": 14,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -44,8 +64,8 @@
    "publicado": "2026-12-15T14:30:06Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 906,
-   "likes_total": 10,
+   "views_total": 1001,
+   "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -54,7 +74,7 @@
    "publicado": "2026-12-14T21:45:17Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1028,
+   "views_total": 1030,
    "likes_total": 16,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -64,8 +84,8 @@
    "publicado": "2026-12-14T13:45:15Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 1046,
-   "likes_total": 8,
+   "views_total": 1062,
+   "likes_total": 9,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
@@ -84,7 +104,7 @@
    "publicado": "2026-12-13T20:45:22Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1185,
+   "views_total": 1186,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -104,7 +124,7 @@
    "publicado": "2026-12-13T13:07:52Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1133,
+   "views_total": 1140,
    "likes_total": 11,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -144,7 +164,7 @@
    "publicado": "2026-12-12T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 1129,
+   "views_total": 1134,
    "likes_total": 20,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -152,7 +172,7 @@
     "views": 1089,
     "estimatedMinutesWatched": 153,
     "averageViewDuration": 18,
-    "averageViewPercentage": 69.41,
+    "averageViewPercentage": 69.54,
     "subscribersGained": 0,
     "likes": 19,
     "comments": 0,
@@ -172,7 +192,7 @@
     "views": 1054,
     "estimatedMinutesWatched": 220,
     "averageViewDuration": 20,
-    "averageViewPercentage": 67.03,
+    "averageViewPercentage": 66.98,
     "subscribersGained": 0,
     "likes": 9,
     "comments": 3,
@@ -192,7 +212,7 @@
     "views": 1117,
     "estimatedMinutesWatched": 171,
     "averageViewDuration": 15,
-    "averageViewPercentage": 60.94,
+    "averageViewPercentage": 60.97,
     "subscribersGained": 1,
     "likes": 22,
     "comments": 0,
@@ -218,6 +238,16 @@
     "comments": 0,
     "shares": 0
    }
+  },
+  "q9Eubchg2Fc": {
+   "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts",
+   "publicado": "2026-12-17T11:21:24Z",
+   "privacidade": "private",
+   "duracao": "PT28S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "kJlsMQRlhtw": {
    "titulo": "Corinthians ainda pode ser REBAIXADO fora de campo 😳 #corinthians #shorts",
@@ -259,16 +289,6 @@
     "shares": 0
    }
   },
-  "geH_jvRBloY": {
-   "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts",
-   "publicado": "2026-12-16T13:53:04Z",
-   "privacidade": "private",
-   "duracao": "PT25S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
   "Ca9xYUxCwsI": {
    "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo #shorts",
    "publicado": "2026-12-10T14:30:26Z",
@@ -294,7 +314,7 @@
    "publicado": "2026-12-09T23:05:24Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 1088,
+   "views_total": 1091,
    "likes_total": 22,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -707,7 +727,17 @@
    "views_total": 971,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 971,
+    "estimatedMinutesWatched": 165,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 65.8,
+    "subscribersGained": 2,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "6-zVhKKv668": {
    "titulo": "Goleiro pode fazer gol com a mão? 🧤🤔 #regrasdofutebol #shorts",
@@ -717,7 +747,17 @@
    "views_total": 974,
    "likes_total": 7,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 974,
+    "estimatedMinutesWatched": 135,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 57.31,
+    "subscribersGained": 1,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "TFeIAbEPtaY": {
    "titulo": "O gol do tetra, versão resenha 😂 Palmeiras 1x0 Estudiantes #palmeiras #shorts",
@@ -835,26 +875,6 @@
     "averageViewPercentage": 57.34,
     "subscribersGained": 3,
     "likes": 12,
-    "comments": 1,
-    "shares": 0
-   }
-  },
-  "FTxyXyrt3Jo": {
-   "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts",
-   "publicado": "2026-11-27T22:07:21Z",
-   "privacidade": "public",
-   "duracao": "PT37S",
-   "views_total": 993,
-   "likes_total": 20,
-   "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 993,
-    "estimatedMinutesWatched": 175,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 52.7,
-    "subscribersGained": 1,
-    "likes": 20,
     "comments": 1,
     "shares": 0
    }
@@ -1137,17 +1157,7 @@
    "views_total": 1369,
    "likes_total": 18,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1369,
-    "estimatedMinutesWatched": 331,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 75.18,
-    "subscribersGained": 4,
-    "likes": 18,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "ctIZ5EFUzxM": {
    "titulo": "Por que a vitória vale 3 pontos? 🤔⚽ #curiosidades #futebol",
@@ -1157,17 +1167,7 @@
    "views_total": 1110,
    "likes_total": 15,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1110,
-    "estimatedMinutesWatched": 185,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 67.42,
-    "subscribersGained": 3,
-    "likes": 15,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "auVfCpWJ7cA": {
    "titulo": "Vini fez 3 em 21 MINUTOS 🔥 Brasil 7x0 Singapura #vinijr #seleção",
@@ -1177,17 +1177,7 @@
    "views_total": 1151,
    "likes_total": 11,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1151,
-    "estimatedMinutesWatched": 266,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 62.83,
-    "subscribersGained": 0,
-    "likes": 11,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "7Y0FKKsqFQU": {
    "titulo": "Palmeiras a 6 jogos de algo que NINGUÉM fez 🏆🏆🏆 #palmeiras #libertadores",
@@ -1214,7 +1204,7 @@
    "publicado": "2026-11-16T17:50:39Z",
    "privacidade": "public",
    "duracao": "PT38S",
-   "views_total": 1089,
+   "views_total": 1090,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api"
