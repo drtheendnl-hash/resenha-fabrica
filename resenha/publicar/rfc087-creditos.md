@@ -1,0 +1,10 @@
+# Créditos do rfc087
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto a: imagem da matéria de vavel.com (https://www.vavel.com/br/futebol/2026/12/16/vasco/1284080-richarlison-prioriza-o-vasco-e-clube-abre-negociacao-com-o-tottenham-para-2027.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: richarlison prioriza o vasco, que abre negociação direta com o tottenham para 2027
+- Foto b: imagem da matéria de trivela.com.br (https://trivela.com.br/inglaterra/richarlison-pedde-jogar-vasco-negocia-tottenham-janeiro/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: richarlison pede para jogar no vasco, que negocia com tottenham para janeiro richarlison pede para jogar no va
+- Foto c: imagem da matéria de lance.com.br (https://www.lance.com.br/fora-de-campo/richarlison-se-manifesta-apos-interesse-do-vasco-veja.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: richarlison se manifesta após interesse do vasco; veja richarlison, ex-fluminense, comemora gol pelo tottenham
+- Foto d: imagem da matéria de tupi.fm (https://www.tupi.fm/esportes/richarlison-pede-para-jogar-no-vasco-e-empresarios-se-reunem-com-o-clube-para-tentar-viabilizar-contratacao/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: richarlison pede para jogar no vasco, e empresários se reúnem com o clube para tentar viabilizar contratação r
+- Foto e: imagem da matéria de supervasco.com (https://www.supervasco.com/noticias/bruno-andrade-comenta-especulacoes-envolvendo-richarlison-no-vasco-461964.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: bruno andrade comenta especulações envolvendo richarlison no vasco
+- Foto f: imagem da matéria de lance.com.br (https://www.lance.com.br/vasco/richarlison-pede-para-jogar-no-vasco-e-clube-discute-negociacao-com-o-tottenham.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: richarlison pede para jogar no vasco, e clube discute negociação com o tottenham richarlison comemora gol da e
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
