@@ -1,0 +1,10 @@
+# Créditos do rfc086
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto a: imagem da matéria de br.bolavip.com (https://br.bolavip.com/palmeiras/contratacao-danilo-palmeiras); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras sobe oferta por danilo, agrada ao botafogo e leila quer fechar negócio até o fim da semana contrataç
+- Foto b: imagem da matéria de sportbuzz.com.br (https://sportbuzz.com.br/futebol/2026/12/16/palmeiras-faz-oferta-por-danilo-mas-esbarra-em-exigencia-do-botafogo/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras faz oferta por danilo, mas esbarra em exigência do botafogo - sportbuzz palmeiras tenta avançar na c
+- Foto c: imagem da matéria de fogaonet.com (https://www.fogaonet.com/noticias-do-botafogo/palmeiras-oferece-20-milhoes-botafogo-danilo-otimista/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras oferece € 20 milhões ao botafogo por danilo e fica otimista, diz jornal; prazo ... palmeiras oferece
+- Foto d: imagem da matéria de br.bolavip.com (https://br.bolavip.com/botafogo/palmeiras-danilo-botafogo-oficial); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: botafogo bate o martelo após nova proposta do palmeiras por danilo danilo, por enquanto, segue no botafogo.
+- Foto e: imagem da matéria de flashscore.pt (https://flashscore.pt/noticias/palmeiras-aumenta-oferta-por-danilo-depois-de-proposta-recusada-pelo-botafogo/hhvBSiIj); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras sobe oferta por médio do botafogo: 20 milhões mais bónus | flashscore.pt danilo perdeu valor de merc
+- Foto f: imagem da matéria de brasileirao.com.br (https://www.brasileirao.com.br/palmeiras-proposta-botafogo-danilo); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: palmeiras oferece 20 milhões de euros ao botafogo por danilo e corre contra prazo bola de futebol e prancheta 
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
