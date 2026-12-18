@@ -1,21 +1,41 @@
 {
- "gerado_em": "2026-12-17T17:13:29+00:00",
+ "gerado_em": "2026-12-18T16:47:29+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "119",
-  "views_total": "88346",
-  "videos": "86"
+  "inscritos": "120",
+  "views_total": "90854",
+  "videos": "88"
  },
  "avisos": [],
  "videos": {
+  "7wX8NGfTf_4": {
+   "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick",
+   "publicado": "2026-12-18T14:30:35Z",
+   "privacidade": "public",
+   "duracao": "PT27S",
+   "views_total": 427,
+   "likes_total": 12,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "q9Eubchg2Fc": {
+   "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts",
+   "publicado": "2026-12-17T22:30:36Z",
+   "privacidade": "public",
+   "duracao": "PT28S",
+   "views_total": 1002,
+   "likes_total": 9,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "Fm-n0y-t6WY": {
    "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras",
    "publicado": "2026-12-17T14:09:30Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 223,
-   "likes_total": 3,
+   "views_total": 985,
+   "likes_total": 11,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,8 +44,8 @@
    "publicado": "2026-12-16T22:30:37Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1066,
-   "likes_total": 16,
+   "views_total": 1188,
+   "likes_total": 19,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -34,7 +54,7 @@
    "publicado": "2026-12-16T18:06:48Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1147,
+   "views_total": 1252,
    "likes_total": 18,
    "comentarios_total": 1,
    "fonte": "data_api"
@@ -44,7 +64,7 @@
    "publicado": "2026-12-16T14:07:33Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 962,
+   "views_total": 1039,
    "likes_total": 20,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -54,27 +74,47 @@
    "publicado": "2026-12-15T22:00:19Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 1296,
+   "views_total": 1321,
    "likes_total": 14,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1133,
+    "estimatedMinutesWatched": 191,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 56.09,
+    "subscribersGained": 1,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "24XvMcStWps": {
    "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts",
    "publicado": "2026-12-15T14:30:06Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1001,
+   "views_total": 1000,
    "likes_total": 12,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 902,
+    "estimatedMinutesWatched": 82,
+    "averageViewDuration": 11,
+    "averageViewPercentage": 39.75,
+    "subscribersGained": 1,
+    "likes": 10,
+    "comments": 0,
+    "shares": 1
+   }
   },
   "HJD61u4nrcY": {
    "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
    "publicado": "2026-12-14T21:45:17Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1030,
+   "views_total": 1031,
    "likes_total": 16,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -84,15 +124,15 @@
    "publicado": "2026-12-14T13:45:15Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 1062,
+   "views_total": 1073,
    "likes_total": 9,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 992,
-    "estimatedMinutesWatched": 128,
+    "views": 1045,
+    "estimatedMinutesWatched": 135,
     "averageViewDuration": 14,
-    "averageViewPercentage": 55.95,
+    "averageViewPercentage": 56.34,
     "subscribersGained": 1,
     "likes": 7,
     "comments": 0,
@@ -109,10 +149,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1177,
-    "estimatedMinutesWatched": 154,
+    "views": 1182,
+    "estimatedMinutesWatched": 155,
     "averageViewDuration": 13,
-    "averageViewPercentage": 55.34,
+    "averageViewPercentage": 55.48,
     "subscribersGained": 3,
     "likes": 17,
     "comments": 0,
@@ -129,10 +169,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1105,
-    "estimatedMinutesWatched": 166,
+    "views": 1121,
+    "estimatedMinutesWatched": 170,
     "averageViewDuration": 18,
-    "averageViewPercentage": 67.23,
+    "averageViewPercentage": 67.4,
     "subscribersGained": 1,
     "likes": 11,
     "comments": 1,
@@ -144,7 +184,7 @@
    "publicado": "2026-12-13T03:09:12Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1024,
+   "views_total": 1025,
    "likes_total": 13,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -169,12 +209,12 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1089,
-    "estimatedMinutesWatched": 153,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 69.54,
-    "subscribersGained": 0,
-    "likes": 19,
+    "views": 1114,
+    "estimatedMinutesWatched": 156,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 69.13,
+    "subscribersGained": 1,
+    "likes": 20,
     "comments": 0,
     "shares": 0
    }
@@ -189,15 +229,25 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1054,
+    "views": 1061,
     "estimatedMinutesWatched": 220,
     "averageViewDuration": 20,
-    "averageViewPercentage": 66.98,
+    "averageViewPercentage": 66.83,
     "subscribersGained": 0,
     "likes": 9,
     "comments": 3,
     "shares": 0
    }
+  },
+  "xpLF2vJeRuU": {
+   "titulo": "Corinthians perto de vender André ao Napoli por € 10 milhões 💰 #corinthians",
+   "publicado": "2026-12-18T08:31:38Z",
+   "privacidade": "private",
+   "duracao": "PT27S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "zLiqPobQQR4": {
    "titulo": "Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo #shorts",
@@ -209,10 +259,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1117,
+    "views": 1116,
     "estimatedMinutesWatched": 171,
     "averageViewDuration": 15,
-    "averageViewPercentage": 60.97,
+    "averageViewPercentage": 60.95,
     "subscribersGained": 1,
     "likes": 22,
     "comments": 0,
@@ -239,22 +289,12 @@
     "shares": 0
    }
   },
-  "q9Eubchg2Fc": {
-   "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts",
-   "publicado": "2026-12-17T11:21:24Z",
-   "privacidade": "private",
-   "duracao": "PT28S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
   "kJlsMQRlhtw": {
    "titulo": "Corinthians ainda pode ser REBAIXADO fora de campo 😳 #corinthians #shorts",
    "publicado": "2026-12-11T14:30:12Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1079,
+   "views_total": 1080,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -319,10 +359,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1083,
+    "views": 1084,
     "estimatedMinutesWatched": 214,
     "averageViewDuration": 17,
-    "averageViewPercentage": 54.08,
+    "averageViewPercentage": 54.03,
     "subscribersGained": 2,
     "likes": 22,
     "comments": 1,
@@ -379,7 +419,7 @@
    "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1108,
+    "views": 1109,
     "estimatedMinutesWatched": 184,
     "averageViewDuration": 15,
     "averageViewPercentage": 56.879999999999995,
@@ -419,7 +459,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1053,
+    "views": 1054,
     "estimatedMinutesWatched": 215,
     "averageViewDuration": 20,
     "averageViewPercentage": 57.47,
@@ -464,15 +504,15 @@
    "publicado": "2026-12-07T14:30:04Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1040,
+   "views_total": 1043,
    "likes_total": 15,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1038,
+    "views": 1040,
     "estimatedMinutesWatched": 201,
     "averageViewDuration": 20,
-    "averageViewPercentage": 77.52,
+    "averageViewPercentage": 77.38,
     "subscribersGained": 3,
     "likes": 15,
     "comments": 1,
@@ -624,7 +664,7 @@
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1104,
+   "views_total": 1110,
    "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -837,25 +877,15 @@
    "views_total": 902,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api"
-  },
-  "ph7xnLZqCnQ": {
-   "titulo": "PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #shorts",
-   "publicado": "2026-11-28T22:50:38Z",
-   "privacidade": "public",
-   "duracao": "PT37S",
-   "views_total": 1137,
-   "likes_total": 23,
-   "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1137,
-    "estimatedMinutesWatched": 233,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 58.81000000000001,
-    "subscribersGained": 3,
-    "likes": 23,
-    "comments": 2,
+    "views": 902,
+    "estimatedMinutesWatched": 91,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 84.76,
+    "subscribersGained": 1,
+    "likes": 8,
+    "comments": 0,
     "shares": 0
    }
   },
@@ -899,6 +929,26 @@
    "comentarios_total": 0,
    "fonte": "data_api"
   },
+  "RjvsgElfwYA": {
+   "titulo": "FALTAM 2 RODADAS: quem cai? Inter, Mirassol, Grêmio ou Timão 😱 #shorts",
+   "publicado": "2026-11-26T14:30:38Z",
+   "privacidade": "public",
+   "duracao": "PT42S",
+   "views_total": 1020,
+   "likes_total": 9,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1020,
+    "estimatedMinutesWatched": 255,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 67.23,
+    "subscribersGained": 0,
+    "likes": 9,
+    "comments": 1,
+    "shares": 0
+   }
+  },
   "4EkMwStS2GQ": {
    "titulo": "Gol DIRETO de lateral vale? NÃO! 🚫⚽ #regras #arbitragem #shorts",
    "publicado": "2026-11-25T14:24:14Z",
@@ -908,6 +958,26 @@
    "likes_total": 5,
    "comentarios_total": 0,
    "fonte": "data_api"
+  },
+  "x0l8fzUgi08": {
+   "titulo": "TIRARAM O TÍTULO… E DEVOLVERAM! 🏆 Senegal x Marrocos + Champions pegando fogo #shorts",
+   "publicado": "2026-11-24T22:00:35Z",
+   "privacidade": "public",
+   "duracao": "PT42S",
+   "views_total": 984,
+   "likes_total": 16,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 984,
+    "estimatedMinutesWatched": 214,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 58.71999999999999,
+    "subscribersGained": 4,
+    "likes": 16,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "Buvkteecfl4": {
    "titulo": "Enrolou no lateral? 5 SEGUNDOS e a bola é do adversário ⏱️ #regras #arbitragem #shorts",
@@ -979,7 +1049,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1333,
+    "views": 1334,
     "estimatedMinutesWatched": 248,
     "averageViewDuration": 19,
     "averageViewPercentage": 68.8,
@@ -1039,7 +1109,7 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1358,
+    "views": 1359,
     "estimatedMinutesWatched": 423,
     "averageViewDuration": 34,
     "averageViewPercentage": 86.93,
@@ -1097,17 +1167,7 @@
    "views_total": 1132,
    "likes_total": 16,
    "comentarios_total": 5,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1132,
-    "estimatedMinutesWatched": 284,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 73.94,
-    "subscribersGained": 1,
-    "likes": 16,
-    "comments": 2,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "4zVt8DUtoW0": {
    "titulo": "A Europa volta e tem BRASILEIRO em todo jogo grande 🇧🇷⚽ #shorts",
@@ -1117,17 +1177,7 @@
    "views_total": 1056,
    "likes_total": 18,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1056,
-    "estimatedMinutesWatched": 160,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 48.87,
-    "subscribersGained": 2,
-    "likes": 18,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "l7s_3qMiucw": {
    "titulo": "Palmeiras APAGOU e o Flamengo pode ser campeão NA CASA DELE 😱 #palmeiras #flamengo",
@@ -1137,17 +1187,7 @@
    "views_total": 1362,
    "likes_total": 14,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1362,
-    "estimatedMinutesWatched": 298,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 50.41,
-    "subscribersGained": 3,
-    "likes": 14,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "XdZYJK15GmI": {
    "titulo": "Os 5 MAIORES MICOS da semana no futebol 🤡 O #1 é inacreditável #futebol #resenha",
