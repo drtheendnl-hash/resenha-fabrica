@@ -1,0 +1,11 @@
+# Créditos do rfc089
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Escudo Società Sportiva Calcio Napoli: Wikipédia (pt), uso editorial/informativo.
+- Foto a: imagem da matéria de eotimedopovo.com.br (https://eotimedopovo.com.br/2026/12/napoli-retira-proposta-andre-corinthians/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: andré tem "derrota" nos bastidores e corinthians recebe péssima notícia
+- Foto b: imagem da matéria de sportbuzz.com.br (https://sportbuzz.com.br/futebol/2026/12/17/corinthians-acerta-venda-de-andre-ao-napoli-por-valor-abaixo-das-propostas-anteriores/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: corinthians acerta venda de andré ao napoli por valor abaixo das propostas anteriores - sportbuzz corinthians 
+- Foto c: imagem da matéria de lance.com.br (https://www.lance.com.br/corinthians/corinthians-retoma-conversas-com-napoli-e-tenta-fechar-venda-de-andre.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: corinthians retoma conversas com napoli e tenta fechar venda de andré jogador do corinthians caminha pelo camp
+- Foto d: imagem da matéria de bnewssaopaulo.com.br (https://www.bnewssaopaulo.com.br/noticias/esportes/corinthians-recebe-proposta-de-15-milhoes-do-napoli-por-andre.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: corinthians recebe proposta de € 15 milhões do napoli por andré
+- Foto e: imagem da matéria de flashscore.com.br (https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-corinthians-recebe-proposta-de-quase-r-100-milhoes-por-andre/6H9Ni7mA/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: corinthians recebe proposta de quase r$ 100 milhões por andré | flashscore.com.br andré, do corinthians, está 
+- Foto f: imagem da matéria de tribunadejundiai.com.br (https://tribunadejundiai.com.br/mais/esportes/corinthians-urgencias-podem-acelerar-venda-de-andre/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: corinthians: urgências podem acelerar venda de andré - tribuna de jundiaí
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
