@@ -26,6 +26,8 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 31/12 (qui) | — | Fim do contrato de Neymar com o Santos (renovação não anunciada em 16/12) | Anúncio oficial rende vídeo | rfc084 (16/12 19h30) |
 | 16/12 (qua) | — | Palmeiras sobe oferta por Danilo (Botafogo) para € 20 mi; resposta esperada até o fim de semana (19–20/12) | Aceite ou recusa é fato novo | rfc086 (17/12 11h30) |
 | 16/12 (qua) | — | Richarlison pede para jogar no Vasco; Tottenham não fechou nada | Acerto ou recusa é fato novo | rfc087 (17/12 19h30) |
+| 17/12 (qui) | — | Milan estaria disposto a pagar até € 80 mi por Endrick; Real Madrid resiste (sem oferta oficial confirmada) | Resposta do Real ou oferta oficial é fato novo | rfc088 (18/12 11:30) |
+| 17/12 (qui) | — | Corinthians perto de vender André ao Napoli por ~€ 10 mi (sem anúncio oficial); viagem à Itália para exames só depois do Natal (Sportbuzz) | Anúncio oficial ou assinatura rende novo vídeo | rfc089 (18/12 19:30) |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
 Além disso, o vigia olha todo dia: Champions, Libertadores, Premier League, LaLiga, brasileiros na Europa e polêmicas de arbitragem.
