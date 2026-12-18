@@ -1,0 +1,11 @@
+# Créditos do rfc088
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Escudo Associazione Calcio Milan: Wikipédia (pt), uso editorial/informativo.
+- Foto a: imagem da matéria de bpmoney.com.br (https://bpmoney.com.br/internacional/milan-oferta-endrick-real-madrid/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: milan estaria disposto a pagar quase r$ 500 milhões para contratar endrick do real madrid - bpmoney
+- Foto b: imagem da matéria de fichajes.net (https://www.fichajes.net/noticias/ac-milan-acelera-sacar-endrick-real-madrid-enero-20261123.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: el ac milán acelera para sacar a endrick del real madrid en enero el ac milán, empeñado en endrick / yahoo not
+- Foto c: imagem da matéria de elgoldigital.com (https://www.elgoldigital.com/futbol/real-madrid-cf/endrick-milan-oferta-80-millones-real-madrid-mourinho/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: endrick tiene sobre la mesa 80 millones del milan y mourinho frena su salida endrick con peto verde de suplent
+- Foto d: imagem da matéria de lance.com.br (https://www.lance.com.br/futebol-internacional/milan-aceita-pagar-ate-e-80-milhoes-por-endrick-mas-real-madrid-resiste-em-liberar.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: milan quer pagar alto valor por endrick, mas real madrid resiste endrick comemora gol marcado pelo real madrid
+- Foto e: imagem da matéria de muitainformacao.com.br (https://muitainformacao.com.br/esporte/milan-prepara-oferta-de-r-454-milhoes-por-endrick-mas-mourinho-dificulta-saida-do-real-madrid/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: milan prepara oferta de 70 milhões de euros por endrick, mas mourinho resiste
+- Foto f: imagem da matéria de lance.com.br (https://www.lance.com.br/fora-de-campo/endrick-vira-assunto-entre-europeus-apos-derrota-do-real-madrid-incrivel.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: endrick vira assunto entre europeus após derrota do real madrid: 'incrível' endrick põe a partida no bolso, fa
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
