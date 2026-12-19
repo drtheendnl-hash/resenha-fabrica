@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc091. Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[];
+const FOTOS=[];
+const ACENTO=[K.ver,K.am,K.azul,K.ver];
+const TRANS=["flash", "faixa", "glitch", "faixa"];
+const LEG=[["O lateral Jefté, do Palmeiras, foi condenado a dois anos de suspensão por doping.", "doping"], ["A decisão saiu na sexta-feira, no Tribunal de Justiça Desportiva Antidopagem.", "sexta-feira"], ["Ele testou positivo para furosemida, um diurético proibido, e está afastado desde outubro, sem salário.", "furosemida"], ["A defesa fala em contaminação e ainda pode recorrer à Corte Arbitral do Esporte, na Suíça.", "recorrer"]];
+// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
+function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
+  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
+  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
+  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
+  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
+  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
+function c0(t,l,u){quadro('a',u,t,'rgba(255,65,51,.3)',0.5,null,0.25);selo(1,'DOPING',K.ver,170);
+texto('2 ANOS SUSPENSO',390,p(u,0,0.15),104,K.am,14);texto('JEFTÉ · PALMEIRAS',1340,p(u,.3,.45),66,K.giz,10);rodape();}
+function c1(t,l,u){quadro('b',u,t,'rgba(47,107,255,.3)',0.5,null,0.3);selo(1,'A DECISÃO',K.azul,170);
+texto('TJD-AD',390,p(u,0.1,0.3),140,K.am,14);texto('SEXTA-FEIRA, 18/12',1340,p(u,.3,.45),66,K.giz,10);rodape();}
+function c2(t,l,u){quadro('c',u,t,'rgba(255,65,51,.3)',0.5,null,0.25);selo(1,'O EXAME',K.ver,170);
+texto('FUROSEMIDA',390,p(u,0.1,0.3),118,K.am,14);texto('DIURÉTICO PROIBIDO',1340,p(u,.3,.45),66,K.giz,10);rodape();}
+function c3(t,l,u){quadro('d',u,t,'rgba(47,107,255,.3)',0.5,null,0.3);selo(1,'E AGORA?',K.azul,170);
+texto('CABE RECURSO',390,p(u,0.1,0.3),116,K.am,14);texto('CORTE ARBITRAL DO ESPORTE',1340,p(u,.3,.45),58,K.giz,10);rodape();}
+const CENAS=[c0,c1,c2,c3];
+// CTA também com foto ao fundo (nenhuma cena só de cartão)
+const _fundo=fundo,_cta=cenaCTA;
+cenaCTA=function(t,l,u){fundo=(t2,tom)=>{_fundo(t2,tom);fundoFoto('f',u,.66);};_cta(t,l,u);fundo=_fundo;};
+iniciarPecas(["a", "b", "c", "d", "f"]);
+</script></body></html>
