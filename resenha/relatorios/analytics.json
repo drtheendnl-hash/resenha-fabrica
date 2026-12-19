@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-18T16:47:29+00:00",
+ "gerado_em": "2026-12-19T15:54:28+00:00",
  "periodo": {
-  "startDate": "2026-11-20",
-  "endDate": "2026-12-17"
+  "startDate": "2026-11-21",
+  "endDate": "2026-12-18"
  },
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "120",
-  "views_total": "90854",
-  "videos": "88"
+  "views_total": "92992",
+  "videos": "90"
  },
  "por_dia": [
-  {
-   "day": "2026-11-20",
-   "views": 2970,
-   "estimatedMinutesWatched": 745,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 77.17,
-   "likes": 43,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 4,
-   "subscribersLost": 1
-  },
   {
    "day": "2026-11-21",
    "views": 3606,
@@ -301,7 +289,7 @@
   },
   {
    "day": "2026-12-14",
-   "views": 2171,
+   "views": 2164,
    "estimatedMinutesWatched": 280,
    "averageViewDuration": 14,
    "averageViewPercentage": 57.25,
@@ -322,19 +310,31 @@
    "shares": 1,
    "subscribersGained": 3,
    "subscribersLost": 1
+  },
+  {
+   "day": "2026-12-16",
+   "views": 3406,
+   "estimatedMinutesWatched": 510,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 63.22,
+   "likes": 60,
+   "comments": 1,
+   "shares": 1,
+   "subscribersGained": 9,
+   "subscribersLost": 2
   }
  ],
  "total": [
   {
-   "views": 63380,
-   "estimatedMinutesWatched": 11758,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 63.800000000000004,
-   "likes": 943,
+   "views": 63809,
+   "estimatedMinutesWatched": 11522,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 63.07000000000001,
+   "likes": 960,
    "comments": 52,
-   "shares": 11,
-   "subscribersGained": 105,
-   "subscribersLost": 16
+   "shares": 12,
+   "subscribersGained": 110,
+   "subscribersLost": 17
   }
  ],
  "por_video": [
@@ -350,19 +350,6 @@
    "subscribersGained": 3,
    "subscribersLost": 0,
    "titulo": "Palmeiras x Toluca amanhã: se perder, acabou 😬 #palmeiras #shorts"
-  },
-  {
-   "video": "DDXryeGqhyk",
-   "views": 2100,
-   "estimatedMinutesWatched": 561,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 85.19,
-   "likes": 27,
-   "comments": 1,
-   "shares": 1,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts"
   },
   {
    "video": "CIY5s8P0LCE",
@@ -418,7 +405,7 @@
   },
   {
    "video": "TWugV-tEecQ",
-   "views": 1334,
+   "views": 1337,
    "estimatedMinutesWatched": 248,
    "averageViewDuration": 19,
    "averageViewPercentage": 68.8,
@@ -441,6 +428,19 @@
    "subscribersGained": 3,
    "subscribersLost": 0,
    "titulo": "Real meteu 4 no Arsenal com Vini no BANCO 😳 #realmadrid #shorts"
+  },
+  {
+   "video": "sBGwr17CIc4",
+   "views": 1304,
+   "estimatedMinutesWatched": 217,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 55.08,
+   "likes": 14,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 1,
+   "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts"
   },
   {
    "video": "VKf8C3J2yLc",
@@ -469,19 +469,6 @@
    "titulo": "A camisa 10 do Pelé foi POR ACASO 🤯⚽ #pelé #curiosidades"
   },
   {
-   "video": "HZSdLJlROS8",
-   "views": 1212,
-   "estimatedMinutesWatched": 281,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 70.52,
-   "likes": 18,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "O que o torcedor diz x o que ele quer dizer 😂 #futebol #resenha"
-  },
-  {
    "video": "YIVNESd4oPg",
    "views": 1195,
    "estimatedMinutesWatched": 131,
@@ -505,14 +492,14 @@
    "shares": 0,
    "subscribersGained": 1,
    "subscribersLost": 0,
-   "titulo": "Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileirao #shorts"
+   "titulo": null
   },
   {
    "video": "YoH9Qkkp45Y",
-   "views": 1182,
+   "views": 1186,
    "estimatedMinutesWatched": 155,
    "averageViewDuration": 13,
-   "averageViewPercentage": 55.48,
+   "averageViewPercentage": 55.54,
    "likes": 17,
    "comments": 0,
    "shares": 0,
@@ -560,6 +547,19 @@
    "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts"
   },
   {
+   "video": "2moXjn0L4lE",
+   "views": 1138,
+   "estimatedMinutesWatched": 172,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 67.29,
+   "likes": 11,
+   "comments": 1,
+   "shares": 1,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts"
+  },
+  {
    "video": "ph7xnLZqCnQ",
    "views": 1137,
    "estimatedMinutesWatched": 233,
@@ -570,7 +570,20 @@
    "shares": 0,
    "subscribersGained": 3,
    "subscribersLost": 0,
-   "titulo": null
+   "titulo": "PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #shorts"
+  },
+  {
+   "video": "gaX-XJzDkFA",
+   "views": 1134,
+   "estimatedMinutesWatched": 160,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 70.07,
+   "likes": 20,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shorts"
   },
   {
    "video": "Ca9xYUxCwsI",
@@ -584,32 +597,6 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo #shorts"
-  },
-  {
-   "video": "sBGwr17CIc4",
-   "views": 1133,
-   "estimatedMinutesWatched": 191,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 56.09,
-   "likes": 10,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts"
-  },
-  {
-   "video": "2moXjn0L4lE",
-   "views": 1121,
-   "estimatedMinutesWatched": 170,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 67.4,
-   "likes": 11,
-   "comments": 1,
-   "shares": 1,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts"
   },
   {
    "video": "zLiqPobQQR4",
@@ -636,19 +623,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "Palmeiras pega os \"BRASILEIROS\" da África amanhã 😳 #palmeiras #shorts"
-  },
-  {
-   "video": "gaX-XJzDkFA",
-   "views": 1114,
-   "estimatedMinutesWatched": 156,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 69.13,
-   "likes": 20,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shorts"
   },
   {
    "video": "Sr18vsCoaYE",
@@ -678,16 +652,29 @@
   },
   {
    "video": "aia3x2YWqrg",
-   "views": 1084,
-   "estimatedMinutesWatched": 214,
+   "views": 1089,
+   "estimatedMinutesWatched": 216,
    "averageViewDuration": 17,
-   "averageViewPercentage": 54.03,
+   "averageViewPercentage": 54.09,
    "likes": 22,
+   "comments": 1,
+   "shares": 1,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts"
+  },
+  {
+   "video": "2WfyAjpizFI",
+   "views": 1085,
+   "estimatedMinutesWatched": 172,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 63.57000000000001,
+   "likes": 15,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 2,
    "subscribersLost": 0,
-   "titulo": "Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts"
+   "titulo": "Quem tirou o Palmeiras não segurou o PSG 🏆 #psg #shorts"
   },
   {
    "video": "kJlsMQRlhtw",
@@ -717,7 +704,7 @@
   },
   {
    "video": "yIJ4OLGNyns",
-   "views": 1061,
+   "views": 1062,
    "estimatedMinutesWatched": 220,
    "averageViewDuration": 20,
    "averageViewPercentage": 66.83,
@@ -727,6 +714,19 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "Palmeiras FORA: o goleiro que parou o Verdão 😳 #palmeiras #shorts"
+  },
+  {
+   "video": "HgIFDuWRHwo",
+   "views": 1061,
+   "estimatedMinutesWatched": 137,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 56.269999999999996,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Inter escolhe o técnico: Jair Ventura 😳 #internacional #shorts"
   },
   {
    "video": "Uz1fEuMplPs",
@@ -755,19 +755,6 @@
    "titulo": "Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts"
   },
   {
-   "video": "HgIFDuWRHwo",
-   "views": 1045,
-   "estimatedMinutesWatched": 135,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 56.34,
-   "likes": 7,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Inter escolhe o técnico: Jair Ventura 😳 #internacional #shorts"
-  },
-  {
    "video": "TFeIAbEPtaY",
    "views": 1044,
    "estimatedMinutesWatched": 158,
@@ -792,6 +779,19 @@
    "subscribersGained": 3,
    "subscribersLost": 0,
    "titulo": "Santos e Athletico vão jogar a Pré-Libertadores 😬 #libertadores #shorts"
+  },
+  {
+   "video": "HJD61u4nrcY",
+   "views": 1031,
+   "estimatedMinutesWatched": 117,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 53.63,
+   "likes": 16,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 4,
+   "subscribersLost": 0,
+   "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts"
   },
   {
    "video": "yUG_6xtitl4",
@@ -921,7 +921,7 @@
    "shares": 0,
    "subscribersGained": 1,
    "subscribersLost": 0,
-   "titulo": null
+   "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts"
   },
   {
    "video": "x0l8fzUgi08",
@@ -935,6 +935,19 @@
    "subscribersGained": 4,
    "subscribersLost": 0,
    "titulo": "TIRARAM O TÍTULO… E DEVOLVERAM! 🏆 Senegal x Marrocos + Champions pegando fogo #shorts"
+  },
+  {
+   "video": "geH_jvRBloY",
+   "views": 976,
+   "estimatedMinutesWatched": 147,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 65.57,
+   "likes": 15,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts"
   },
   {
    "video": "6-zVhKKv668",
@@ -963,56 +976,43 @@
    "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts"
   },
   {
-   "video": "24XvMcStWps",
-   "views": 902,
-   "estimatedMinutesWatched": 82,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 39.75,
-   "likes": 10,
+   "video": "DDXryeGqhyk",
+   "views": 951,
+   "estimatedMinutesWatched": 259,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 79.78,
+   "likes": 11,
    "comments": 0,
    "shares": 1,
    "subscribersGained": 1,
    "subscribersLost": 0,
-   "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts"
-  },
-  {
-   "video": "l6egsmQcDj8",
-   "views": 902,
-   "estimatedMinutesWatched": 91,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 84.76,
-   "likes": 8,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts"
+   "titulo": "SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 59814,
-   "estimatedMinutesWatched": 11064
+   "views": 60271,
+   "estimatedMinutesWatched": 10844
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 3125,
-   "estimatedMinutesWatched": 550
+   "views": 3087,
+   "estimatedMinutesWatched": 536
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 151,
-   "estimatedMinutesWatched": 30
+   "views": 147,
+   "estimatedMinutesWatched": 29
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 107,
+   "views": 113,
    "estimatedMinutesWatched": 22
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 69,
+   "views": 67,
    "estimatedMinutesWatched": 11
   },
   {
@@ -1022,13 +1022,13 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 20,
+   "views": 19,
    "estimatedMinutesWatched": 10
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 15,
-   "estimatedMinutesWatched": 4
+   "views": 18,
+   "estimatedMinutesWatched": 5
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",

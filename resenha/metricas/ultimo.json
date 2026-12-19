@@ -1,21 +1,41 @@
 {
- "gerado_em": "2026-12-18T16:47:29+00:00",
+ "gerado_em": "2026-12-19T15:54:28+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "120",
-  "views_total": "90854",
-  "videos": "88"
+  "views_total": "92992",
+  "videos": "90"
  },
  "avisos": [],
  "videos": {
+  "YLJQxmTFhIo": {
+   "titulo": "Brasileirão 2027: o que muda nas regras ⚽ #brasileirao",
+   "publicado": "2026-12-19T14:07:04Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "xpLF2vJeRuU": {
+   "titulo": "Corinthians perto de vender André ao Napoli por € 10 milhões 💰 #corinthians",
+   "publicado": "2026-12-18T22:30:23Z",
+   "privacidade": "public",
+   "duracao": "PT27S",
+   "views_total": 869,
+   "likes_total": 6,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "7wX8NGfTf_4": {
    "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick",
    "publicado": "2026-12-18T14:30:35Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 427,
-   "likes_total": 12,
+   "views_total": 956,
+   "likes_total": 23,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,8 +44,8 @@
    "publicado": "2026-12-17T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1002,
-   "likes_total": 9,
+   "views_total": 1112,
+   "likes_total": 11,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -34,7 +54,7 @@
    "publicado": "2026-12-17T14:09:30Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 985,
+   "views_total": 1064,
    "likes_total": 11,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -44,27 +64,47 @@
    "publicado": "2026-12-16T22:30:37Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1188,
+   "views_total": 1229,
    "likes_total": 19,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 976,
+    "estimatedMinutesWatched": 147,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 65.57,
+    "subscribersGained": 3,
+    "likes": 15,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "2WfyAjpizFI": {
    "titulo": "Quem tirou o Palmeiras não segurou o PSG 🏆 #psg #shorts",
    "publicado": "2026-12-16T18:06:48Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1252,
+   "views_total": 1259,
    "likes_total": 18,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1085,
+    "estimatedMinutesWatched": 172,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 63.57000000000001,
+    "subscribersGained": 2,
+    "likes": 15,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "CrNv91XjYyM": {
    "titulo": "Reviravolta: saída de Yuri Alberto é suspensa 😳 #corinthians #shorts",
    "publicado": "2026-12-16T14:07:33Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1039,
+   "views_total": 1067,
    "likes_total": 20,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -74,17 +114,17 @@
    "publicado": "2026-12-15T22:00:19Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 1321,
-   "likes_total": 14,
+   "views_total": 1344,
+   "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1133,
-    "estimatedMinutesWatched": 191,
+    "views": 1304,
+    "estimatedMinutesWatched": 217,
     "averageViewDuration": 17,
-    "averageViewPercentage": 56.09,
-    "subscribersGained": 1,
-    "likes": 10,
+    "averageViewPercentage": 55.08,
+    "subscribersGained": 3,
+    "likes": 14,
     "comments": 0,
     "shares": 0
    }
@@ -94,20 +134,10 @@
    "publicado": "2026-12-15T14:30:06Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1000,
+   "views_total": 999,
    "likes_total": 12,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 902,
-    "estimatedMinutesWatched": 82,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 39.75,
-    "subscribersGained": 1,
-    "likes": 10,
-    "comments": 0,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "HJD61u4nrcY": {
    "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
@@ -117,7 +147,17 @@
    "views_total": 1031,
    "likes_total": 16,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1031,
+    "estimatedMinutesWatched": 117,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 53.63,
+    "subscribersGained": 4,
+    "likes": 16,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "HgIFDuWRHwo": {
    "titulo": "Inter escolhe o técnico: Jair Ventura 😳 #internacional #shorts",
@@ -129,12 +169,12 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1045,
-    "estimatedMinutesWatched": 135,
+    "views": 1061,
+    "estimatedMinutesWatched": 137,
     "averageViewDuration": 14,
-    "averageViewPercentage": 56.34,
-    "subscribersGained": 1,
-    "likes": 7,
+    "averageViewPercentage": 56.269999999999996,
+    "subscribersGained": 2,
+    "likes": 9,
     "comments": 0,
     "shares": 0
    }
@@ -149,10 +189,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1182,
+    "views": 1186,
     "estimatedMinutesWatched": 155,
     "averageViewDuration": 13,
-    "averageViewPercentage": 55.48,
+    "averageViewPercentage": 55.54,
     "subscribersGained": 3,
     "likes": 17,
     "comments": 0,
@@ -169,10 +209,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1121,
-    "estimatedMinutesWatched": 170,
+    "views": 1138,
+    "estimatedMinutesWatched": 172,
     "averageViewDuration": 18,
-    "averageViewPercentage": 67.4,
+    "averageViewPercentage": 67.29,
     "subscribersGained": 1,
     "likes": 11,
     "comments": 1,
@@ -199,6 +239,16 @@
     "shares": 0
    }
   },
+  "72rM7ql8cbU": {
+   "titulo": "Jefté, do Palmeiras, é suspenso por 2 anos por doping 🚨 #palmeiras",
+   "publicado": "2026-12-19T08:37:04Z",
+   "privacidade": "private",
+   "duracao": "PT26S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "gaX-XJzDkFA": {
    "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shorts",
    "publicado": "2026-12-12T22:30:36Z",
@@ -209,10 +259,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1114,
-    "estimatedMinutesWatched": 156,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 69.13,
+    "views": 1134,
+    "estimatedMinutesWatched": 160,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 70.07,
     "subscribersGained": 1,
     "likes": 20,
     "comments": 0,
@@ -229,7 +279,7 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1061,
+    "views": 1062,
     "estimatedMinutesWatched": 220,
     "averageViewDuration": 20,
     "averageViewPercentage": 66.83,
@@ -238,16 +288,6 @@
     "comments": 3,
     "shares": 0
    }
-  },
-  "xpLF2vJeRuU": {
-   "titulo": "Corinthians perto de vender André ao Napoli por € 10 milhões 💰 #corinthians",
-   "publicado": "2026-12-18T08:31:38Z",
-   "privacidade": "private",
-   "duracao": "PT27S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
   },
   "zLiqPobQQR4": {
    "titulo": "Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo #shorts",
@@ -354,19 +394,19 @@
    "publicado": "2026-12-09T23:05:24Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 1091,
+   "views_total": 1092,
    "likes_total": 22,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1084,
-    "estimatedMinutesWatched": 214,
+    "views": 1089,
+    "estimatedMinutesWatched": 216,
     "averageViewDuration": 17,
-    "averageViewPercentage": 54.03,
+    "averageViewPercentage": 54.09,
     "subscribersGained": 2,
     "likes": 22,
     "comments": 1,
-    "shares": 0
+    "shares": 1
    }
   },
   "XukThzBsA34": {
@@ -434,7 +474,7 @@
    "publicado": "2026-12-08T23:45:05Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 2131,
+   "views_total": 2132,
    "likes_total": 40,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -664,7 +704,7 @@
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1110,
+   "views_total": 1113,
    "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -849,43 +889,33 @@
     "shares": 4
    }
   },
-  "ZZk0vyzki9E": {
-   "titulo": "Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileirao #shorts",
-   "publicado": "2026-11-29T20:14:58Z",
-   "privacidade": "public",
-   "duracao": "PT57S",
-   "views_total": 1187,
-   "likes_total": 30,
-   "comentarios_total": 8,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1187,
-    "estimatedMinutesWatched": 256,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 45.41,
-    "subscribersGained": 1,
-    "likes": 30,
-    "comments": 4,
-    "shares": 0
-   }
-  },
   "l6egsmQcDj8": {
    "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts",
    "publicado": "2026-11-29T12:30:36Z",
    "privacidade": "public",
    "duracao": "PT19S",
-   "views_total": 902,
+   "views_total": 904,
    "likes_total": 8,
    "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "ph7xnLZqCnQ": {
+   "titulo": "PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #shorts",
+   "publicado": "2026-11-28T22:50:38Z",
+   "privacidade": "public",
+   "duracao": "PT37S",
+   "views_total": 1137,
+   "likes_total": 23,
+   "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 902,
-    "estimatedMinutesWatched": 91,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 84.76,
-    "subscribersGained": 1,
-    "likes": 8,
-    "comments": 0,
+    "views": 1137,
+    "estimatedMinutesWatched": 233,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 58.81000000000001,
+    "subscribersGained": 3,
+    "likes": 23,
+    "comments": 2,
     "shares": 0
    }
   },
@@ -894,7 +924,7 @@
    "publicado": "2026-11-28T14:50:11Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1030,
+   "views_total": 1031,
    "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -905,6 +935,26 @@
     "averageViewPercentage": 57.34,
     "subscribersGained": 3,
     "likes": 12,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "FTxyXyrt3Jo": {
+   "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts",
+   "publicado": "2026-11-27T22:07:21Z",
+   "privacidade": "public",
+   "duracao": "PT37S",
+   "views_total": 993,
+   "likes_total": 20,
+   "comentarios_total": 1,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 993,
+    "estimatedMinutesWatched": 175,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 52.7,
+    "subscribersGained": 1,
+    "likes": 20,
     "comments": 1,
     "shares": 0
    }
@@ -1049,7 +1099,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1334,
+    "views": 1337,
     "estimatedMinutesWatched": 248,
     "averageViewDuration": 19,
     "averageViewPercentage": 68.8,
@@ -1104,7 +1154,7 @@
    "publicado": "2026-11-21T15:17:15Z",
    "privacidade": "public",
    "duracao": "PT40S",
-   "views_total": 1359,
+   "views_total": 1358,
    "likes_total": 13,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -1129,13 +1179,13 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 2100,
-    "estimatedMinutesWatched": 561,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 85.19,
-    "subscribersGained": 2,
-    "likes": 27,
-    "comments": 1,
+    "views": 951,
+    "estimatedMinutesWatched": 259,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 79.78,
+    "subscribersGained": 1,
+    "likes": 11,
+    "comments": 0,
     "shares": 1
    }
   },
@@ -1147,17 +1197,7 @@
    "views_total": 1212,
    "likes_total": 18,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1212,
-    "estimatedMinutesWatched": 281,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 70.52,
-    "subscribersGained": 1,
-    "likes": 18,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "YCKKVwNQgfk": {
    "titulo": "INTER NO Z4! A rodada que mexeu no rebaixamento 😱 #shorts",
@@ -1234,8 +1274,8 @@
    "publicado": "2026-11-17T17:50:16Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 909,
-   "likes_total": 8,
+   "views_total": 910,
+   "likes_total": 9,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -1324,7 +1364,7 @@
    "publicado": "2026-11-13T17:50:30Z",
    "privacidade": "public",
    "duracao": "PT39S",
-   "views_total": 778,
+   "views_total": 779,
    "likes_total": 11,
    "comentarios_total": 0,
    "fonte": "data_api"
