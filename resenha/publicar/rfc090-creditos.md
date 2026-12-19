@@ -1,0 +1,11 @@
+# Créditos do rfc090
+
+- Escudos: uso editorial/informativo (ver resenha/escudos/creditos.json).
+- Foto a: imagem da matéria de abcdoabc.com.br (https://abcdoabc.com.br/reducao-dos-gringos-no-brasileirao-palmeiras-i/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: redução dos gringos no brasileirão: palmeiras inicia 2027 no limite e demais paulistas têm mais tempo
+- Foto b: imagem da matéria de dgabc.com.br (https://www.dgabc.com.br/Noticia/4348265/brasileirao-tera-reducao-no-limite-de-jogadores-estrangeiros-a-partir-de-2027); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: brasileirão terá redução no limite de jogadores estrangeiros  - diário do grande abc
+- Foto c: imagem da matéria de cbf.com.br (https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/conselho-tecnico-cbf-apresenta-novidades-do-brasileirao-de-2027); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: conselho técnico: cbf apresenta novidades do brasileirão de 2027
+ - confederação brasileira de futebol conselh
+- Foto d: imagem da matéria de otempo.com.br (https://www.otempo.com.br/sports/futebol-nacional/2026/12/18/confira-todas-as-mudancas-para-o-brasileirao-de-2027-aprovadas-pela-cbf); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: confira todas as mudanças para o brasileirão de 2027 aprovadas pela cbf
+- Foto e: imagem da matéria de diariodonordeste.verdesmares.com.br (https://diariodonordeste.verdesmares.com.br/jogada/cbf-aprova-reducao-de-estrangeiros-e-mudancas-nos-horarios-do-brasileirao-a-partir-de-2027-1.3793069); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: cbf aprova redução de estrangeiros e mudanças nos horários do brasileirão a partir de 2027 - jogada - diário d
+- Foto f: imagem da matéria de flashscore.com.br (https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-calendario-de-2027-tera-brasileirao-em-janeiro-e-paralisacao-para-a-copa-feminina-veja-datas/lYnYqvFE/); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: calendário de 2027 terá brasileirão em janeiro e paralisação para a copa feminina; veja datas | flashscore.com
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
