@@ -28,6 +28,8 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 16/12 (qua) | — | Richarlison pede para jogar no Vasco; Tottenham não fechou nada | Acerto ou recusa é fato novo | rfc087 (17/12 19h30) |
 | 17/12 (qui) | — | Milan estaria disposto a pagar até € 80 mi por Endrick; Real Madrid resiste (sem oferta oficial confirmada) | Resposta do Real ou oferta oficial é fato novo | rfc088 (18/12 11:30) |
 | 17/12 (qui) | — | Corinthians perto de vender André ao Napoli por ~€ 10 mi (sem anúncio oficial); viagem à Itália para exames só depois do Natal (Sportbuzz) | Anúncio oficial ou assinatura rende novo vídeo | rfc089 (18/12 19:30) |
+| 18/12 (sex) | — | Conselho Técnico da CBF apresenta o Brasileirão 2027 (início 27/01, estrangeiros 9→8, 6 pontos por dívida, VAR no escanteio) | Notícia do dia | rfc090 (19/12 11:30) |
+| 18/12 (sex) | — | TJD-AD condena Jefté (Palmeiras) a 2 anos de suspensão por doping; cabe recurso ao CAS | Recurso ao CAS é fato novo | rfc091 (19/12 19:30) |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
 Além disso, o vigia olha todo dia: Champions, Libertadores, Premier League, LaLiga, brasileiros na Europa e polêmicas de arbitragem.
