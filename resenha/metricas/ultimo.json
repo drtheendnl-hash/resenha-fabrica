@@ -1,21 +1,41 @@
 {
- "gerado_em": "2026-12-19T15:54:28+00:00",
+ "gerado_em": "2026-12-20T16:09:38+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "120",
-  "views_total": "92992",
-  "videos": "90"
+  "views_total": "93136",
+  "videos": "92"
  },
  "avisos": [],
  "videos": {
+  "2lyZw3J3-tc": {
+   "titulo": "Arsenal x Man United hoje: líder contra o 19º ⚽ #arsenal",
+   "publicado": "2026-12-20T14:30:01Z",
+   "privacidade": "public",
+   "duracao": "PT25S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "72rM7ql8cbU": {
+   "titulo": "Jefté, do Palmeiras, é suspenso por 2 anos por doping 🚨 #palmeiras",
+   "publicado": "2026-12-19T22:30:24Z",
+   "privacidade": "public",
+   "duracao": "PT26S",
+   "views_total": 7,
+   "likes_total": 1,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "YLJQxmTFhIo": {
    "titulo": "Brasileirão 2027: o que muda nas regras ⚽ #brasileirao",
    "publicado": "2026-12-19T14:07:04Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 0,
-   "likes_total": 0,
+   "views_total": 14,
+   "likes_total": 1,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,7 +44,7 @@
    "publicado": "2026-12-18T22:30:23Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 869,
+   "views_total": 867,
    "likes_total": 6,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -34,8 +54,8 @@
    "publicado": "2026-12-18T14:30:35Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 956,
-   "likes_total": 23,
+   "views_total": 989,
+   "likes_total": 24,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -44,17 +64,27 @@
    "publicado": "2026-12-17T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1112,
+   "views_total": 1152,
    "likes_total": 11,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 989,
+    "estimatedMinutesWatched": 161,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 59.92999999999999,
+    "subscribersGained": 1,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "Fm-n0y-t6WY": {
    "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras",
    "publicado": "2026-12-17T14:09:30Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1064,
+   "views_total": 1076,
    "likes_total": 11,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -64,17 +94,17 @@
    "publicado": "2026-12-16T22:30:37Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1229,
+   "views_total": 1231,
    "likes_total": 19,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 976,
-    "estimatedMinutesWatched": 147,
+    "views": 1176,
+    "estimatedMinutesWatched": 183,
     "averageViewDuration": 16,
-    "averageViewPercentage": 65.57,
+    "averageViewPercentage": 66.17,
     "subscribersGained": 3,
-    "likes": 15,
+    "likes": 19,
     "comments": 0,
     "shares": 0
    }
@@ -84,17 +114,17 @@
    "publicado": "2026-12-16T18:06:48Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1259,
+   "views_total": 1260,
    "likes_total": 18,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1085,
-    "estimatedMinutesWatched": 172,
+    "views": 1250,
+    "estimatedMinutesWatched": 204,
     "averageViewDuration": 15,
-    "averageViewPercentage": 63.57000000000001,
-    "subscribersGained": 2,
-    "likes": 15,
+    "averageViewPercentage": 65.54,
+    "subscribersGained": 3,
+    "likes": 18,
     "comments": 1,
     "shares": 0
    }
@@ -104,25 +134,35 @@
    "publicado": "2026-12-16T14:07:33Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1067,
+   "views_total": 1070,
    "likes_total": 20,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1023,
+    "estimatedMinutesWatched": 150,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 65.95,
+    "subscribersGained": 0,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "sBGwr17CIc4": {
    "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts",
    "publicado": "2026-12-15T22:00:19Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 1344,
+   "views_total": 1343,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1304,
-    "estimatedMinutesWatched": 217,
+    "views": 1317,
+    "estimatedMinutesWatched": 219,
     "averageViewDuration": 17,
-    "averageViewPercentage": 55.08,
+    "averageViewPercentage": 54.83,
     "subscribersGained": 3,
     "likes": 14,
     "comments": 0,
@@ -134,10 +174,20 @@
    "publicado": "2026-12-15T14:30:06Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 999,
+   "views_total": 1000,
    "likes_total": 12,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1000,
+    "estimatedMinutesWatched": 98,
+    "averageViewDuration": 11,
+    "averageViewPercentage": 40.27,
+    "subscribersGained": 1,
+    "likes": 12,
+    "comments": 0,
+    "shares": 1
+   }
   },
   "HJD61u4nrcY": {
    "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
@@ -169,10 +219,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1061,
-    "estimatedMinutesWatched": 137,
+    "views": 1072,
+    "estimatedMinutesWatched": 139,
     "averageViewDuration": 14,
-    "averageViewPercentage": 56.269999999999996,
+    "averageViewPercentage": 56.58,
     "subscribersGained": 2,
     "likes": 9,
     "comments": 0,
@@ -184,7 +234,7 @@
    "publicado": "2026-12-13T20:45:22Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1186,
+   "views_total": 1187,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -199,6 +249,16 @@
     "shares": 0
    }
   },
+  "SpBE1OqCPnQ": {
+   "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
+   "publicado": "2026-12-20T08:33:52Z",
+   "privacidade": "private",
+   "duracao": "PT23S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "2moXjn0L4lE": {
    "titulo": "Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts",
    "publicado": "2026-12-13T13:07:52Z",
@@ -209,10 +269,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1138,
+    "views": 1140,
     "estimatedMinutesWatched": 172,
     "averageViewDuration": 18,
-    "averageViewPercentage": 67.29,
+    "averageViewPercentage": 67.36,
     "subscribersGained": 1,
     "likes": 11,
     "comments": 1,
@@ -224,30 +284,20 @@
    "publicado": "2026-12-13T03:09:12Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1025,
+   "views_total": 1026,
    "likes_total": 13,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1024,
+    "views": 1025,
     "estimatedMinutesWatched": 140,
     "averageViewDuration": 15,
-    "averageViewPercentage": 54.59,
+    "averageViewPercentage": 54.49,
     "subscribersGained": 0,
     "likes": 13,
     "comments": 1,
     "shares": 0
    }
-  },
-  "72rM7ql8cbU": {
-   "titulo": "Jefté, do Palmeiras, é suspenso por 2 anos por doping 🚨 #palmeiras",
-   "publicado": "2026-12-19T08:37:04Z",
-   "privacidade": "private",
-   "duracao": "PT26S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
   },
   "gaX-XJzDkFA": {
    "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shorts",
@@ -279,7 +329,7 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1062,
+    "views": 1063,
     "estimatedMinutesWatched": 220,
     "averageViewDuration": 20,
     "averageViewPercentage": 66.83,
@@ -339,7 +389,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1079,
+    "views": 1080,
     "estimatedMinutesWatched": 181,
     "averageViewDuration": 20,
     "averageViewPercentage": 67.12,
@@ -354,7 +404,7 @@
    "publicado": "2026-12-10T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1307,
+   "views_total": 1308,
    "likes_total": 25,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -394,12 +444,12 @@
    "publicado": "2026-12-09T23:05:24Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 1092,
+   "views_total": 1093,
    "likes_total": 22,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1089,
+    "views": 1091,
     "estimatedMinutesWatched": 216,
     "averageViewDuration": 17,
     "averageViewPercentage": 54.09,
@@ -454,7 +504,7 @@
    "publicado": "2026-12-09T10:50:31Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1109,
+   "views_total": 1111,
    "likes_total": 13,
    "comentarios_total": 2,
    "fonte": "data_api",
@@ -546,13 +596,13 @@
    "duracao": "PT27S",
    "views_total": 1043,
    "likes_total": 15,
-   "comentarios_total": 1,
+   "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1040,
-    "estimatedMinutesWatched": 201,
+    "views": 1043,
+    "estimatedMinutesWatched": 202,
     "averageViewDuration": 20,
-    "averageViewPercentage": 77.38,
+    "averageViewPercentage": 77.29,
     "subscribersGained": 3,
     "likes": 15,
     "comments": 1,
@@ -704,15 +754,15 @@
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1113,
+   "views_total": 1114,
    "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1104,
-    "estimatedMinutesWatched": 171,
+    "views": 1110,
+    "estimatedMinutesWatched": 172,
     "averageViewDuration": 18,
-    "averageViewPercentage": 65.84,
+    "averageViewPercentage": 65.73,
     "subscribersGained": 0,
     "likes": 13,
     "comments": 0,
@@ -845,7 +895,7 @@
    "privacidade": "public",
    "duracao": "PT24S",
    "views_total": 1044,
-   "likes_total": 25,
+   "likes_total": 24,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
@@ -887,6 +937,26 @@
     "likes": 53,
     "comments": 1,
     "shares": 4
+   }
+  },
+  "ZZk0vyzki9E": {
+   "titulo": "Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileirao #shorts",
+   "publicado": "2026-11-29T20:14:58Z",
+   "privacidade": "public",
+   "duracao": "PT57S",
+   "views_total": 1187,
+   "likes_total": 30,
+   "comentarios_total": 8,
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1187,
+    "estimatedMinutesWatched": 256,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 45.41,
+    "subscribersGained": 1,
+    "likes": 30,
+    "comments": 4,
+    "shares": 0
    }
   },
   "l6egsmQcDj8": {
@@ -1094,7 +1164,7 @@
    "publicado": "2026-11-22T17:50:24Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1337,
+   "views_total": 1339,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -1137,17 +1207,7 @@
    "views_total": 1241,
    "likes_total": 17,
    "comentarios_total": 2,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1241,
-    "estimatedMinutesWatched": 203,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 62.36999999999999,
-    "subscribersGained": 2,
-    "likes": 17,
-    "comments": 2,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "zcuquQR_kNg": {
    "titulo": "A SEMANA MAIS LOUCA DO PALMEIRAS: Flamengo hoje e final da Libertadores 🏆 #shorts",
@@ -1157,17 +1217,7 @@
    "views_total": 1358,
    "likes_total": 13,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1359,
-    "estimatedMinutesWatched": 423,
-    "averageViewDuration": 34,
-    "averageViewPercentage": 86.93,
-    "subscribersGained": 5,
-    "likes": 13,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "DDXryeGqhyk": {
    "titulo": "SÁBADO DE 2 FINAIS: Flamengo pode ser campeão e Galo x Boca 🏆 #shorts",
@@ -1177,17 +1227,7 @@
    "views_total": 2100,
    "likes_total": 27,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 951,
-    "estimatedMinutesWatched": 259,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 79.78,
-    "subscribersGained": 1,
-    "likes": 11,
-    "comments": 0,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "HZSdLJlROS8": {
    "titulo": "O que o torcedor diz x o que ele quer dizer 😂 #futebol #resenha",
@@ -1274,7 +1314,7 @@
    "publicado": "2026-11-17T17:50:16Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 910,
+   "views_total": 913,
    "likes_total": 9,
    "comentarios_total": 0,
    "fonte": "data_api"
