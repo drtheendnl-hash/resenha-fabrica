@@ -30,6 +30,8 @@ Marque "coberto" com o id do Short quando o assunto já tiver vídeo.
 | 17/12 (qui) | — | Corinthians perto de vender André ao Napoli por ~€ 10 mi (sem anúncio oficial); viagem à Itália para exames só depois do Natal (Sportbuzz) | Anúncio oficial ou assinatura rende novo vídeo | rfc089 (18/12 19:30) |
 | 18/12 (sex) | — | Conselho Técnico da CBF apresenta o Brasileirão 2027 (início 27/01, estrangeiros 9→8, 6 pontos por dívida, VAR no escanteio) | Notícia do dia | rfc090 (19/12 11:30) |
 | 18/12 (sex) | — | TJD-AD condena Jefté (Palmeiras) a 2 anos de suspensão por doping; cabe recurso ao CAS | Recurso ao CAS é fato novo | rfc091 (19/12 19:30) |
+| 20/12 (dom) | 13h30 | Arsenal x Manchester United (Emirates): líder x 19º | Prévia no mesmo dia, brasileiros dos dois lados | rfc092 (20/12 11:30) |
+| 19/12 (sáb) | — | Raphinha faz 2 gols em 6 min; Barcelona 3 x 0 Real Sociedad com um a menos | Brasileiro em alta | rfc093 (20/12 19:30) |
 
 Fontes da primeira versão (30/11/2026): kit rfc043 (Metrópoles, Nosso Palestra, Flashscore).
 Além disso, o vigia olha todo dia: Champions, Libertadores, Premier League, LaLiga, brasileiros na Europa e polêmicas de arbitragem.
