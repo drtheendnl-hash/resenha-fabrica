@@ -44,10 +44,7 @@ CFG = {
   },
   "c": {
    "materia": [
-    "https://www.tribunadosertao.com.br/esportes/2026/12/19/1049412-raphinha-marca-2-gols-relampago-sobre-a-real-sociedad-e-brilha-na-vitoria-do-barcelona"
-   ],
-   "exigir": [
-    "raphinha"
+    "https://www.foxelite.com.br/2026/12/raphinha-marca-dois-gols-pelo-barcelona.html"
    ]
   },
   "d": {
@@ -60,7 +57,7 @@ CFG = {
   },
   "f": {
    "materia": [
-    "https://www.365scores.com/pt-br/news/magazine/raphinha-gabriel-jesus-barcelona-goleia-malaga-laliga/"
+    "https://www.tribunadosertao.com.br/esportes/2026/12/19/1049412-raphinha-marca-2-gols-relampago-sobre-a-real-sociedad-e-brilha-na-vitoria-do-barcelona"
    ],
    "exigir": [
     "raphinha"
@@ -74,7 +71,7 @@ CFG = {
  },
  "publicar": {
   "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
-  "descricao": "Raphinha marcou dois gols em menos de seis minutos e o Barcelona venceu a Real Sociedad por 3 x 0 no sábado (19/12), pela LaLiga. O primeiro saiu com menos de um minuto; no primeiro tempo, o Barça ficou com um a menos após a expulsão de Gerard Martín. Cancelo fez o terceiro no segundo tempo, em passe de Raphinha.\n\nFoi o melhor jogo do Raphinha na temporada? Comenta 👇\n\nFontes: Terra, TV Sim Brasil, Boa Informação, Sopa Cultural e Tribuna do Sertão.\nFotos: Terra, Lance, Tribuna do Sertão, TV Sim Brasil (arquivo da Seleção) e 365Scores (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código.\n\n#raphinha #barcelona #laliga #shorts",
+  "descricao": "Raphinha marcou dois gols em menos de seis minutos e o Barcelona venceu a Real Sociedad por 3 x 0 no sábado (19/12), pela LaLiga. O primeiro saiu com menos de um minuto; no primeiro tempo, o Barça ficou com um a menos após a expulsão de Gerard Martín. Cancelo fez o terceiro no segundo tempo, em passe de Raphinha.\n\nFoi o melhor jogo do Raphinha na temporada? Comenta 👇\n\nFontes: Terra, TV Sim Brasil, Boa Informação, Sopa Cultural e Tribuna do Sertão.\nFotos: Terra, Lance, Fox Notícias, TV Sim Brasil (arquivo da Seleção) e Tribuna do Sertão (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código.\n\n#raphinha #barcelona #laliga #shorts",
   "tags": [
    "raphinha",
    "barcelona",
