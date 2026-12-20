@@ -1,0 +1,8 @@
+# Créditos do rfc092
+
+- Foto a: imagem da matéria de sports.yahoo.com (https://sports.yahoo.com/soccer/articles/arsenal-vs-manchester-united-preview-195936070.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: arsenal vs manchester united preview: injuries, suspensions, and predicted lineups
+- Foto b: imagem da matéria de somosfanaticos.fans (https://somosfanaticos.fans/br/futebol-europeu/arsenal-x-manchester-united-onde-assistir-ao-vivo); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: arsenal x manchester united: horário, transmissão e prováveis escalações foto de contexto: londres, reino unid
+- Foto c: imagem da matéria de sports.yahoo.com (https://sports.yahoo.com/soccer/articles/match-preview-arsenal-vs-manchester-234125830.html); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: match preview: arsenal vs manchester united
+- Foto d: imagem da matéria de olhardigital.com.br (https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/arsenal-x-manchester-united-onde-assistir-horario-e-escalacoes-do-jogo-da-premier-league); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: arsenal x manchester united: onde assistir, horário e escalações do jogo da premier league
+- Foto f: imagem da matéria de noataque.com.br (https://noataque.com.br/futebol/campeonato-ingles/time/manchester-united/noticia/2026/12/20/em-qual-canal-vai-passar-arsenal-x-manchester-united-hoje-20-12); uso editorial, por conta e risco do Resenha FC. Legenda da fonte: em qual canal vai passar arsenal x manchester united hoje (20/12)?
+- Voz: IA (Gemini Cruz ou Edge Antonio). Gráficos, trilha e efeitos: gerados por código.
