@@ -7,7 +7,7 @@ Fontes (conferidas em 20/12/2026):
   - Expulsão de Gerard Martín no 1º tempo (minuto 37/38 diverge, não entra): Terra, TV Sim. Boa troca o autor (erro), não entra.
   - Cancelo no 2º tempo em passe de Raphinha: TV Sim e Boa.
   - NÃO usados: vantagem sobre o Real Madrid (o Real joga hoje 17h e o número muda), posição da Real Sociedad, minuto e tipo do 2º gol, 'título/vice' da Boa (erro).
-  - Fotos: Terra (legenda: momento do 1º gol de Raphinha), Lance, Tribuna do Sertão, TV Sim (arquivo da Seleção, avisado no vídeo), 365Scores (fundo do CTA). Nome só sobre foto com legenda confirmada.
+  - Fotos: Terra (legenda: momento do 1º gol de Raphinha), Lance, Futbol Centroamérica, TV Sim (arquivo da Seleção, avisado no vídeo), MedioTiempo (CTA). Nome só sobre foto com legenda confirmada.
 """
 import json, pathlib, sys
 
@@ -44,7 +44,11 @@ CFG = {
   },
   "c": {
    "materia": [
-    "https://www.foxelite.com.br/2026/12/raphinha-marca-dois-gols-pelo-barcelona.html"
+    "https://futbolcentroamerica.com/noticias/barcelona-goleo-3-0-real-sociedad-doblete-raphinha-joao-cancelo-expulsion-gerard-martin-liga-aKGMG7S78GZx",
+    "https://101tvsevilla.es/el-barcelona-supera-a-la-real-sociedad-por-3-0-pese-a-jugar-una-hora-con-diez"
+   ],
+   "exigir": [
+    "barcelona"
    ]
   },
   "d": {
@@ -57,10 +61,10 @@ CFG = {
   },
   "f": {
    "materia": [
-    "https://www.tribunadosertao.com.br/esportes/2026/12/19/1049412-raphinha-marca-2-gols-relampago-sobre-a-real-sociedad-e-brilha-na-vitoria-do-barcelona"
+    "https://www.mediotiempo.com/futbol/la-liga/resumen-partido-barcelona-vs-real-sociedad-laliga-2026"
    ],
    "exigir": [
-    "raphinha"
+    "barcelona"
    ]
   }
  },
@@ -71,7 +75,7 @@ CFG = {
  },
  "publicar": {
   "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
-  "descricao": "Raphinha marcou dois gols em menos de seis minutos e o Barcelona venceu a Real Sociedad por 3 x 0 no sábado (19/12), pela LaLiga. O primeiro saiu com menos de um minuto; no primeiro tempo, o Barça ficou com um a menos após a expulsão de Gerard Martín. Cancelo fez o terceiro no segundo tempo, em passe de Raphinha.\n\nFoi o melhor jogo do Raphinha na temporada? Comenta 👇\n\nFontes: Terra, TV Sim Brasil, Boa Informação, Sopa Cultural e Tribuna do Sertão.\nFotos: Terra, Lance, Fox Notícias, TV Sim Brasil (arquivo da Seleção) e Tribuna do Sertão (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código.\n\n#raphinha #barcelona #laliga #shorts",
+  "descricao": "Raphinha marcou dois gols em menos de seis minutos e o Barcelona venceu a Real Sociedad por 3 x 0 no sábado (19/12), pela LaLiga. O primeiro saiu com menos de um minuto; no primeiro tempo, o Barça ficou com um a menos após a expulsão de Gerard Martín. Cancelo fez o terceiro no segundo tempo, em passe de Raphinha.\n\nFoi o melhor jogo do Raphinha na temporada? Comenta 👇\n\nFontes: Terra, TV Sim Brasil, Boa Informação, Sopa Cultural e Tribuna do Sertão.\nFotos: Terra, Lance, Futbol Centroamérica, TV Sim Brasil (arquivo da Seleção) e MedioTiempo (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código.\n\n#raphinha #barcelona #laliga #shorts",
   "tags": [
    "raphinha",
    "barcelona",
