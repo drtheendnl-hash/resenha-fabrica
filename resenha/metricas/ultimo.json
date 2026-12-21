@@ -1,20 +1,30 @@
 {
- "gerado_em": "2026-12-20T16:09:38+00:00",
+ "gerado_em": "2026-12-21T20:15:08+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "120",
-  "views_total": "93136",
-  "videos": "92"
+  "views_total": "93218",
+  "videos": "93"
  },
  "avisos": [],
  "videos": {
+  "SpBE1OqCPnQ": {
+   "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
+   "publicado": "2026-12-20T22:30:11Z",
+   "privacidade": "public",
+   "duracao": "PT23S",
+   "views_total": 8,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "2lyZw3J3-tc": {
    "titulo": "Arsenal x Man United hoje: líder contra o 19º ⚽ #arsenal",
    "publicado": "2026-12-20T14:30:01Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 0,
+   "views_total": 12,
    "likes_total": 0,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -24,7 +34,7 @@
    "publicado": "2026-12-19T22:30:24Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 7,
+   "views_total": 13,
    "likes_total": 1,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -34,7 +44,7 @@
    "publicado": "2026-12-19T14:07:04Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 14,
+   "views_total": 15,
    "likes_total": 1,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -44,7 +54,7 @@
    "publicado": "2026-12-18T22:30:23Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 867,
+   "views_total": 869,
    "likes_total": 6,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -54,27 +64,37 @@
    "publicado": "2026-12-18T14:30:35Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 989,
-   "likes_total": 24,
+   "views_total": 1013,
+   "likes_total": 26,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 990,
+    "estimatedMinutesWatched": 145,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 68.22,
+    "subscribersGained": 2,
+    "likes": 24,
+    "comments": 0,
+    "shares": 1
+   }
   },
   "q9Eubchg2Fc": {
    "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts",
    "publicado": "2026-12-17T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1152,
-   "likes_total": 11,
+   "views_total": 1170,
+   "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 989,
-    "estimatedMinutesWatched": 161,
+    "views": 1152,
+    "estimatedMinutesWatched": 189,
     "averageViewDuration": 16,
-    "averageViewPercentage": 59.92999999999999,
+    "averageViewPercentage": 60.22,
     "subscribersGained": 1,
-    "likes": 8,
+    "likes": 11,
     "comments": 0,
     "shares": 0
    }
@@ -84,10 +104,20 @@
    "publicado": "2026-12-17T14:09:30Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1076,
+   "views_total": 1091,
    "likes_total": 11,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1078,
+    "estimatedMinutesWatched": 142,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 65.12,
+    "subscribersGained": 0,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "geH_jvRBloY": {
    "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts",
@@ -99,10 +129,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1176,
-    "estimatedMinutesWatched": 183,
+    "views": 1231,
+    "estimatedMinutesWatched": 192,
     "averageViewDuration": 16,
-    "averageViewPercentage": 66.17,
+    "averageViewPercentage": 65.88,
     "subscribersGained": 3,
     "likes": 19,
     "comments": 0,
@@ -119,10 +149,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1250,
-    "estimatedMinutesWatched": 204,
+    "views": 1260,
+    "estimatedMinutesWatched": 206,
     "averageViewDuration": 15,
-    "averageViewPercentage": 65.54,
+    "averageViewPercentage": 65.44,
     "subscribersGained": 3,
     "likes": 18,
     "comments": 1,
@@ -134,13 +164,13 @@
    "publicado": "2026-12-16T14:07:33Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1070,
+   "views_total": 1071,
    "likes_total": 20,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1023,
-    "estimatedMinutesWatched": 150,
+    "views": 1067,
+    "estimatedMinutesWatched": 157,
     "averageViewDuration": 16,
     "averageViewPercentage": 65.95,
     "subscribersGained": 0,
@@ -154,17 +184,17 @@
    "publicado": "2026-12-15T22:00:19Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 1343,
+   "views_total": 1342,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1317,
-    "estimatedMinutesWatched": 219,
+    "views": 1344,
+    "estimatedMinutesWatched": 224,
     "averageViewDuration": 17,
-    "averageViewPercentage": 54.83,
+    "averageViewPercentage": 54.7,
     "subscribersGained": 3,
-    "likes": 14,
+    "likes": 15,
     "comments": 0,
     "shares": 0
    }
@@ -175,11 +205,11 @@
    "privacidade": "public",
    "duracao": "PT29S",
    "views_total": 1000,
-   "likes_total": 12,
+   "likes_total": 11,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1000,
+    "views": 1001,
     "estimatedMinutesWatched": 98,
     "averageViewDuration": 11,
     "averageViewPercentage": 40.27,
@@ -219,7 +249,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1072,
+    "views": 1073,
     "estimatedMinutesWatched": 139,
     "averageViewDuration": 14,
     "averageViewPercentage": 56.58,
@@ -234,30 +264,20 @@
    "publicado": "2026-12-13T20:45:22Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1187,
+   "views_total": 1188,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1186,
-    "estimatedMinutesWatched": 155,
+    "views": 1187,
+    "estimatedMinutesWatched": 156,
     "averageViewDuration": 13,
-    "averageViewPercentage": 55.54,
+    "averageViewPercentage": 55.60000000000001,
     "subscribersGained": 3,
     "likes": 17,
     "comments": 0,
     "shares": 0
    }
-  },
-  "SpBE1OqCPnQ": {
-   "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
-   "publicado": "2026-12-20T08:33:52Z",
-   "privacidade": "private",
-   "duracao": "PT23S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
   },
   "2moXjn0L4lE": {
    "titulo": "Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts",
@@ -289,7 +309,7 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1025,
+    "views": 1026,
     "estimatedMinutesWatched": 140,
     "averageViewDuration": 15,
     "averageViewPercentage": 54.49,
@@ -344,7 +364,7 @@
    "publicado": "2026-12-12T14:30:28Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 1116,
+   "views_total": 1119,
    "likes_total": 22,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -409,7 +429,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1307,
+    "views": 1308,
     "estimatedMinutesWatched": 227,
     "averageViewDuration": 20,
     "averageViewPercentage": 68.66,
@@ -449,7 +469,7 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1091,
+    "views": 1093,
     "estimatedMinutesWatched": 216,
     "averageViewDuration": 17,
     "averageViewPercentage": 54.09,
@@ -509,10 +529,10 @@
    "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1109,
-    "estimatedMinutesWatched": 184,
+    "views": 1111,
+    "estimatedMinutesWatched": 185,
     "averageViewDuration": 15,
-    "averageViewPercentage": 56.879999999999995,
+    "averageViewPercentage": 56.89999999999999,
     "subscribersGained": 8,
     "likes": 13,
     "comments": 1,
@@ -529,10 +549,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 2131,
+    "views": 2132,
     "estimatedMinutesWatched": 500,
     "averageViewDuration": 20,
-    "averageViewPercentage": 62.24000000000001,
+    "averageViewPercentage": 62.21,
     "subscribersGained": 3,
     "likes": 40,
     "comments": 0,
@@ -594,7 +614,7 @@
    "publicado": "2026-12-07T14:30:04Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1043,
+   "views_total": 1044,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -759,10 +779,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1110,
-    "estimatedMinutesWatched": 172,
+    "views": 1114,
+    "estimatedMinutesWatched": 173,
     "averageViewDuration": 18,
-    "averageViewPercentage": 65.73,
+    "averageViewPercentage": 66,
     "subscribersGained": 0,
     "likes": 13,
     "comments": 0,
@@ -857,17 +877,7 @@
    "views_total": 971,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 971,
-    "estimatedMinutesWatched": 165,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 65.8,
-    "subscribersGained": 2,
-    "likes": 8,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "6-zVhKKv668": {
    "titulo": "Goleiro pode fazer gol com a mão? 🧤🤔 #regrasdofutebol #shorts",
@@ -904,7 +914,7 @@
     "averageViewDuration": 12,
     "averageViewPercentage": 52.61,
     "subscribersGained": 5,
-    "likes": 25,
+    "likes": 24,
     "comments": 2,
     "shares": 0
    }
@@ -964,7 +974,7 @@
    "publicado": "2026-11-29T12:30:36Z",
    "privacidade": "public",
    "duracao": "PT19S",
-   "views_total": 904,
+   "views_total": 908,
    "likes_total": 8,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -999,10 +1009,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1030,
+    "views": 1031,
     "estimatedMinutesWatched": 142,
     "averageViewDuration": 16,
-    "averageViewPercentage": 57.34,
+    "averageViewPercentage": 57.220000000000006,
     "subscribersGained": 3,
     "likes": 12,
     "comments": 1,
@@ -1134,8 +1144,8 @@
    "publicado": "2026-11-23T15:14:17Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1257,
-   "likes_total": 21,
+   "views_total": 1262,
+   "likes_total": 20,
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
@@ -1167,17 +1177,7 @@
    "views_total": 1339,
    "likes_total": 17,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1337,
-    "estimatedMinutesWatched": 248,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 68.8,
-    "subscribersGained": 3,
-    "likes": 17,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "VWYhofuLAYo": {
    "titulo": "Flamengo campeão, Boca campeão e agora a final do Palmeiras na Libertadores",

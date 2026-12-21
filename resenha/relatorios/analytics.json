@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-20T16:09:38+00:00",
+ "gerado_em": "2026-12-21T20:15:08+00:00",
  "periodo": {
-  "startDate": "2026-11-22",
-  "endDate": "2026-12-19"
+  "startDate": "2026-11-23",
+  "endDate": "2026-12-20"
  },
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "120",
-  "views_total": "93136",
-  "videos": "92"
+  "views_total": "93218",
+  "videos": "93"
  },
  "por_dia": [
-  {
-   "day": "2026-11-22",
-   "views": 1870,
-   "estimatedMinutesWatched": 419,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 57.830000000000005,
-   "likes": 30,
-   "comments": 2,
-   "shares": 0,
-   "subscribersGained": 5,
-   "subscribersLost": 1
-  },
   {
    "day": "2026-11-23",
    "views": 2074,
@@ -301,7 +289,7 @@
   },
   {
    "day": "2026-12-16",
-   "views": 3406,
+   "views": 3409,
    "estimatedMinutesWatched": 510,
    "averageViewDuration": 15,
    "averageViewPercentage": 63.22,
@@ -322,28 +310,52 @@
    "shares": 0,
    "subscribersGained": 2,
    "subscribersLost": 2
+  },
+  {
+   "day": "2026-12-18",
+   "views": 2151,
+   "estimatedMinutesWatched": 282,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 66.26,
+   "likes": 33,
+   "comments": 0,
+   "shares": 1,
+   "subscribersGained": 2,
+   "subscribersLost": 0
+  },
+  {
+   "day": "2026-12-19",
+   "views": 162,
+   "estimatedMinutesWatched": 24,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 66.1,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 62725,
-   "estimatedMinutesWatched": 11050,
+   "views": 63171,
+   "estimatedMinutesWatched": 10939,
    "averageViewDuration": 19,
-   "averageViewPercentage": 62.419999999999995,
-   "likes": 945,
-   "comments": 48,
-   "shares": 11,
-   "subscribersGained": 103,
-   "subscribersLost": 16
+   "averageViewPercentage": 62.7,
+   "likes": 950,
+   "comments": 46,
+   "shares": 12,
+   "subscribersGained": 100,
+   "subscribersLost": 15
   }
  ],
  "por_video": [
   {
    "video": "-llyaHJ-IJM",
-   "views": 2131,
+   "views": 2132,
    "estimatedMinutesWatched": 500,
    "averageViewDuration": 20,
-   "averageViewPercentage": 62.24000000000001,
+   "averageViewPercentage": 62.21,
    "likes": 40,
    "comments": 0,
    "shares": 0,
@@ -378,6 +390,19 @@
    "titulo": "Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shorts"
   },
   {
+   "video": "sBGwr17CIc4",
+   "views": 1344,
+   "estimatedMinutesWatched": 224,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 54.7,
+   "likes": 15,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 1,
+   "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts"
+  },
+  {
    "video": "stItVYvtM4o",
    "views": 1338,
    "estimatedMinutesWatched": 305,
@@ -391,34 +416,8 @@
    "titulo": "Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts"
   },
   {
-   "video": "TWugV-tEecQ",
-   "views": 1337,
-   "estimatedMinutesWatched": 248,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 68.8,
-   "likes": 17,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "Goleiro pode adiantar no pênalti? 🧤👣 #pênalti #var #arbitragem"
-  },
-  {
-   "video": "sBGwr17CIc4",
-   "views": 1317,
-   "estimatedMinutesWatched": 219,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 54.83,
-   "likes": 14,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 1,
-   "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts"
-  },
-  {
    "video": "57jHDz6AjG4",
-   "views": 1307,
+   "views": 1308,
    "estimatedMinutesWatched": 227,
    "averageViewDuration": 20,
    "averageViewPercentage": 68.66,
@@ -428,6 +427,19 @@
    "subscribersGained": 3,
    "subscribersLost": 0,
    "titulo": "Real meteu 4 no Arsenal com Vini no BANCO 😳 #realmadrid #shorts"
+  },
+  {
+   "video": "2WfyAjpizFI",
+   "views": 1260,
+   "estimatedMinutesWatched": 206,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 65.44,
+   "likes": 18,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "titulo": "Quem tirou o Palmeiras não segurou o PSG 🏆 #psg #shorts"
   },
   {
    "video": "VKf8C3J2yLc",
@@ -443,17 +455,17 @@
    "titulo": "Tirou a camisa no gol? AMARELO 🟨👕 #regras #arbitragem"
   },
   {
-   "video": "2WfyAjpizFI",
-   "views": 1250,
-   "estimatedMinutesWatched": 204,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 65.54,
-   "likes": 18,
-   "comments": 1,
+   "video": "geH_jvRBloY",
+   "views": 1231,
+   "estimatedMinutesWatched": 192,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 65.88,
+   "likes": 19,
+   "comments": 0,
    "shares": 0,
    "subscribersGained": 3,
    "subscribersLost": 0,
-   "titulo": "Quem tirou o Palmeiras não segurou o PSG 🏆 #psg #shorts"
+   "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts"
   },
   {
    "video": "YIVNESd4oPg",
@@ -469,6 +481,19 @@
    "titulo": "Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts"
   },
   {
+   "video": "YoH9Qkkp45Y",
+   "views": 1187,
+   "estimatedMinutesWatched": 156,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 55.60000000000001,
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "titulo": "Gabriel Jesus sai do banco e mete 2 pelo Barça 😳 #barcelona #shorts"
+  },
+  {
    "video": "ZZk0vyzki9E",
    "views": 1187,
    "estimatedMinutesWatched": 256,
@@ -480,32 +505,6 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileirao #shorts"
-  },
-  {
-   "video": "YoH9Qkkp45Y",
-   "views": 1186,
-   "estimatedMinutesWatched": 155,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 55.54,
-   "likes": 17,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "Gabriel Jesus sai do banco e mete 2 pelo Barça 😳 #barcelona #shorts"
-  },
-  {
-   "video": "geH_jvRBloY",
-   "views": 1176,
-   "estimatedMinutesWatched": 183,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 66.17,
-   "likes": 19,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts"
   },
   {
    "video": "4HnakTfubl8",
@@ -532,6 +531,19 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shorts"
+  },
+  {
+   "video": "q9Eubchg2Fc",
+   "views": 1152,
+   "estimatedMinutesWatched": 189,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 60.22,
+   "likes": 11,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts"
   },
   {
    "video": "J0yGGDbSoXo",
@@ -626,10 +638,10 @@
   },
   {
    "video": "XhYKjfetzZU",
-   "views": 1110,
-   "estimatedMinutesWatched": 172,
+   "views": 1114,
+   "estimatedMinutesWatched": 173,
    "averageViewDuration": 18,
-   "averageViewPercentage": 65.73,
+   "averageViewPercentage": 66,
    "likes": 13,
    "comments": 0,
    "shares": 0,
@@ -639,10 +651,10 @@
   },
   {
    "video": "Sr18vsCoaYE",
-   "views": 1109,
-   "estimatedMinutesWatched": 184,
+   "views": 1111,
+   "estimatedMinutesWatched": 185,
    "averageViewDuration": 15,
-   "averageViewPercentage": 56.879999999999995,
+   "averageViewPercentage": 56.89999999999999,
    "likes": 13,
    "comments": 1,
    "shares": 1,
@@ -652,7 +664,7 @@
   },
   {
    "video": "aia3x2YWqrg",
-   "views": 1091,
+   "views": 1093,
    "estimatedMinutesWatched": 216,
    "averageViewDuration": 17,
    "averageViewPercentage": 54.09,
@@ -677,6 +689,19 @@
    "titulo": "Corinthians ainda pode ser REBAIXADO fora de campo 😳 #corinthians #shorts"
   },
   {
+   "video": "Fm-n0y-t6WY",
+   "views": 1078,
+   "estimatedMinutesWatched": 142,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 65.12,
+   "likes": 11,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras"
+  },
+  {
    "video": "eich-0a0Bg4",
    "views": 1078,
    "estimatedMinutesWatched": 195,
@@ -691,7 +716,7 @@
   },
   {
    "video": "HgIFDuWRHwo",
-   "views": 1072,
+   "views": 1073,
    "estimatedMinutesWatched": 139,
    "averageViewDuration": 14,
    "averageViewPercentage": 56.58,
@@ -701,6 +726,19 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "Inter escolhe o técnico: Jair Ventura 😳 #internacional #shorts"
+  },
+  {
+   "video": "CrNv91XjYyM",
+   "views": 1067,
+   "estimatedMinutesWatched": 157,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 65.95,
+   "likes": 20,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Reviravolta: saída de Yuri Alberto é suspensa 😳 #corinthians #shorts"
   },
   {
    "video": "yIJ4OLGNyns",
@@ -747,7 +785,7 @@
    "estimatedMinutesWatched": 158,
    "averageViewDuration": 12,
    "averageViewPercentage": 52.61,
-   "likes": 25,
+   "likes": 24,
    "comments": 2,
    "shares": 0,
    "subscribersGained": 5,
@@ -782,10 +820,10 @@
   },
   {
    "video": "yUG_6xtitl4",
-   "views": 1030,
+   "views": 1031,
    "estimatedMinutesWatched": 142,
    "averageViewDuration": 16,
-   "averageViewPercentage": 57.34,
+   "averageViewPercentage": 57.220000000000006,
    "likes": 12,
    "comments": 1,
    "shares": 0,
@@ -808,7 +846,7 @@
   },
   {
    "video": "HBarVzKAFcg",
-   "views": 1025,
+   "views": 1026,
    "estimatedMinutesWatched": 140,
    "averageViewDuration": 15,
    "averageViewPercentage": 54.49,
@@ -818,19 +856,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "O ex-Botafogo que o Fla queria decidiu o título 😳 #river #shorts"
-  },
-  {
-   "video": "CrNv91XjYyM",
-   "views": 1023,
-   "estimatedMinutesWatched": 150,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 65.95,
-   "likes": 20,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Reviravolta: saída de Yuri Alberto é suspensa 😳 #corinthians #shorts"
   },
   {
    "video": "RjvsgElfwYA",
@@ -899,7 +924,7 @@
   },
   {
    "video": "24XvMcStWps",
-   "views": 1000,
+   "views": 1001,
    "estimatedMinutesWatched": 98,
    "averageViewDuration": 11,
    "averageViewPercentage": 40.27,
@@ -937,17 +962,17 @@
    "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts"
   },
   {
-   "video": "q9Eubchg2Fc",
-   "views": 989,
-   "estimatedMinutesWatched": 161,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 59.92999999999999,
-   "likes": 8,
+   "video": "7wX8NGfTf_4",
+   "views": 990,
+   "estimatedMinutesWatched": 145,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 68.22,
+   "likes": 24,
    "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
+   "shares": 1,
+   "subscribersGained": 2,
    "subscribersLost": 0,
-   "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts"
+   "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick"
   },
   {
    "video": "x0l8fzUgi08",
@@ -974,35 +999,22 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Goleiro pode fazer gol com a mão? 🧤🤔 #regrasdofutebol #shorts"
-  },
-  {
-   "video": "UgHve2TTVmc",
-   "views": 971,
-   "estimatedMinutesWatched": 165,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 65.8,
-   "likes": 8,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 59438,
-   "estimatedMinutesWatched": 10443
+   "views": 59928,
+   "estimatedMinutesWatched": 10379
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2882,
-   "estimatedMinutesWatched": 474
+   "views": 2870,
+   "estimatedMinutesWatched": 472
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 137,
+   "views": 135,
    "estimatedMinutesWatched": 27
   },
   {
@@ -1012,22 +1024,22 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 63,
-   "estimatedMinutesWatched": 9
-  },
-  {
-   "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 57,
-   "estimatedMinutesWatched": 57
-  },
-  {
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 19,
+   "views": 61,
    "estimatedMinutesWatched": 10
   },
   {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 21,
+   "estimatedMinutesWatched": 13
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 18,
+   "estimatedMinutesWatched": 8
+  },
+  {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 13,
+   "views": 12,
    "estimatedMinutesWatched": 3
   },
   {
