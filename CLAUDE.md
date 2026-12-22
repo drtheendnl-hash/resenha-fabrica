@@ -57,7 +57,7 @@ Os 4 últimos Shorts (19 e 20/12) tiveram 8 a 15 views: o feed parou de entregar
 - **Variar o molde:** rodízio de layouts (A cartão com moldura, B tela cheia com foto inteira e vídeo, C gráfico animado de tabela/placar/comparação, D meme). Nunca o mesmo layout em dois vídeos seguidos.
 - **Título:** no máximo 1 em 5 com 😳; sem sufixo fixo; durações variadas (18 a 40 s).
 - **6 a 8 matérias por kit em `retratos`**, evitando os sites que devolvem 403 (Gazeta Esportiva, brasileirao.com.br, spacemoney); a mesma foto não aparece em duas cenas.
-- **Nada é publicado direto:** os próximos 3 vídeos ficam `aguardando` até o Jonatan ver (por exemplo, pelo resumo no chat). O agente avisa e espera.
+- **Publicação direta de volta (Jonatan, 22/12 08:05: "pode voltar a publicar sem o meu okay"):** o agente publica sozinho, desde que a conferência visual passe e todas as regras acima fechem; se algo não fechar, fica `aguardando` e o agente avisa.
 - Mantém: 2 fontes por fato, aviso de conteúdo sintético, créditos de imagem, CTA falado com pergunta, sem vídeo de transmissão baixado por agente.
 
 ## Ritmo e grade
