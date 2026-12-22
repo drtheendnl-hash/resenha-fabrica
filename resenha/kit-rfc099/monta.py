@@ -23,65 +23,59 @@ CFG = {
  "quando": "agora",
  "retratos": {
   "pe": {
-   "ordem": [
-    "commons",
-    "materia"
-   ],
-   "q": "Pelé",
    "materia": [
-    "https://pt.wikipedia.org/wiki/Pel%C3%A9"
+    "https://www.lance.com.br/santos/santos-publica-homenagem-a-pele-nas-redes-sociais.html",
+    "https://www.folhape.com.br/esportes/dois-anos-sem-pele-santos-e-cbf-prestam-homenagem-ao-rei-do-futebol/381239/",
+    "https://www.lance.com.br/futebol-internacional/barcelona-relembra-tres-vezes-em-que-pele-jogou-com-o-santos-no-camp-nou.html",
+    "https://trivela.com.br/pele/"
    ],
    "exigir": [
     "pelé",
     "pele"
-   ]
+   ],
+   "q": "Pelé"
   },
   "ka": {
-   "ordem": [
-    "commons",
-    "materia"
-   ],
-   "q": "Kaká Milan",
    "materia": [
-    "https://pt.wikipedia.org/wiki/Kak%C3%A1"
+    "https://www.flashscore.com.br/noticias/futebol-serie-a-kaka-volta-ao-san-siro-antes-de-derbi-e-entra-no-hall-da-fama-do-milan/KG5aXX8L/",
+    "https://www.folhape.com.br/esportes/kaka-ancelotti-selecao/412295/",
+    "https://www.band.com.br/esportes/futebol/kaka-diz-que-aceitaria-atuar-com-ancelotti-na-selecao-se-surgir-oportunidade-estou-pronto",
+    "https://www.itatiaia.com.br/esportes/futebol/selecao-brasileira/kaka-e-direto-ao-falar-sobre-chance-de-auxiliar-ancelotti-na-selecao/"
    ],
    "exigir": [
     "kaká",
     "kaka"
-   ]
+   ],
+   "q": "Kaká"
   },
   "ro": {
-   "ordem": [
-    "commons",
-    "materia"
-   ],
-   "q": "Ronaldinho Barcelona",
    "materia": [
-    "https://pt.wikipedia.org/wiki/Ronaldinho_Ga%C3%BAcho"
+    "https://www.opovo.com.br/esportes/2026/10/24/ronaldinho-gaucho-anuncia-volta-aos-gramados-pelo-italiano-ravenna.html",
+    "https://www.folhape.com.br/esportes/ronaldinho-ravenna-serie-c-italiana/520337/",
+    "https://ohoje.com/2026/11/15/ronaldinho-gaucho-reestreia-no-futebol-aos-46-anos-e-participa-de-vitoria-do-ravenna/"
    ],
    "exigir": [
     "ronaldinho"
-   ]
+   ],
+   "q": "Ronaldinho"
   },
   "hu": {
-   "ordem": [
-    "commons",
-    "materia"
-   ],
-   "q": "Hulk Atlético Mineiro",
    "materia": [
-    "https://pt.wikipedia.org/wiki/Hulk_(futebolista)"
+    "https://www.flashscore.com.br/noticias/futebol-mineiro-hulk-esquece-flu-estreia-em-2026-e-garante-que-cumprira-contrato-com-o-atletico-mg/fR1fWYvf/",
+    "https://www.flashscore.com.br/noticias/futebol-brasileirao-betano-hulk-nega-pedido-de-rescisao-no-atletico-mg-e-faz-desabafo-sobre-desvalorizacao/no6EjSmT/",
+    "https://www.flashscore.com.br/noticias/futebol-serie-a-betano-hulk-despede-se-do-atletico-mg-com-homenagem-dos-adeptos-sem-palavras-para-agradecer/n7waT81S/"
    ],
    "exigir": [
     "hulk"
-   ]
+   ],
+   "q": "Hulk footballer"
   }
  },
  "clipes": {
   "0": {
    "buscas": [
     {
-     "q": "soccer ball kick slow motion",
+     "q": "soccer ball on grass close up",
      "exigir": [
       "ball",
       "soccer",
@@ -91,12 +85,18 @@ CFG = {
       "fans",
       "crowd",
       "flag",
-      "people"
+      "people",
+      "feet",
+      "legs",
+      "child",
+      "kid",
+      "boy",
+      "girl"
      ]
     }
    ],
    "reserva": [
-    "mixkit:bola"
+    "mixkit:estadio"
    ]
   }
  },

@@ -4,6 +4,7 @@ Fontes (conferidas em 22/12/2026):
   - Bruno Rodrigues anunciado pelo Grêmio (ex-Palmeiras): Flashscore mercado ao vivo 21/12 (https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/); Jornal do Comércio (https://www.jornaldocomercio.com/esportes/2026/12/1274696-gremio-anuncia-bruno-rodrigues-e-avanca-por-luiz-araujo.html); ABC do ABC.
   - Patrick (Novorizontino) encaminhado ao São Paulo: Flashscore 20/12 (proposta aceita, André Hernan); Tribuna de Jundiaí "São Paulo encaminha primeiro reforço para 2027"; ABC do ABC "São Paulo avança para contratar 1º reforço".
   - Lucas Barbosa (Bragantino) encaminhado ao Palmeiras por R$ 45 milhões: O Liberal 19/12 ("encaminha"); BNews ("acerta compra ... por R$ 45 milhões"); NC News 19/12 ("fecha R$ 45 mi").
+  - Foto do Patrick retirada no teste: a matéria trouxe uma pessoa que não deu para confirmar como o jogador (regra: na dúvida, escudo).
   - NÃO usados: tempo de contrato de Bruno Rodrigues (1 fonte), valor por Patrick (1 fonte).
 """
 import json, pathlib, sys
@@ -39,17 +40,6 @@ CFG = {
    ],
    "exigir": [
     "bruno rodrigues"
-   ]
-  },
-  "pt": {
-   "materia": [
-    "https://abcdoabc.com.br/sao-paulo-avanca-para-contratar-1o-reforco",
-    "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-encaminha-primeiro-reforco-para-2027/",
-    "https://abcdoabc.com.br/sao-paulo-vai-pagar-r-7-milhoes/",
-    "https://boca.com.br/esportes/sao-paulo-contratacao-zagueiro-patrick"
-   ],
-   "exigir": [
-    "patrick"
    ]
   },
   "lb": {

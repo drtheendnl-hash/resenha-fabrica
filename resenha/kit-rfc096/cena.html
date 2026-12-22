@@ -17,9 +17,9 @@ usarEdicao('tv');
 function c0(t,l,u){if(!temVideo())fotoInteira('br',u);veuLeve();bugTV('MERCADO · 22/12');manchete('MERCADO DA BOLA',380,p(u,0,.12),K.am,124);manchete('3 REFORÇOS',540,p(u,.08,.22),K.giz,100);
   escudo('gre',W/2-280,860,170,p(u,.3,.45));escudo('sao',W/2,860,170,p(u,.38,.53));escudo('pal',W/2+280,860,170,p(u,.46,.61));}
 function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('br',uu,{z0:1,z1:1.06})],[.55,uu=>fotoCheia('br',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV('MERCADO · 22/12');manchete('GRÊMIO ANUNCIA',370,p(u,0,.12),K.am,110);transferencia('pal','gre','Bruno Rodrigues',760,p(u,.08,.5),t,'OFICIAL');}
-function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('pt',uu,{z0:1,z1:1.06})],[.55,uu=>fotoCheia('pt',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV('MERCADO · 22/12');manchete('SÃO PAULO ENCAMINHA',370,p(u,0,.12),K.am,100);transferencia('nov','sao','Patrick',760,p(u,.08,.5),t,'PERTO');}
+function c2(t,l,u){fundo(t,'rgba(255,65,51,.35)');escudo('sao',W/2,1000,560,1,false,.12);veuLeve();bugTV('MERCADO · 22/12');manchete('SÃO PAULO ENCAMINHA',370,p(u,0,.12),K.am,100);transferencia('nov','sao','Patrick',760,p(u,.08,.5),t,'PERTO');}
 function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('lb',uu,{z0:1,z1:1.06})],[.55,uu=>fotoCheia('lb',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV('MERCADO · 22/12');manchete('R$ 45 MILHÕES',370,p(u,0,.12),K.am,124);transferencia('rbb','pal','Lucas Barbosa',760,p(u,.08,.5),t,'PERTO');}
 const CENAS=[c0,c1,c2,c3];
 cenaCTA=function(t,l,u){fundo(t,'rgba(47,107,255,.35)');escudo('gre',W/2-280,900,170,p(u,0,.1));escudo('sao',W/2,900,170,p(u,.05,.15));escudo('pal',W/2+280,900,170,p(u,.1,.2));fechoLeve(t,u,'QUAL REFORÇO É O MELHOR?');rodape();};
-iniciarPecas(["br","pt","lb","gre","sao","pal","rbb","nov"]);
+iniciarPecas(["br","lb","gre","sao","pal","rbb","nov"]);
 </script></body></html>
