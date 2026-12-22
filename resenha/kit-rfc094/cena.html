@@ -18,11 +18,11 @@ window.LEG_Y=()=>1230;
 const LEG=[["Alysson fez dois gols no Chelsea. Já dá pra pensar na Seleção?", "Seleção"], ["Os dois gols saíram antes do intervalo, em Stamford Bridge.", "intervalo"], ["Depois, o Villa ficou com um a menos, com a expulsão de João Gomes, e o Chelsea teve um gol anulado.", "anulado"], ["Resultado: Villa em sétimo, com vinte e cinco pontos. O Chelsea é o décimo, com vinte e três.", "sétimo"]];
 
 // Estilo B v2 (22/12, pedido do Jonatan): foto INTEIRA (fotoInteira), vídeo de banco nas cenas 1 e 3, 2 planos por cena, sem selo e sem cartão de CTA.
-function c0(t,l,u){planos(u,[[0,uu=>fotoInteira('a',uu,{z0:1,z1:1.06})],[.5,uu=>fotoCheia('a',uu,{z0:1.05,z1:1.15,fy0:.15,fy1:.1})]]);veuLeve();
+function c0(t,l,u){planos(u,[[0,uu=>fotoInteira('a',uu,{z0:1,z1:1.06})],[.5,uu=>fotoCheia('a',uu,{z0:1.05,z1:1.15,fy0:0,fy1:0})]]);veuLeve();
   bugTV('VILLA 2 x 0 CHE');manchete('2 GOLS',380,p(u,0,.12),K.am,150);manchete('NO CHELSEA',530,p(u,.06,.2),K.giz,96);}
 function c1(t,l,u){if(!temVideo())fotoInteira('f',u,{z0:1,z1:1.1});
   bugTV('VILLA 2 x 0 CHE');manchete('ANTES DO',380,p(u,0,.12),K.giz,96);manchete('INTERVALO',520,p(u,.05,.18),K.am,136);}
-function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('b',uu,{z0:1,z1:1.06,dx:-20})],[.5,uu=>fotoCheia('b',uu,{z0:1.1,z1:1.2,fx0:.55,fx1:.5,fy0:.3,fy1:.3})]]);veuLeve();
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('b',uu,{z0:1,z1:1.06,dx:-20})],[.5,uu=>fotoCheia('b',uu,{z0:1.1,z1:1.2,fx0:.55,fx1:.5,fy0:0,fy1:0})]]);veuLeve();
   bugTV('VILLA 2 x 0 CHE');manchete('VILLA COM 10',380,p(u,0,.12),K.am,128);manchete('E GOL ANULADO',520,p(u,.05,.18),K.giz,90);}
 function c3(t,l,u){if(!temVideo())fotoInteira('f',u,{z0:1.05,z1:1.15});
   bugTV('VILLA 2 x 0 CHE');manchete('VILLA: 7º',380,p(u,0,.12),K.am,132);manchete('CHELSEA: 10º',530,p(u,.06,.2),K.giz,96);}

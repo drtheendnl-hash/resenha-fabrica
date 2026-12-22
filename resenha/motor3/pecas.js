@@ -169,7 +169,7 @@ function fotoInteira(n,u,{z0=1,z1=1.08,dx=0,dy=0,y=H*.47,larg=W,borda=false,alt=
   if(borda){X.save();X.lineWidth=6;X.strokeStyle='rgba(242,241,234,.8)';X.strokeRect(x,yy,w,h);X.restore();}
   return true;}
 // fotoCheia(): foto cobrindo a tela toda (recorte), com foco (fx,fy de 0 a 1) e zoom que andam durante o plano. Para fotos verticais ou de rosto.
-function fotoCheia(n,u,{z0=1,z1=1.15,fx0=.5,fy0=.3,fx1=.5,fy1=.3}={}){
+function fotoCheia(n,u,{z0=1,z1=1.15,fx0=.5,fy0=.05,fx1=.5,fy1=.05}={}){
   const im=FT[n];if(!im)return false;const z=lerp(z0,z1,ease(u)),fx=lerp(fx0,fx1,u),fy=lerp(fy0,fy1,u);
   const k=Math.max(W/im.width,H/im.height)*z,dw=im.width*k,dh=im.height*k;X.drawImage(im,-(dw-W)*fx,-(dh-H)*fy,dw,dh);return true;}
 // planos(): uma cena com vários planos (corte seco + pulinho de zoom). lista = [[fração_de_início, função(u_do_plano)], ...]
