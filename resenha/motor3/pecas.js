@@ -211,12 +211,12 @@ function transferencia(escA,escB,nome,y,q,t=0,stat=null){if(q<=0)return;const E=
   const qn=p(q,.55,.85);if(qn>0&&nome){X.save();X.globalAlpha=cl(qn*2);X.font=`900 64px ${F}`;const w=X.measureText(nome.toUpperCase()).width+70;X.translate(W/2,y+170);X.scale(back(qn),back(qn));rr(-w/2,-50,w,100,12,c);txt(nome.toUpperCase(),0,4,64,K.noite);X.restore();}
   if(stat)statusMercado(stat,stat==='OFICIAL'?K.verdao:(stat==='PROPOSTA'?K.azul:K.ver),y-200,p(q,.7,1));}
 // quiz em 4 quadros (formato "quiz"): fotos[4] = nomes em FT, rot[4] = legenda de cada quadro, escolha = índice que acende no fim (ou -1)
-function grade4(fotos,rot,u,escolha=-1,qEsc=0){const w=W/2,h=H/2;fotos.forEach((n,i)=>{const x=(i%2)*w,y=Math.floor(i/2)*h,im=FT[n];X.save();X.beginPath();X.rect(x,y,w,h);X.clip();
+function grade4(fotos,rot,u,escolha=-1,qEsc=0){const w=W/2,h=H/2,esc=[].concat(escolha).filter(v=>v>=0);fotos.forEach((n,i)=>{const x=(i%2)*w,y=Math.floor(i/2)*h,im=FT[n];X.save();X.beginPath();X.rect(x,y,w,h);X.clip();
     X.fillStyle='#111';X.fillRect(x,y,w,h);if(im){const k=Math.max(w/im.width,h/im.height)*(1.02+.05*u),dw=im.width*k,dh=im.height*k;X.drawImage(im,x+(w-dw)/2,y-(dh-h)*.08,dw,dh);}
-    if(escolha>=0&&qEsc>0&&i!==escolha){X.fillStyle=`rgba(0,0,0,${.65*qEsc})`;X.fillRect(x,y,w,h);}X.restore();
+    if(esc.length&&qEsc>0&&!esc.includes(i)){X.fillStyle=`rgba(0,0,0,${.65*qEsc})`;X.fillRect(x,y,w,h);}X.restore();
     if(rot&&rot[i])txt(rot[i],x+w/2,y+h-80,Math.min(58,900/rot[i].length),K.giz,{borda:12});});
   X.fillStyle=K.noite;X.fillRect(W/2-5,0,10,H);X.fillRect(0,H/2-5,W,10);
-  if(escolha>=0&&qEsc>0){const x=(escolha%2)*w,y=Math.floor(escolha/2)*h;X.save();X.globalAlpha=qEsc;X.lineWidth=16;X.strokeStyle=(window.EDIT&&EDIT.cor)||K.am;X.strokeRect(x+8,y+8,w-16,h-16);X.restore();}}
+  esc.forEach(e=>{if(qEsc<=0)return;const x=(e%2)*w,y=Math.floor(e/2)*h;X.save();X.globalAlpha=qEsc;X.lineWidth=16;X.strokeStyle=(window.EDIT&&EDIT.cor)||K.am;X.strokeRect(x+8,y+8,w-16,h-16);X.restore();});}
 // cronômetro digital no centro (00:05 → 00:00), para o quiz
 function cronometro(total,t0,t,q,x=W/2,y=H/2){if(q<=0)return;const rest=Math.max(0,total-(t-t0)),s=Math.ceil(rest),c=(window.EDIT&&EDIT.cor)||'#39FF88';X.save();X.translate(x,y);X.scale(back(q),back(q));
   rr(-190,-80,380,160,30,'rgba(10,13,16,.92)');txt('00:'+String(s).padStart(2,'0'),0,6,110,rest<=1.01?K.ver:c);X.restore();return rest;}

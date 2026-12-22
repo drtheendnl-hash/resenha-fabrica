@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc099 — TESTE de formato (estudo de 22/12). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0, 25.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8], [20.25, 24.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1150;
+const LEG=[["Você sabe o nome de verdade desses craques? Parte um.", "verdade"], ["Pelé se chama Edson Arantes do Nascimento.", "Edson"], ["Kaká é Ricardo Izecson dos Santos Leite.", "Ricardo"], ["Ronaldinho é Ronaldo de Assis Moreira.", "Ronaldo"], ["E o Hulk? Givanildo Vieira de Sousa.", "Givanildo"]];
+usarEdicao('raiz');
+function c0(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.35)');veuLeve();bugTV('PARTE 1');manchete('NOME DE VERDADE',420,p(u,0,.12),K.am,118);manchete('DOS CRAQUES',580,p(u,.08,.22),K.giz,100);}
+function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('pe',uu,{z0:1,z1:1.06})],[.55,uu=>fotoCheia('pe',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV('PARTE 1');
+  manchete('PELÉ',380,p(u,0,.1),K.am,150);manchete('EDSON ARANTES DO NASCIMENTO',1500,p(u,.25,.4),K.giz,64);}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('ka',uu,{z0:1,z1:1.06})],[.55,uu=>fotoCheia('ka',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV('PARTE 1');
+  manchete('KAKÁ',380,p(u,0,.1),K.am,150);manchete('RICARDO IZECSON DOS SANTOS LEITE',1500,p(u,.25,.4),K.giz,64);}
+function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('ro',uu,{z0:1,z1:1.06})],[.55,uu=>fotoCheia('ro',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV('PARTE 1');
+  manchete('RONALDINHO',380,p(u,0,.1),K.am,150);manchete('RONALDO DE ASSIS MOREIRA',1500,p(u,.25,.4),K.giz,64);}
+function c4(t,l,u){planos(u,[[0,uu=>fotoInteira('hu',uu,{z0:1,z1:1.06})],[.55,uu=>fotoCheia('hu',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV('PARTE 1');
+  manchete('HULK',380,p(u,0,.1),K.am,150);manchete('GIVANILDO VIEIRA DE SOUSA',1500,p(u,.25,.4),K.giz,64);}
+const CENAS=[c0,c1,c2,c3,c4];
+cenaCTA=function(t,l,u){grade4(['pe','ka','ro','hu'],['PELÉ','KAKÁ','RONALDINHO','HULK'],u);X.fillStyle='rgba(0,0,0,.4)';X.fillRect(0,0,W,H);fechoLeve(t,u,'QUAL TE SURPREENDEU?','PARTE 2 VEM AÍ 👀');rodape();};
+iniciarPecas(["pe","ka","ro","hu"]);
+</script></body></html>

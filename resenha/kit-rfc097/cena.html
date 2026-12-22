@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc097 — TESTE de formato (estudo de 22/12). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0, 1, 2, 3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Já sabe contra quem o seu time estreia no Brasileirão de dois mil e vinte e sete?", "estreia"], ["A primeira rodada está marcada para vinte e sete e vinte e oito de janeiro. E já começa com clássico: Vasco e Corinthians.", "clássico"], ["O Grêmio recebe o Bragantino, e o Atlético Mineiro pega o Juventude, em casa.", "recebe"], ["E o Flamengo estreia fora, contra o Vila Nova. A tabela ainda é preliminar.", "fora"]];
+usarEdicao('jornal');
+function c0(t,l,u){if(!temVideo())fundo(t,'rgba(255,65,51,.3)');veuLeve();bugTV('BRASILEIRÃO 2027');manchete('RODADA 1',420,p(u,0,.12),K.am,170);manchete('27 E 28 DE JANEIRO',600,p(u,.1,.25),K.giz,80);
+  escudo('vas',W/2-150,880,190,p(u,.3,.45));escudo('cor',W/2+150,880,190,p(u,.38,.53));}
+function c1(t,l,u){if(!temVideo())fundo(t,'rgba(255,65,51,.3)');veuLeve();bugTV('RODADA 1');manchete('O CLÁSSICO',330,p(u,0,.1),K.am,110);
+  rodadaCards([['vas','VASCO','cor','CORINTHIANS'],['flu','FLUMINENSE','mir','MIRASSOL'],['pal','PALMEIRAS','for','FORTALEZA']],560,u,160);}
+function c2(t,l,u){if(!temVideo())fundo(t,'rgba(255,65,51,.3)');veuLeve();bugTV('RODADA 1');manchete('MAIS JOGOS',330,p(u,0,.1),K.am,110);
+  rodadaCards([['gre','GRÊMIO','rbb','BRAGANTINO'],['cam','ATLÉTICO-MG','juv','JUVENTUDE'],['sao','SÃO PAULO','bah','BAHIA']],560,u,160);}
+function c3(t,l,u){if(!temVideo())fundo(t,'rgba(255,65,51,.3)');veuLeve();bugTV('RODADA 1');manchete('FLAMENGO FORA',330,p(u,0,.1),K.am,110);
+  rodadaCards([['vnv','VILA NOVA','fla','FLAMENGO'],['cap','ATHLETICO','san','SANTOS'],['vtb','VITÓRIA','cru','CRUZEIRO'],['nvz','NOVORIZONTINO','cfc','CORITIBA']],530,u,150);}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){fundo(t,'rgba(255,65,51,.35)');escudo('fla',W/2-280,900,170,p(u,0,.1));escudo('pal',W/2,900,170,p(u,.05,.15));escudo('cor',W/2+280,900,170,p(u,.1,.2));fechoLeve(t,u,'QUAL JOGO VOCÊ NÃO PERDE?');rodape();};
+iniciarPecas(["flu","vas","cor","pal","sao","gre","rbb","cam","fla","mir","for","bah","nvz","cfc","juv","cap","san","vtb","cru","vnv"]);
+</script></body></html>

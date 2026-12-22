@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc098 — TESTE de formato (estudo de 22/12). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Quem foi o artilheiro do Brasileirão de dois mil e vinte e seis? Você tem cinco segundos.", "artilheiro"], ["Tempo! E tem pegadinha: foram dois.", "dois"], ["Pedro, do Flamengo, e Viveros, do Athletico, terminaram com vinte e um gols cada.", "vinte"], ["Os dois dividiram a artilharia do campeonato.", "dividiram"]];
+usarEdicao('neon');
+function c0(t,l,u){grade4(['pe','vi','ga','ka'],['PEDRO','VIVEROS','GABIGOL','KAIO JORGE'],u);cronometro(5,RR[0]+.6,t,p(u,0,.08));
+  manchete('QUEM FOI O ARTILHEIRO?',150,p(u,0,.1),K.giz,72);}
+function c1(t,l,u){grade4(['pe','vi','ga','ka'],['PEDRO','VIVEROS','GABIGOL','KAIO JORGE'],u,[0,1],p(u,.15,.35));manchete('EMPATE!',H/2,p(u,.2,.35),K.am,150);}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('pe',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('vi',uu,{z0:1,z1:1.06})]]);veuLeve();bugTV('BRASILEIRÃO 2026');
+  manchete('21 GOLS',380,p(u,0,.12),K.am,170);manchete(u<.5?'PEDRO':'VIVEROS',1500,1,K.giz,90);}
+function c3(t,l,u){if(!temVideo())fundo(t,'rgba(57,255,136,.25)');veuLeve();bugTV('BRASILEIRÃO 2026');manchete('ARTILHARIA',380,p(u,0,.12),K.am,130);manchete('DIVIDIDA',540,p(u,.06,.2),K.giz,110);}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){grade4(['pe','vi','ga','ka'],null,u,[0,1],1);X.fillStyle='rgba(0,0,0,.45)';X.fillRect(0,0,W,H);fechoLeve(t,u,'VOCÊ ACERTOU?');rodape();};
+iniciarPecas(["pe","vi","ga","ka"]);
+</script></body></html>
