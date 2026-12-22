@@ -1,20 +1,40 @@
 {
- "gerado_em": "2026-12-21T20:15:08+00:00",
+ "gerado_em": "2026-12-22T17:58:31+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "120",
-  "views_total": "93218",
-  "videos": "93"
+  "inscritos": "122",
+  "views_total": "93272",
+  "videos": "95"
  },
  "avisos": [],
  "videos": {
+  "NDaRZ9JkHks": {
+   "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos",
+   "publicado": "2026-12-22T13:30:13Z",
+   "privacidade": "public",
+   "duracao": "PT24S",
+   "views_total": 661,
+   "likes_total": 16,
+   "comentarios_total": 1,
+   "fonte": "data_api"
+  },
+  "Wy5K7TewNQA": {
+   "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson",
+   "publicado": "2026-12-22T10:21:56Z",
+   "privacidade": "public",
+   "duracao": "PT25S",
+   "views_total": 1002,
+   "likes_total": 15,
+   "comentarios_total": 1,
+   "fonte": "data_api"
+  },
   "SpBE1OqCPnQ": {
    "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
    "publicado": "2026-12-20T22:30:11Z",
    "privacidade": "public",
    "duracao": "PT23S",
-   "views_total": 8,
+   "views_total": 9,
    "likes_total": 0,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -24,8 +44,8 @@
    "publicado": "2026-12-20T14:30:01Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 12,
-   "likes_total": 0,
+   "views_total": 16,
+   "likes_total": 1,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -34,7 +54,7 @@
    "publicado": "2026-12-19T22:30:24Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 13,
+   "views_total": 14,
    "likes_total": 1,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -64,7 +84,7 @@
    "publicado": "2026-12-18T14:30:35Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1013,
+   "views_total": 1031,
    "likes_total": 26,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -84,12 +104,12 @@
    "publicado": "2026-12-17T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1170,
+   "views_total": 1172,
    "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1152,
+    "views": 1149,
     "estimatedMinutesWatched": 189,
     "averageViewDuration": 16,
     "averageViewPercentage": 60.22,
@@ -109,7 +129,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1078,
+    "views": 1076,
     "estimatedMinutesWatched": 142,
     "averageViewDuration": 16,
     "averageViewPercentage": 65.12,
@@ -189,7 +209,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1344,
+    "views": 1343,
     "estimatedMinutesWatched": 224,
     "averageViewDuration": 17,
     "averageViewPercentage": 54.7,
@@ -209,7 +229,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1001,
+    "views": 1000,
     "estimatedMinutesWatched": 98,
     "averageViewDuration": 11,
     "averageViewPercentage": 40.27,
@@ -218,6 +238,46 @@
     "comments": 0,
     "shares": 1
    }
+  },
+  "VfDmS5SagKw": {
+   "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz",
+   "publicado": "2026-12-22T12:14:08Z",
+   "privacidade": "private",
+   "duracao": "PT21S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "udcI9XfZ6m0": {
+   "titulo": "Brasileirão 2027: a 1ª rodada inteira, jogo por jogo 📅 #brasileirao",
+   "publicado": "2026-12-22T12:11:26Z",
+   "privacidade": "private",
+   "duracao": "PT25S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "3c9BA3sUhhM": {
+   "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol",
+   "publicado": "2026-12-22T11:59:59Z",
+   "privacidade": "private",
+   "duracao": "PT20S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "pWeWLNJfrJA": {
+   "titulo": "Mercado da bola: Grêmio, São Paulo e Palmeiras se mexem 🔁 #mercadodabola",
+   "publicado": "2026-12-22T11:59:29Z",
+   "privacidade": "private",
+   "duracao": "PT24S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "HJD61u4nrcY": {
    "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
@@ -464,7 +524,7 @@
    "publicado": "2026-12-09T23:05:24Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 1093,
+   "views_total": 1094,
    "likes_total": 22,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -564,7 +624,7 @@
    "publicado": "2026-12-08T14:30:23Z",
    "privacidade": "public",
    "duracao": "PT35S",
-   "views_total": 1054,
+   "views_total": 1055,
    "likes_total": 16,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -774,7 +834,7 @@
    "publicado": "2026-12-03T22:30:16Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1114,
+   "views_total": 1115,
    "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -877,7 +937,17 @@
    "views_total": 971,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 971,
+    "estimatedMinutesWatched": 165,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 65.8,
+    "subscribersGained": 2,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "6-zVhKKv668": {
    "titulo": "Goleiro pode fazer gol com a mão? 🧤🤔 #regrasdofutebol #shorts",
@@ -977,7 +1047,17 @@
    "views_total": 908,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 904,
+    "estimatedMinutesWatched": 91,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 84.79,
+    "subscribersGained": 1,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "ph7xnLZqCnQ": {
    "titulo": "PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #shorts",
@@ -1114,7 +1194,7 @@
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 667,
+   "views_total": 668,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1127,17 +1207,7 @@
    "views_total": 994,
    "likes_total": 6,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 994,
-    "estimatedMinutesWatched": 590,
-    "averageViewDuration": 56,
-    "averageViewPercentage": 128.16,
-    "subscribersGained": 0,
-    "likes": 6,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "VKf8C3J2yLc": {
    "titulo": "Tirou a camisa no gol? AMARELO 🟨👕 #regras #arbitragem",
@@ -1147,17 +1217,7 @@
    "views_total": 1262,
    "likes_total": 20,
    "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1257,
-    "estimatedMinutesWatched": 243,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 72.44,
-    "subscribersGained": 1,
-    "likes": 21,
-    "comments": 3,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "UWfqEGi9hXg": {
    "titulo": "ESTREIA PESADELO! Pochettino leva 4 do Liverpool e o United segue no Z3 😱 #shorts",
@@ -1446,16 +1506,6 @@
    "duracao": "PT38S",
    "views_total": 908,
    "likes_total": 9,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
-  "CI-Efl3r5FI": {
-   "titulo": "O pênalti NÃO é a 11 metros 🤯⚽ #curiosidades #futebol",
-   "publicado": "2026-11-09T17:45:42Z",
-   "privacidade": "public",
-   "duracao": "PT29S",
-   "views_total": 1273,
-   "likes_total": 26,
    "comentarios_total": 0,
    "fonte": "data_api"
   }
