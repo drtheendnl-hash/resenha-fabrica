@@ -7,29 +7,24 @@
 const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8]/*FIM*/;
 const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5]]/*FIMVZ*/;
 const IMP=/*IMP*/[]/*FIMIMP*/;
-const VIDSEG=[];
+const VIDSEG=[1,3];
 const FOTOS=[];
 const ACENTO=[K.ver,K.azul,K.am,K.ver];
-const TRANS=["flash", "faixa", "glitch", "faixa"];
-const LEG=[["O Santos anunciou a renovação de Neymar até o fim de dois mil e vinte e sete.", "renovação"], ["O clube avisou na segunda-feira, dia vinte e um, que o Príncipe da Vila segue em casa.", "segue em casa"], ["Nesta segunda passagem, são cento e sessenta e dois gols em duzentos e noventa e um jogos. É o nono maior artilheiro do clube.", "cento e sessenta e dois"], ["O Santos volta à Libertadores em dois mil e vinte e sete, e Neymar deve estar lá.", "Libertadores"]];
-// foto em duas camadas: fundo escurecido em tela cheia + quadro nítido (não corta o rosto como o recorte 9:16)
-function quadro(n,u,t,tom,fx=.5,alt=null,fy=.3){
-  fundo(t,tom);const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,360,1,true);return;}
-  fundoFoto(n,u,.74);const x=40,y=570,w=1000,h=680,k=Math.max(w/im.width,h/im.height)*(1+.07*u),dw=im.width*k,dh=im.height*k;
-  X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(x,y,w,h,40,'#000');X.shadowBlur=0;
-  X.beginPath();X.roundRect(x,y,w,h,40);X.clip();X.drawImage(im,x-(dw-w)*fx,y-(dh-h)*fy,dw,dh);X.restore();
-  X.save();X.lineWidth=8;X.strokeStyle='rgba(242,241,234,.85)';X.beginPath();X.roundRect(x,y,w,h,40);X.stroke();X.restore();}
-function c0(t,l,u){quadro('a',u,t,'rgba(30,30,30,.3)',0.5,null,0.3);selo(1,'OFICIAL',K.ver,170);
-texto('NEYMAR RENOVA',390,p(u,0,0.15),110,K.am,14);texto('ATÉ O FIM DE 2027',1340,p(u,.3,.45),62,K.giz,10);rodape();}
-function c1(t,l,u){quadro('b',u,t,'rgba(30,30,30,.3)',0.5,null,0.3);selo(1,'SANTOS',K.azul,170);
-texto('SEGUE EM CASA',390,p(u,0.1,0.3),116,K.am,14);texto('ANÚNCIO NA SEGUNDA (21/12)',1340,p(u,.3,.45),56,K.giz,10);rodape();}
-function c2(t,l,u){quadro('c',u,t,'rgba(30,30,30,.3)',0.5,null,0.3);selo(1,'2ª PASSAGEM',K.ver,170);
-texto('162 GOLS',390,p(u,0.1,0.3),150,K.am,14);texto('EM 291 JOGOS PELO SANTOS',1340,p(u,.3,.45),58,K.giz,10);rodape();}
-function c3(t,l,u){quadro('d',u,t,'rgba(30,30,30,.3)',0.5,null,0.3);selo(1,'2027',K.azul,170);
-texto('LIBERTADORES',390,p(u,0.1,0.3),120,K.am,14);texto('VILA BELMIRO',1340,p(u,.3,.45),62,K.giz,10);rodape();}
+const TRANS_OLD=["flash", "faixa", "glitch", "faixa"];
+const TRANS=["corte","corte","corte","corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Neymar na Libertadores pelo Santos? Ele renovou até o fim de dois mil e vinte e sete.", "Libertadores"], ["O anúncio saiu na segunda-feira: o Príncipe da Vila segue em casa.", "segue em casa"], ["Nesta segunda passagem, são cento e sessenta e dois gols em duzentos e noventa e um jogos. É o nono maior artilheiro do clube.", "nono"], ["E o Santos volta à Libertadores em dois mil e vinte e sete.", "volta"]];
+// Estilo B (22/12): foto inteira, vídeo nas cenas 1 e 3, 2 planos por cena, marcador no canto, fecho leve.
+function c0(t,l,u){planos(u,[[0,uu=>fotoInteira('a',uu,{z0:1,z1:1.06})],[.5,uu=>fotoCheia('a',uu,{z0:1.05,z1:1.15})]]);veuLeve();
+  bugTV('SANTOS · ATÉ 2027');manchete('NEYMAR FICA',380,p(u,0,.12),K.am,140);manchete('ATÉ O FIM DE 2027',530,p(u,.06,.2),K.giz,84);}
+function c1(t,l,u){if(!temVideo())fotoInteira('f',u,{z0:1,z1:1.1});
+  bugTV('SANTOS · ATÉ 2027');statusMercado('OFICIAL',K.verdao,420,p(u,0,.15));manchete('SEGUE EM CASA',580,p(u,.08,.22),K.giz,96);}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('b',uu,{z0:1,z1:1.06,dx:-20})],[.5,uu=>fotoInteira('c',uu,{z0:1.02,z1:1.08,dx:20})]]);veuLeve();
+  bugTV('SANTOS · ATÉ 2027');manchete('162 GOLS',380,p(u,0,.12),K.am,150);manchete('EM 291 JOGOS',530,p(u,.06,.2),K.giz,90);}
+function c3(t,l,u){if(!temVideo())fotoInteira('d',u,{z0:1.02,z1:1.12});
+  bugTV('SANTOS · ATÉ 2027');manchete('LIBERTADORES',380,p(u,0,.12),K.am,124);manchete('2027',530,p(u,.06,.2),K.giz,110);}
 const CENAS=[c0,c1,c2,c3];
-// CTA também com foto ao fundo (nenhuma cena só de cartão)
-const _fundo=fundo,_cta=cenaCTA;
-cenaCTA=function(t,l,u){fundo=(t2,tom)=>{_fundo(t2,tom);fundoFoto('f',u,.66);};_cta(t,l,u);fundo=_fundo;};
+cenaCTA=function(t,l,u){X.fillStyle=K.noite;X.fillRect(0,0,W,H);fotoInteira('d',u,{z0:1,z1:1.08,y:H*.6});veuLeve();fechoLeve(t,u,'NEYMAR AINDA É O CRAQUE?');rodape();};
 iniciarPecas(["a", "b", "c", "d", "f"]);
 </script></body></html>

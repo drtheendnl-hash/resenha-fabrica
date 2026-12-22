@@ -16,10 +16,10 @@ sys.path.insert(0, str(AQUI.parent / "motor3"))
 import kit # noqa: E402
 
 LINHAS = [
- "O Santos anunciou a renovação de Neymar até o fim de dois mil e vinte e sete.",
- "O clube avisou na segunda-feira, dia vinte e um, que o Príncipe da Vila segue em casa.",
+ "Neymar na Libertadores pelo Santos? Ele renovou até o fim de dois mil e vinte e sete.",
+ "O anúncio saiu na segunda-feira: o Príncipe da Vila segue em casa.",
  "Nesta segunda passagem, são cento e sessenta e dois gols em duzentos e noventa e um jogos. É o nono maior artilheiro do clube.",
- "O Santos volta à Libertadores em dois mil e vinte e sete, e Neymar deve estar lá."
+ "E o Santos volta à Libertadores em dois mil e vinte e sete."
 ]
 CFG = {
  "id": "rfc095",
@@ -67,13 +67,14 @@ CFG = {
    ]
   }
  },
- "clipes": {},
+ "clipes": {"1": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},
+  "3": {"buscas": [{"q": "soccer ball kick slow motion", "exigir": ["ball", "soccer", "football"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:bola"]}},
  "cta": {
   "tipo": "todos",
-  "fala": "Neymar ainda é o craque do Santos? Comenta e segue o canal."
+  "fala": "Neymar ainda é o craque do Santos? Comenta aí e segue o Resenha."
  },
  "publicar": {
-  "titulo": "Neymar renova com o Santos até o fim de 2027 ✅ #neymar",
+  "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos",
   "descricao": "O Santos anunciou na segunda (21/12) a renovação de Neymar até 31/12/2027. Na segunda passagem pelo clube, são 162 gols em 291 jogos, e o Santos volta à Libertadores em 2027.\n\nNeymar ainda é o craque do Santos? Comenta 👇\n\nFontes: TV Sim Brasil, SBT News, Portal Área VIP, Informativo Cidade e Gazeta Brasil.\nFotos: Área VIP, Gazeta Brasil, Informativo Cidade, TV Sim Brasil e SBT News (imagens ilustrativas).\nRoteiro e narração com apoio de IA; gráficos gerados por código.\n\n#neymar #santos #libertadores #shorts",
   "tags": [
    "neymar",
