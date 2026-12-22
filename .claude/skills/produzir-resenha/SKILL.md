@@ -5,7 +5,7 @@ description: Produz e publica Shorts do Resenha FC de ponta a ponta (pauta, kit,
 
 # Produzir Shorts do Resenha FC
 
-Leia antes: `CLAUDE.md` (regras e fluxo) e `resenha/motor3/LEIAME.md`. Hoje (data real da sessão) manda; confira com `date` e fuso Bahia (UTC-3).
+Leia antes: `CLAUDE.md` (regras e fluxo; **se houver a seção MODO RECUPERAÇÃO, ela manda sobre o volume, os temas, o molde visual e a publicação direta abaixo**) e `resenha/motor3/LEIAME.md`. Hoje (data real da sessão) manda; confira com `date` e fuso Bahia (UTC-3).
 
 ## 1. Situação
 1. `git pull`; `git ls-remote --heads origin 'resenha/*'` e `ls resenha/kit-*` para achar o maior `rfcNNN` (próximo = maior + 1).

@@ -41,6 +41,18 @@ Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jo
 - Nunca publique em outro canal: se o `publicar.py` recusar por canal errado, pare e avise.
 - Nunca mexa em secrets, cobrança, conta do YouTube ou configurações do GitHub. Isso é com o Jonatan.
 
+## MODO RECUPERAÇÃO (22/12/2026 a 29/12/2026) — vale mais que qualquer regra de volume abaixo
+
+Os 4 últimos Shorts (19 e 20/12) tiveram 8 a 15 views: o feed parou de entregar. Diagnóstico em `resenha/auditoria/2026-12-22.md`. Até a reavaliação de 28/12:
+- **No máximo 1 Short por dia** (o vigia só publica resultado de jogo grande, e conta nesse 1). Nada de 2 ou 3 por dia.
+- **Só 3 tipos de tema:** prévia de véspera de time grande com algo em jogo; resultado de jogo grande; meme com lance real (só com material do Drive). Fora: boato de transferência, regra, doping, "o que muda", jogo europeu sem brasileiro de destaque.
+- **Primeira frase = pergunta ou risco, nunca o resultado.** Movimento nos primeiros 1,5 s.
+- **Variar o molde:** rodízio de layouts (A cartão com moldura, B tela cheia com corte dentro da cena, como no piloto `resenha/kit-rfc094/cena.html`, C gráfico animado de tabela/placar, D meme). Nunca o mesmo layout em dois vídeos seguidos. Sem etiqueta/selo fixo e sem cartão de CTA de 6 s: a pergunta final vira texto pequeno sobre a última cena.
+- **Título:** no máximo 1 em 5 com 😳; sem sufixo fixo; durações variadas (18 a 40 s).
+- **6 a 8 matérias por kit em `retratos`**, evitando os sites que devolvem 403 (Gazeta Esportiva, brasileirao.com.br, spacemoney); a mesma foto não aparece em duas cenas.
+- **Nada é publicado direto:** os próximos 3 vídeos ficam `aguardando` até o Jonatan ver (por exemplo, pelo resumo no chat). O agente avisa e espera.
+- Mantém: 2 fontes por fato, aviso de conteúdo sintético, créditos de imagem, CTA falado com pergunta, sem vídeo de transmissão baixado por agente.
+
 ## Ritmo e grade
 
 - Grade em `resenha/grade.json`: 2 por dia, 11:30 e 19:30 (Bahia). Resultado de jogo grande vai "agora" (no máximo ~2 h depois do apito final).
