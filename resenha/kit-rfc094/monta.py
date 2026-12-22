@@ -35,7 +35,9 @@ CFG = {
   },
   "b": {
    "materia": [
-    "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666444/aston-villa-vence-chelsea-na-premier-league-com-brilho-alysson-ofusca-estevao"
+    "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666444/aston-villa-vence-chelsea-na-premier-league-com-brilho-alysson-ofusca-estevao",
+    "https://www.vavel.com/br/futebol-internacional/2026/12/21/inglaterra/1284857-alysson-marca-duas-vezes-aston-villa-vence-o-chelsea-com-um-a-menos-e-amplia-invencibilidade.html",
+    "https://www.spacemoney.com.br/esportes/chelsea-x-aston-villa-resultado-gols-e-melhores-lances-21-12-2026/"
    ],
    "exigir": [
     "villa"
@@ -51,7 +53,9 @@ CFG = {
   },
   "d": {
    "materia": [
-    "https://www.gazetaesportiva.com/campeonatos/premier-league/aston-villa-vence-chelsea-com-dois-gols-de-alysson-na-premier-league/"
+    "https://www.gazetaesportiva.com/campeonatos/premier-league/aston-villa-vence-chelsea-com-dois-gols-de-alysson-na-premier-league/",
+    "https://www.brasileirao.com.br/chelsea-aston-villa-resultado-gols",
+    "https://www.sergipenewsoficial.com/noticia/aston-villa-bate-o-chelsea-fora-de-casa-pela-premier-league-com-gols-de-alysson"
    ],
    "exigir": [
     "villa"
