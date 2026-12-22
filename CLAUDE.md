@@ -44,7 +44,7 @@ Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jo
 ## MODO RECUPERAÇÃO (22/12/2026 a 29/12/2026) — vale mais que qualquer regra de volume abaixo
 
 Os 4 últimos Shorts (19 e 20/12) tiveram 8 a 15 views: o feed parou de entregar. Diagnóstico em `resenha/auditoria/2026-12-22.md`. Até a reavaliação de 28/12:
-- **No máximo 1 Short por dia** (o vigia só publica resultado de jogo grande, e conta nesse 1). Nada de 2 ou 3 por dia.
+- **2 Shorts por dia, às 10:30 e às 18:30 (decisão do Jonatan em 22/12, teste de horário).** O vigia só publica resultado de jogo grande e ocupa um desses 2; nada de 3 por dia.
 - **Variar o tipo de conteúdo (decisão do Jonatan em 22/12):** rodízio, nunca o mesmo tipo em dois vídeos seguidos e no máximo 2 resultados em 5 vídeos.
   Tipos: **mercado da bola** (negociação, proposta, contratação, renovação: só com 2 veículos confiáveis; use "negocia", "fez proposta", "está perto" e diga quem informou; "fechou" só com anúncio oficial do clube);
   prévia de véspera com algo em jogo; resultado de jogo grande; meme com lance real (material do Drive); "quem é" (perfil curto de um nome do momento);
@@ -62,7 +62,7 @@ Os 4 últimos Shorts (19 e 20/12) tiveram 8 a 15 views: o feed parou de entregar
 
 ## Ritmo e grade
 
-- Grade em `resenha/grade.json`: 2 por dia, 11:30 e 19:30 (Bahia). Resultado de jogo grande vai "agora" (no máximo ~2 h depois do apito final).
+- Grade em `resenha/grade.json`: 2 por dia, 10:30 e 18:30 (Bahia; teste desde 22/12, antes 11:30 e 19:30). Resultado de jogo grande vai "agora" (no máximo ~2 h depois do apito final).
 - Antes de agendar, veja os `quando` já usados nas branches `resenha/*` (`git ls-remote` + `git fetch`) para não repetir o horário.
 - O que a auditoria de 30/11 mostrou (confiança baixa, ver `resenha/auditoria/`): os dois melhores vídeos foram **prévias curtas de evento com prazo**
   (30–40 s, na véspera, 20h30–21h30); regra com dúvida real do torcedor rende bem; resultado pós-jogo retém menos (53–59%) e só vale se o gancho

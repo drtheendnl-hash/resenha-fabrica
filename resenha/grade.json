@@ -1,5 +1,8 @@
 {
-  "_comentario": "Horários de publicação do Resenha FC (Bahia, UTC-3). Resultado de jogo grande vai 'agora', fora da grade.",
-  "horarios": ["11:30", "19:30"],
+  "_comentario": "Horários de publicação do Resenha FC (Bahia, UTC-3). Resultado de jogo grande vai 'agora', fora da grade. Teste de horário desde 22/12/2026 (antes 11:30 e 19:30).",
+  "horarios": [
+    "10:30",
+    "18:30"
+  ],
   "fuso": "-03:00"
 }
