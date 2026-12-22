@@ -9,7 +9,7 @@
 const RR=/*RR*/[0.0, 5.2, 10.4, 15.6, 20.8]/*FIM*/;
 const VZ=/*VZ*/[[0.25, 4.9], [5.45, 10.1], [10.65, 15.3], [15.85, 20.5]]/*FIMVZ*/;
 const IMP=/*IMP*/[]/*FIMIMP*/;
-const VIDSEG=[];
+const VIDSEG=[1,3];
 const FOTOS=[];
 const ACENTO=[K.azul,K.am,K.ver,K.azul];
 const TRANS=["corte","corte","corte","corte"];
@@ -17,40 +17,16 @@ window.PUNCH=false;
 window.LEG_Y=()=>1230;
 const LEG=[["Alysson fez dois gols no Chelsea. Já dá pra pensar na Seleção?", "Seleção"], ["Os dois gols saíram antes do intervalo, em Stamford Bridge.", "intervalo"], ["Depois, o Villa ficou com um a menos, com a expulsão de João Gomes, e o Chelsea teve um gol anulado.", "anulado"], ["Resultado: Villa em sétimo, com vinte e cinco pontos. O Chelsea é o décimo, com vinte e três.", "sétimo"]];
 
-// câmera: foto cobre a tela inteira; z = zoom, fx/fy = ponto de foco (0 a 1) que desliza de (fx0,fy0) a (fx1,fy1)
-function cheia(n,u,c,alt){
-  const im=FT[n];if(!im){if(alt)escudo(alt,W/2,900,420,1,true);return false;}
-  const z=lerp(c.z0,c.z1,ease(u)),fx=lerp(c.fx0,c.fx1,u),fy=lerp(c.fy0,c.fy1,u);
-  const k=Math.max(W/im.width,H/im.height)*z,dw=im.width*k,dh=im.height*k;
-  X.drawImage(im,-(dw-W)*fx,-(dh-H)*fy,dw,dh);return true;}
-// véu leve só no alto e embaixo (a imagem aparece quase inteira), para o texto ler
-function veu(){const g=X.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(8,11,14,.72)');g.addColorStop(.22,'rgba(8,11,14,.08)');g.addColorStop(.6,'rgba(8,11,14,0)');g.addColorStop(.88,'rgba(8,11,14,.5)');g.addColorStop(1,'rgba(8,11,14,.8)');X.fillStyle=g;X.fillRect(0,0,W,H);}
-// cena = 2 planos; o corte acontece em `cut` (fração da cena) com um pulinho de zoom
-function plano(n1,c1,n2,c2,u,cut=.5,alt=null){
-  const dois=u>=cut,uu=dois?p(u,cut,1):p(u,0,cut),n=dois?n2:n1,c=dois?c2:c1;
-  X.save();if(dois){const s=1+.07*(1-ease(p(u,cut,cut+.08)));X.translate(W/2,H/2);X.scale(s,s);X.translate(-W/2,-H/2);}
-  X.fillStyle=K.noite;X.fillRect(0,0,W,H);cheia(n,uu,c,alt);X.restore();veu();}
-// placar pequeno no canto (como transmissão), sem chip
-function bug(esq,dir,ge,gd,y=150){X.save();X.font=`900 46px ${F}`;const s=`${esq}  ${ge} x ${gd}  ${dir}`,w=X.measureText(s).width+80;
-  rr(40,y-48,w,96,48,'rgba(10,13,16,.78)');txt(s,40+w/2,y+3,46,K.giz);X.restore();}
-function manchete(s,y,q,cor=K.giz,size=112){if(q<=0)return;X.save();X.globalAlpha=cl(q*3);const e=lerp(1.25,1,ease(q));X.translate(W/2,y);X.scale(e,e);txt(s,0,0,size,cor,{borda:22});X.restore();}
-
-function c0(t,l,u){plano('a',{z0:1.0,z1:1.18,fx0:.5,fy0:.25,fx1:.5,fy1:.2},'a',{z0:1.45,z1:1.6,fx0:.5,fy0:.18,fx1:.5,fy1:.16},u,.42);
-  bug('VILLA','CHE',2,0);manchete('2 GOLS',360,p(u,0,.12),K.am,150);manchete('NO CHELSEA',520,p(u,.06,.2),K.giz,96);}
-function c1(t,l,u){plano('b',{z0:1.05,z1:1.2,fx0:.35,fy0:.4,fx1:.6,fy1:.4},'d',{z0:1.0,z1:1.15,fx0:.6,fy0:.35,fx1:.4,fy1:.35},u,.5);
-  bug('VILLA','CHE',2,0);manchete('ANTES DO',380,p(u,0,.12),K.giz,96);manchete('INTERVALO',520,p(u,.05,.18),K.am,136);}
-function c2(t,l,u){plano('c',{z0:1.0,z1:1.15,fx0:.45,fy0:.35,fx1:.55,fy1:.3},'b',{z0:1.4,z1:1.55,fx0:.7,fy0:.35,fx1:.6,fy1:.35},u,.45);
-  bug('VILLA','CHE',2,0);manchete('VILLA COM 10',380,p(u,0,.12),K.am,128);manchete('E GOL ANULADO',520,p(u,.05,.18),K.giz,90);}
-function c3(t,l,u){plano('d',{z0:1.0,z1:1.12,fx0:.5,fy0:.3,fx1:.5,fy1:.35},'a',{z0:1.2,z1:1.3,fx0:.45,fy0:.3,fx1:.5,fy1:.3},u,.5);
-  bug('VILLA','CHE',2,0);manchete('VILLA: 7º',380,p(u,0,.12),K.am,132);manchete('CHELSEA: 10º',530,p(u,.06,.2),K.giz,96);}
+// Estilo B v2 (22/12, pedido do Jonatan): foto INTEIRA (fotoInteira), vídeo de banco nas cenas 1 e 3, 2 planos por cena, sem selo e sem cartão de CTA.
+function c0(t,l,u){planos(u,[[0,uu=>fotoInteira('a',uu,{z0:1,z1:1.06})],[.5,uu=>fotoCheia('a',uu,{z0:1.05,z1:1.15,fy0:.15,fy1:.1})]]);veuLeve();
+  bugTV('VILLA 2 x 0 CHE');manchete('2 GOLS',380,p(u,0,.12),K.am,150);manchete('NO CHELSEA',530,p(u,.06,.2),K.giz,96);}
+function c1(t,l,u){if(!temVideo())fotoInteira('f',u,{z0:1,z1:1.1});
+  bugTV('VILLA 2 x 0 CHE');manchete('ANTES DO',380,p(u,0,.12),K.giz,96);manchete('INTERVALO',520,p(u,.05,.18),K.am,136);}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('b',uu,{z0:1,z1:1.06,dx:-20})],[.5,uu=>fotoCheia('b',uu,{z0:1.1,z1:1.2,fx0:.55,fx1:.5,fy0:.3,fy1:.3})]]);veuLeve();
+  bugTV('VILLA 2 x 0 CHE');manchete('VILLA COM 10',380,p(u,0,.12),K.am,128);manchete('E GOL ANULADO',520,p(u,.05,.18),K.giz,90);}
+function c3(t,l,u){if(!temVideo())fotoInteira('f',u,{z0:1.05,z1:1.15});
+  bugTV('VILLA 2 x 0 CHE');manchete('VILLA: 7º',380,p(u,0,.12),K.am,132);manchete('CHELSEA: 10º',530,p(u,.06,.2),K.giz,96);}
 const CENAS=[c0,c1,c2,c3];
-// fecho leve: foto em tela cheia + a pergunta + botão de seguir pequeno (sem cartão cheio)
-cenaCTA=function(t,l,u){plano('f',{z0:1.0,z1:1.12,fx0:.5,fy0:.25,fx1:.5,fy1:.2},'f',{z0:1.0,z1:1.12,fx0:.5,fy0:.25,fx1:.5,fy1:.2},u,.99);
-  X.save();X.globalAlpha=.35;X.fillStyle='#000';X.fillRect(0,0,W,H);X.restore();
-  const q=p(u,.05,.25);if(q>0){X.save();X.translate(W/2,520);X.scale(back(q),back(q));rr(-440,-120,880,240,56,'rgba(10,13,16,.86)');
-    X.lineWidth=6;X.strokeStyle=K.am;X.beginPath();X.roundRect(-440,-120,880,240,56);X.stroke();
-    txt('ALYSSON NA SELEÇÃO?',0,-36,70,K.am);txt('COMENTA AÍ 👇',0,60,64,K.giz);X.restore();}
-  const b=p(u,.35,.5);if(b>0){X.save();X.translate(W/2,780);const s=back(b)*(1+.04*Math.sin(t*8));X.scale(s,s);rr(-260,-64,520,128,64,'#FF0000');txt('SEGUIR',0,4,60,'#fff');X.restore();}
-  rodape();};
-iniciarPecas(["a", "b", "c", "d", "f"]);
+cenaCTA=function(t,l,u){X.fillStyle=K.noite;X.fillRect(0,0,W,H);fotoInteira('f',u,{z0:1,z1:1.08,y:H*.6});veuLeve();fechoLeve(t,u,'ALYSSON NA SELEÇÃO?');rodape();};
+iniciarPecas(["a", "b", "f"]);
 </script></body></html>

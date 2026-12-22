@@ -33,7 +33,7 @@ Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jo
   nada de montagem que sugira o que não aconteceu; sem foto, a cena cai no escudo (nunca deixa de publicar por isso); fotos não ficam no repositório (só no render).
 - **Padrão de imagem (decisão do Jonatan em 08/12/2026, após análise do canal):** nenhuma cena é só cartão de texto. Cada cena tem imagem real: foto de matéria já citada nas fontes
   (bloco `"retratos"` + `fundoFoto`/`foto2` na cena) ou clipe de banco. Mínimo de 4 fotos reais distintas por vídeo (não repita a mesma foto em cenas diferentes); escudo é só plano B.
-  Clipe de banco só em cena que não cita time nem jogador, com `"excluir": ["fans","crowd","flag"]` na busca (já apareceu torcida suíça num vídeo do Palmeiras); confira o clipe na `conferencia.jpg`.
+  Clipe de banco pode ir em qualquer cena desde que não mostre time, uniforme ou torcida identificável, com `"excluir": ["fans","crowd","flag"]` na busca (já apareceu torcida suíça num vídeo do Palmeiras); confira o clipe na `conferencia.jpg`.
   Nunca escreva o nome de uma pessoa sobre uma foto sem trava `exigir` com esse nome; foto de time/lance leva legenda genérica. Piloto de referência: `resenha/kit-rfc062/`.
 - `"containsSyntheticMedia": true` sempre (já está no `publicar.py`); créditos de imagem na descrição (o kit gera `creditos.md`).
 - Cada vídeo traz informação nova. Não repita assunto em menos de 48 h sem fato novo; não reescreva um roteiro com palavras trocadas.
@@ -45,9 +45,16 @@ Quem decide a publicação é o agente, dentro das regras abaixo (decisão do Jo
 
 Os 4 últimos Shorts (19 e 20/12) tiveram 8 a 15 views: o feed parou de entregar. Diagnóstico em `resenha/auditoria/2026-12-22.md`. Até a reavaliação de 28/12:
 - **No máximo 1 Short por dia** (o vigia só publica resultado de jogo grande, e conta nesse 1). Nada de 2 ou 3 por dia.
-- **Só 3 tipos de tema:** prévia de véspera de time grande com algo em jogo; resultado de jogo grande; meme com lance real (só com material do Drive). Fora: boato de transferência, regra, doping, "o que muda", jogo europeu sem brasileiro de destaque.
+- **Variar o tipo de conteúdo (decisão do Jonatan em 22/12):** rodízio, nunca o mesmo tipo em dois vídeos seguidos e no máximo 2 resultados em 5 vídeos.
+  Tipos: **mercado da bola** (negociação, proposta, contratação, renovação: só com 2 veículos confiáveis; use "negocia", "fez proposta", "está perto" e diga quem informou; "fechou" só com anúncio oficial do clube);
+  prévia de véspera com algo em jogo; resultado de jogo grande; meme com lance real (material do Drive); "quem é" (perfil curto de um nome do momento);
+  top 3 / ranking com números conferidos; curiosidade ou história do clube; polêmica de arbitragem com a regra explicada. Fora: notícia burocrática sem torcida envolvida.
 - **Primeira frase = pergunta ou risco, nunca o resultado.** Movimento nos primeiros 1,5 s.
-- **Variar o molde:** rodízio de layouts (A cartão com moldura, B tela cheia com corte dentro da cena, como no piloto `resenha/kit-rfc094/cena.html`, C gráfico animado de tabela/placar, D meme). Nunca o mesmo layout em dois vídeos seguidos. Sem etiqueta/selo fixo e sem cartão de CTA de 6 s: a pergunta final vira texto pequeno sobre a última cena.
+- **Edição nova (decisão do Jonatan em 22/12):** foto INTEIRA, não meio corpo recortado: use `fotoInteira()` (foto completa sobre a mesma foto desfocada) e só use recorte (`fotoCheia`) como 2º plano de rosto;
+  **vídeo junto com foto**: pelo menos 2 cenas com clipe (Pixabay/Mixkit/Commons em `clipes` + `VIDSEG`, sempre com `"excluir": ["fans","crowd","flag","people"]`, sem uniforme ou torcida identificável) ou, nos jogos que o Jonatan deixar no Drive, trecho dele;
+  2 planos por cena (`planos()`, corte a cada ~2,5 s); placar/marcador pequeno no canto (`bugTV`) em vez de selo; `manchete()` curta no alto; legenda no meio (`LEG_Y` ~1230); fecho com `fechoLeve()` em vez do cartão de CTA.
+  Peças em `resenha/motor3/pecas.js` (v3.2); piloto em `resenha/kit-rfc094/cena.html`.
+- **Variar o molde:** rodízio de layouts (A cartão com moldura, B tela cheia com foto inteira e vídeo, C gráfico animado de tabela/placar/comparação, D meme). Nunca o mesmo layout em dois vídeos seguidos.
 - **Título:** no máximo 1 em 5 com 😳; sem sufixo fixo; durações variadas (18 a 40 s).
 - **6 a 8 matérias por kit em `retratos`**, evitando os sites que devolvem 403 (Gazeta Esportiva, brasileirao.com.br, spacemoney); a mesma foto não aparece em duas cenas.
 - **Nada é publicado direto:** os próximos 3 vídeos ficam `aguardando` até o Jonatan ver (por exemplo, pelo resumo no chat). O agente avisa e espera.

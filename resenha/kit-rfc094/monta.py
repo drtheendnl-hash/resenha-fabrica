@@ -70,7 +70,8 @@ CFG = {
    ]
   }
  },
- "clipes": {},
+ "clipes": {"1": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},
+  "3": {"buscas": [{"q": "soccer ball goal net", "exigir": ["ball", "goal", "soccer", "football"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:bola"]}},
  "cta": {
   "tipo": "todos",
   "fala": "Alysson merece a Seleção? Comenta aí e segue o Resenha."

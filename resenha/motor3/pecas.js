@@ -157,3 +157,35 @@ function iniciarPecas(lista){
   const carrega=n=>new Promise(r=>{const tenta=(ext)=>{const i=new Image();i.onload=()=>{FT[n]=i;r()};i.onerror=()=>ext==='png'?tenta('jpg'):r();i.src='fotos/'+n+'.'+ext;};tenta('png');});
   Promise.all([document.fonts.ready,...lista.map(carrega)]).then(()=>{draw(0);window.PRONTO=true;});
 }
+// ---------- v3.2 (22/12/2026): edição variada (auditoria de 22/12) ----------
+// fotoInteira(): a FOTO INTEIRA aparece (sem cortar em meio corpo). Atrás, a mesma foto desfocada cobrindo a tela; na frente, a foto
+// inteira com câmera lenta (zoom z0→z1 e deriva dx/dy em px). y = centro vertical da foto na tela. Sem a foto, cai no escudo 'alt'.
+function fotoInteira(n,u,{z0=1,z1=1.08,dx=0,dy=0,y=H*.47,larg=W,borda=false,alt=null}={}){
+  const im=FT[n];if(!im){if(alt)escudo(alt,W/2,y,420,1,true);return false;}
+  const kc=Math.max(W/im.width,H/im.height)*1.12;X.save();X.filter='blur(28px) brightness(.45)';
+  X.drawImage(im,(W-im.width*kc)/2,(H-im.height*kc)/2,im.width*kc,im.height*kc);X.restore();
+  const z=lerp(z0,z1,ease(u)),k=Math.min(larg/im.width,(H*.62)/im.height)*z,w=im.width*k,h=im.height*k;
+  const x=(W-w)/2+dx*u,yy=y-h/2+dy*u;X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=50;X.drawImage(im,x,yy,w,h);X.restore();
+  if(borda){X.save();X.lineWidth=6;X.strokeStyle='rgba(242,241,234,.8)';X.strokeRect(x,yy,w,h);X.restore();}
+  return true;}
+// fotoCheia(): foto cobrindo a tela toda (recorte), com foco (fx,fy de 0 a 1) e zoom que andam durante o plano. Para fotos verticais ou de rosto.
+function fotoCheia(n,u,{z0=1,z1=1.15,fx0=.5,fy0=.3,fx1=.5,fy1=.3}={}){
+  const im=FT[n];if(!im)return false;const z=lerp(z0,z1,ease(u)),fx=lerp(fx0,fx1,u),fy=lerp(fy0,fy1,u);
+  const k=Math.max(W/im.width,H/im.height)*z,dw=im.width*k,dh=im.height*k;X.drawImage(im,-(dw-W)*fx,-(dh-H)*fy,dw,dh);return true;}
+// planos(): uma cena com vários planos (corte seco + pulinho de zoom). lista = [[fração_de_início, função(u_do_plano)], ...]
+function planos(u,lista){let i=0;while(i<lista.length-1&&u>=lista[i+1][0])i++;const a=lista[i][0],b=i<lista.length-1?lista[i+1][0]:1,uu=p(u,a,b);
+  X.save();if(i>0){const s=1+.07*(1-ease(p(u,a,a+.08)));X.translate(W/2,H/2);X.scale(s,s);X.translate(-W/2,-H/2);}
+  X.fillStyle=K.noite;X.fillRect(0,0,W,H);lista[i][1](uu);X.restore();}
+// véu só no alto e embaixo (imagem limpa no meio)
+function veuLeve(){const g=X.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(8,11,14,.7)');g.addColorStop(.2,'rgba(8,11,14,.05)');g.addColorStop(.65,'rgba(8,11,14,0)');g.addColorStop(.9,'rgba(8,11,14,.5)');g.addColorStop(1,'rgba(8,11,14,.8)');X.fillStyle=g;X.fillRect(0,0,W,H);}
+// placar/marcador pequeno no canto (como na TV), no lugar do selo
+function bugTV(s,y=150,x=40){X.save();X.font=`900 46px ${F}`;const w=X.measureText(s).width+80;rr(x,y-48,w,96,48,'rgba(10,13,16,.8)');txt(s,x+w/2,y+3,46,K.giz);X.restore();}
+// manchete que bate na tela (escala 1,25→1)
+function manchete(s,y,q,cor=K.giz,size=112){if(q<=0)return;X.save();X.globalAlpha=cl(q*3);const e=lerp(1.25,1,ease(q));X.translate(W/2,y);X.scale(e,e);txt(s,0,0,size,cor,{borda:22});X.restore();}
+// etiqueta de mercado: "NEGOCIA", "PROPOSTA", "OFICIAL" (só use OFICIAL com anúncio do clube)
+function statusMercado(s,cor,y,q){if(q<=0)return;const e=back(q);X.save();X.translate(W/2,y);X.rotate(-.05);X.scale(e,e);X.font=`900 84px ${F}`;const w=X.measureText(s).width+90;
+  rr(-w/2,-64,w,128,20,cor);txt(s,0,4,84,K.giz);X.restore();}
+// fecho leve: pergunta + botão SEGUIR pequeno sobre a última imagem (troca o cartão de CTA de 6 s)
+function fechoLeve(t,u,l1,l2='COMENTA AÍ 👇',y=520){const q=p(u,.05,.25);if(q>0){X.save();X.translate(W/2,y);X.scale(back(q),back(q));rr(-450,-120,900,240,56,'rgba(10,13,16,.86)');
+  X.lineWidth=6;X.strokeStyle=K.am;X.beginPath();X.roundRect(-450,-120,900,240,56);X.stroke();txt(l1,0,-36,Math.min(70,1500/l1.length),K.am);txt(l2,0,60,62,K.giz);X.restore();}
+  const b=p(u,.35,.5);if(b>0){X.save();X.translate(W/2,y+260);const s=back(b)*(1+.04*Math.sin(t*8));X.scale(s,s);rr(-250,-62,500,124,62,'#FF0000');txt('SEGUIR',0,4,58,'#fff');X.restore();}}
