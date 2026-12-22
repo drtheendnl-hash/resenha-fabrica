@@ -15,10 +15,10 @@ sys.path.insert(0, str(AQUI.parent / "motor3"))
 import kit # noqa: E402
 
 LINHAS = [
- "Alysson fez dois gols e o Aston Villa venceu o Chelsea por dois a zero, em Stamford Bridge.",
- "Os dois gols saíram no primeiro tempo.",
- "No segundo tempo, o Villa ficou com um a menos, com a expulsão de João Gomes, e o Chelsea teve gol anulado por impedimento.",
- "Com a vitória, o Villa chegou a vinte e cinco pontos, em sétimo. O Chelsea é o décimo, com vinte e três."
+ "Alysson fez dois gols no Chelsea. Já dá pra pensar na Seleção?",
+ "Os dois gols saíram antes do intervalo, em Stamford Bridge.",
+ "Depois, o Villa ficou com um a menos, com a expulsão de João Gomes, e o Chelsea teve um gol anulado.",
+ "Resultado: Villa em sétimo, com vinte e cinco pontos. O Chelsea é o décimo, com vinte e três."
 ]
 CFG = {
  "id": "rfc094",
@@ -73,7 +73,7 @@ CFG = {
  "clipes": {},
  "cta": {
   "tipo": "todos",
-  "fala": "Alysson merece uma chance na Seleção? Comenta e segue o canal."
+  "fala": "Alysson merece a Seleção? Comenta aí e segue o Resenha."
  },
  "publicar": {
   "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson",
