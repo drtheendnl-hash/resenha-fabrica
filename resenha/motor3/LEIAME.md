@@ -95,3 +95,12 @@ Análise do canal (Studio + métricas): 56,7% dos espectadores deslizam, cada v�
 toda cena com imagem real. `kit-rfc062` é o piloto (fotos de matérias das fontes, `foto2()` com crossfade entre duas fotos na mesma cena, clipes de banco em cenas genéricas).
 Busca de clipe aceita `"excluir": [tags]` (ex.: `["fans","crowd","flag"]`). Lições do piloto: o clipe de banco "soccer fans" trouxe torcida suíça (errado para Palmeiras); foto de jogador de outro time sob um nome
 errado é o risco principal, por isso nome só com `exigir`; `texto(s, y, q, tam, cor, borda)` recebe y e não x.
+
+## v3.2 e v3.3 (22/12/2026) — edição variada e formatos do estudo
+
+- `fotoInteira(n,u,{z0,z1,dx,dy,y})`: foto completa sobre a mesma foto desfocada (nada de meio corpo). `fotoCheia(n,u,{z0,z1,fx0,fy0,fx1,fy1})`: recorte em tela cheia, use como 2º plano de rosto.
+- `planos(u,[[0,f1],[.5,f2]])`: 2 ou mais planos na mesma cena, com corte seco e pulinho de zoom. `veuLeve()`, `bugTV(texto)`, `manchete(s,y,q,cor,tam)`, `statusMercado(s,cor,y,q)`, `fechoLeve(t,u,pergunta)`.
+- `usarEdicao('tv'|'neon'|'jornal'|'raiz')`: preset de edição (cor, legenda, manchete, lado do marcador, pulo do corte). Chame antes de `iniciarPecas`; não repita o do vídeo anterior.
+- `transferencia(escA,escB,nome,y,q,t,stat)`: escudo ››› escudo + tarja do nome (giro do mercado). `grade4(fotos,rotulos,u,escolha,qEsc)` + `cronometro(total,t0,t,q)`: quiz de 4 quadros.
+  `rodadaCards([[escA,'NOME A',escB,'NOME B'],...],y0,u)`: confrontos entrando um por um.
+- Cena com vídeo de banco: ponha o índice em `VIDSEG` e a busca em `clipes` no `monta.py`; na função da cena, desenhe a foto só `if(!temVideo())`.

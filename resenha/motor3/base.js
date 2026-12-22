@@ -91,22 +91,23 @@ function montaBlocos(){
 // legenda na zona segura do Shorts: acima da área do título/canal (≈y>1540) e longe dos botões da direita (≈x>930)
 function legenda(t,y=1450){
   const b=BLOCOS.find(o=>t>=o.a&&t<o.b);if(!b)return;
-  const q=back(p(t,b.a,b.a+.12));X.save();X.translate(LEG_X,y);X.scale(lerp(.85,1,q),lerp(.85,1,q));palavras(b,88,t);X.restore();
+  const q=back(p(t,b.a,b.a+.12));X.save();X.translate(LEG_X,y);X.scale(lerp(.85,1,q),lerp(.85,1,q));palavras(b,(window.EDIT&&EDIT.legTam)||88,t);X.restore();
 }
 function palavras(b,size,t){
   X.font=`900 ${size}px ${F}`;let esp=size*.28;const ws=b.w.map(w=>w.toUpperCase());let lar=ws.map(w=>X.measureText(w).width);
   let tot=lar.reduce((a,c)=>a+c,0)+esp*(ws.length-1);
   if(tot>LEG_MAX){size=size*LEG_MAX/tot;X.font=`900 ${size}px ${F}`;esp=size*.28;lar=ws.map(w=>X.measureText(w).width);tot=lar.reduce((a,c)=>a+c,0)+esp*(ws.length-1);}
   // faixa escura translúcida atrás: leitura garantida sobre qualquer fundo, mesmo no sol do celular
-  rr(-tot/2-34,-size*.74,tot+68,size*1.48,size*.4,'rgba(10,13,16,.66)');
+  const E=window.EDIT||{},cD=E.destaque||K.am,cA=E.ativa||K.am,tD=E.txtDestaque||K.noite;
+  if(E.legenda!=='contorno')rr(-tot/2-34,-size*.74,tot+68,size*1.48,size*.4,E.faixaLeg||'rgba(10,13,16,.66)');
   let x=-tot/2;const lim=s=>s.toLowerCase().replace(/[^a-zçãéíóúâêôõº0-9]/g,'');
   ws.forEach((w,i)=>{const d=lim(b.w[i]).startsWith(lim(b.dest))&&lim(b.dest).length>2;
     if(d)x+=size*.1; // folga para a caixa da palavra-chave não encostar nas vizinhas
-    if(d){X.save();X.translate(x+lar[i]/2,0);X.rotate(-.025);X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=18;rr(-lar[i]/2-size*.16,-size*.62,lar[i]+size*.32,size*1.22,size*.2,K.am);X.restore();
-      txt(w,x+lar[i]/2,size*.03,size,K.noite);}
+    if(d){X.save();X.translate(x+lar[i]/2,0);X.rotate(-.025);X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=18;rr(-lar[i]/2-size*.16,-size*.62,lar[i]+size*.32,size*1.22,size*.2,cD);X.restore();
+      txt(w,x+lar[i]/2,size*.03,size,tD);}
     else{ // palavra falada agora: acende em amarelo com um pulo curto; as outras ficam brancas
       const wt=b.wt&&b.wt[i],ativa=wt&&t!==undefined&&t>=wt[0]&&t<wt[1],pulo=ativa?1+.14*(1-ease(p(t,wt[0],wt[0]+.14))):1;
-      X.save();X.translate(x+lar[i]/2,0);X.scale(pulo,pulo);txt(w,0,0,size,ativa?K.am:K.giz,{borda:size*.2});X.restore();}
+      X.save();X.translate(x+lar[i]/2,0);X.scale(pulo,pulo);txt(w,0,0,size,ativa?cA:K.giz,{borda:size*(E.legenda==='contorno'?.28:.2)});X.restore();}
     x+=lar[i]+esp+(d?size*.1:0);});
 }
 // ---------- v3: elementos extras para as cenas ----------

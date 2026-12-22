@@ -174,14 +174,19 @@ function fotoCheia(n,u,{z0=1,z1=1.15,fx0=.5,fy0=.05,fx1=.5,fy1=.05}={}){
   const k=Math.max(W/im.width,H/im.height)*z,dw=im.width*k,dh=im.height*k;X.drawImage(im,-(dw-W)*fx,-(dh-H)*fy,dw,dh);return true;}
 // planos(): uma cena com vários planos (corte seco + pulinho de zoom). lista = [[fração_de_início, função(u_do_plano)], ...]
 function planos(u,lista){let i=0;while(i<lista.length-1&&u>=lista[i+1][0])i++;const a=lista[i][0],b=i<lista.length-1?lista[i+1][0]:1,uu=p(u,a,b);
-  X.save();if(i>0){const s=1+.07*(1-ease(p(u,a,a+.08)));X.translate(W/2,H/2);X.scale(s,s);X.translate(-W/2,-H/2);}
+  X.save();if(i>0){const s=1+((window.EDIT&&EDIT.pulo)??.07)*(1-ease(p(u,a,a+.08)));X.translate(W/2,H/2);X.scale(s,s);X.translate(-W/2,-H/2);}
   X.fillStyle=K.noite;X.fillRect(0,0,W,H);lista[i][1](uu);X.restore();}
 // véu só no alto e embaixo (imagem limpa no meio)
 function veuLeve(){const g=X.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(8,11,14,.7)');g.addColorStop(.2,'rgba(8,11,14,.05)');g.addColorStop(.65,'rgba(8,11,14,0)');g.addColorStop(.9,'rgba(8,11,14,.5)');g.addColorStop(1,'rgba(8,11,14,.8)');X.fillStyle=g;X.fillRect(0,0,W,H);}
 // placar/marcador pequeno no canto (como na TV), no lugar do selo
-function bugTV(s,y=150,x=40){X.save();X.font=`900 46px ${F}`;const w=X.measureText(s).width+80;rr(x,y-48,w,96,48,'rgba(10,13,16,.8)');txt(s,x+w/2,y+3,46,K.giz);X.restore();}
+function bugTV(s,y=150,x=40){const E=window.EDIT||{};X.save();X.font=`900 46px ${F}`;const w=X.measureText(s).width+80;if(E.bug==='dir')x=W-w-40;
+  rr(x,y-48,w,96,E.bugRaio??48,E.bugFundo||'rgba(10,13,16,.8)');if(E.bugBorda){X.lineWidth=5;X.strokeStyle=E.bugBorda;X.beginPath();X.roundRect(x,y-48,w,96,E.bugRaio??48);X.stroke();}txt(s,x+w/2,y+3,46,E.bugTxt||K.giz);X.restore();}
 // manchete que bate na tela (escala 1,25→1)
-function manchete(s,y,q,cor=K.giz,size=112){if(q<=0)return;X.save();X.globalAlpha=cl(q*3);const e=lerp(1.25,1,ease(q));X.translate(W/2,y);X.scale(e,e);txt(s,0,0,size,cor,{borda:22});X.restore();}
+function manchete(s,y,q,cor=K.giz,size=112){if(q<=0)return;const E=window.EDIT||{};if(cor===K.am&&E.cor)cor=E.cor;X.save();X.globalAlpha=cl(q*3);
+  if(E.manchete==='esquerda'){X.translate(lerp(-300,0,ease(q)),0);X.font=`900 ${size}px ${F}`;const w=Math.min(X.measureText(s).width,980);txt(s,60,y,size*Math.min(1,980/X.measureText(s).width),cor,{al:'left',borda:22});X.fillStyle=E.cor||K.am;X.fillRect(60,y+size*.62,Math.min(w,980)*ease(q),12);}
+  else if(E.manchete==='faixa'){X.font=`900 ${size}px ${F}`;const k=Math.min(1,960/X.measureText(s).width),w=X.measureText(s).width*k+80;X.translate(W/2,y);X.rotate(-.03);X.scale(lerp(.6,1,back(q)),lerp(.6,1,back(q)));
+    rr(-w/2,-size*.72,w,size*1.44,14,cor===K.giz?'rgba(10,13,16,.88)':cor);txt(s,0,4,size*k,cor===K.giz?K.giz:K.noite);}
+  else{X.font=`900 ${size}px ${F}`;const k=Math.min(1,980/X.measureText(s).width),e=lerp(1.25,1,ease(q));X.translate(W/2,y);X.scale(e,e);txt(s,0,0,size*k,cor,{borda:22});}X.restore();}
 // etiqueta de mercado: "NEGOCIA", "PROPOSTA", "OFICIAL" (só use OFICIAL com anúncio do clube)
 function statusMercado(s,cor,y,q){if(q<=0)return;const e=back(q);X.save();X.translate(W/2,y);X.rotate(-.05);X.scale(e,e);X.font=`900 84px ${F}`;const w=X.measureText(s).width+90;
   rr(-w/2,-64,w,128,20,cor);txt(s,0,4,84,K.giz);X.restore();}
@@ -189,3 +194,33 @@ function statusMercado(s,cor,y,q){if(q<=0)return;const e=back(q);X.save();X.tran
 function fechoLeve(t,u,l1,l2='COMENTA AÍ 👇',y=520){const q=p(u,.05,.25);if(q>0){X.save();X.translate(W/2,y);X.scale(back(q),back(q));rr(-450,-120,900,240,56,'rgba(10,13,16,.86)');
   X.lineWidth=6;X.strokeStyle=K.am;X.beginPath();X.roundRect(-450,-120,900,240,56);X.stroke();txt(l1,0,-36,Math.min(70,1500/l1.length),K.am);txt(l2,0,60,62,K.giz);X.restore();}
   const b=p(u,.35,.5);if(b>0){X.save();X.translate(W/2,y+260);const s=back(b)*(1+.04*Math.sin(t*8));X.scale(s,s);rr(-250,-62,500,124,62,'#FF0000');txt('SEGUIR',0,4,58,'#fff');X.restore();}}
+
+// ---------- v3.3 (22/12/2026): variações de edição + peças do estudo de formatos ----------
+// EDIT = preset de edição. Escolha um por vídeo com usarEdicao('tv'|'neon'|'jornal'|'raiz') ANTES de iniciarPecas, e nunca repita o do vídeo anterior.
+// Muda cor de destaque, legenda (caixa escura x contorno), manchete (centro, esquerda com sublinhado, faixa inclinada), lado do marcador e o pulo no corte.
+const EDICOES={
+  tv:    {cor:K.am,  destaque:K.am,  ativa:K.am,  legenda:'caixa',   manchete:'centro',  bug:'esq', legTam:88, pulo:.07},
+  neon:  {cor:'#39FF88',destaque:'#39FF88',ativa:'#39FF88',txtDestaque:K.noite,legenda:'contorno',manchete:'faixa',bug:'dir',bugBorda:'#39FF88',legTam:96,pulo:.1},
+  jornal:{cor:'#FF4133',destaque:'#FF4133',ativa:'#FFFFFF',txtDestaque:'#FFFFFF',legenda:'caixa',faixaLeg:'rgba(255,255,255,.12)',manchete:'esquerda',bug:'esq',bugRaio:10,bugFundo:'#FF4133',legTam:80,pulo:.04},
+  raiz:  {cor:'#2F6BFF',destaque:'#FFD21F',ativa:'#FFD21F',legenda:'contorno',manchete:'faixa',bug:'dir',bugRaio:12,bugFundo:'rgba(47,107,255,.9)',legTam:92,pulo:.12}};
+function usarEdicao(n){window.EDIT=Object.assign({nome:n},EDICOES[n]||EDICOES.tv);return window.EDIT;}
+// transferência (formato "giro do mercado"): escudo de origem ››› escudo de destino + tarja com o nome. stat: 'NEGOCIA' | 'PROPOSTA' | 'OFICIAL' (opcional)
+function transferencia(escA,escB,nome,y,q,t=0,stat=null){if(q<=0)return;const E=window.EDIT||{},c=E.cor||K.am;
+  escudo(escA,W/2-260,y,170,p(q,0,.4),true);escudo(escB,W/2+260,y,170,p(q,.3,.7),true);
+  for(let i=0;i<3;i++){const a=p(q,.2+i*.1,.4+i*.1),pis=.5+.5*Math.sin(t*8-i*1.2);if(a<=0)continue;X.save();X.globalAlpha=a*(.45+.55*pis);X.translate(W/2-70+i*70,y);X.beginPath();X.moveTo(-22,-38);X.lineTo(18,0);X.lineTo(-22,38);X.lineWidth=16;X.lineCap='round';X.lineJoin='round';X.strokeStyle=c;X.stroke();X.restore();}
+  const qn=p(q,.55,.85);if(qn>0&&nome){X.save();X.globalAlpha=cl(qn*2);X.font=`900 64px ${F}`;const w=X.measureText(nome.toUpperCase()).width+70;X.translate(W/2,y+170);X.scale(back(qn),back(qn));rr(-w/2,-50,w,100,12,c);txt(nome.toUpperCase(),0,4,64,K.noite);X.restore();}
+  if(stat)statusMercado(stat,stat==='OFICIAL'?K.verdao:(stat==='PROPOSTA'?K.azul:K.ver),y-200,p(q,.7,1));}
+// quiz em 4 quadros (formato "quiz"): fotos[4] = nomes em FT, rot[4] = legenda de cada quadro, escolha = índice que acende no fim (ou -1)
+function grade4(fotos,rot,u,escolha=-1,qEsc=0){const w=W/2,h=H/2;fotos.forEach((n,i)=>{const x=(i%2)*w,y=Math.floor(i/2)*h,im=FT[n];X.save();X.beginPath();X.rect(x,y,w,h);X.clip();
+    X.fillStyle='#111';X.fillRect(x,y,w,h);if(im){const k=Math.max(w/im.width,h/im.height)*(1.02+.05*u),dw=im.width*k,dh=im.height*k;X.drawImage(im,x+(w-dw)/2,y-(dh-h)*.08,dw,dh);}
+    if(escolha>=0&&qEsc>0&&i!==escolha){X.fillStyle=`rgba(0,0,0,${.65*qEsc})`;X.fillRect(x,y,w,h);}X.restore();
+    if(rot&&rot[i])txt(rot[i],x+w/2,y+h-80,Math.min(58,900/rot[i].length),K.giz,{borda:12});});
+  X.fillStyle=K.noite;X.fillRect(W/2-5,0,10,H);X.fillRect(0,H/2-5,W,10);
+  if(escolha>=0&&qEsc>0){const x=(escolha%2)*w,y=Math.floor(escolha/2)*h;X.save();X.globalAlpha=qEsc;X.lineWidth=16;X.strokeStyle=(window.EDIT&&EDIT.cor)||K.am;X.strokeRect(x+8,y+8,w-16,h-16);X.restore();}}
+// cronômetro digital no centro (00:05 → 00:00), para o quiz
+function cronometro(total,t0,t,q,x=W/2,y=H/2){if(q<=0)return;const rest=Math.max(0,total-(t-t0)),s=Math.ceil(rest),c=(window.EDIT&&EDIT.cor)||'#39FF88';X.save();X.translate(x,y);X.scale(back(q),back(q));
+  rr(-190,-80,380,160,30,'rgba(10,13,16,.92)');txt('00:'+String(s).padStart(2,'0'),0,6,110,rest<=1.01?K.ver:c);X.restore();return rest;}
+// cartões da rodada (formato "rodada em gráfico"): jogos = [[escA,'NOME A',escB,'NOME B'], ...]; entram um por um ao longo de u
+function rodadaCards(jogos,y0,u,alt=150){jogos.forEach(([a,na,b,nb],i)=>{const q=p(u,i*.12,i*.12+.18);if(q<=0)return;const y=y0+i*alt;X.save();X.globalAlpha=cl(q*2);X.translate(lerp(W,0,ease(q)),0);
+    rr(70,y-58,940,116,22,'rgba(242,241,234,.95)');escudo(a,170,y,90,1,false);escudo(b,910,y,90,1,false);
+    txt(na,360,y+3,Math.min(44,300/(na.length*.62)),K.noite);txt('×',540,y+2,60,(window.EDIT&&EDIT.cor)||K.ver);txt(nb,720,y+3,Math.min(44,300/(nb.length*.62)),K.noite);X.restore();});}

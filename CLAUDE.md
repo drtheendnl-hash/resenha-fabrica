@@ -53,7 +53,13 @@ Os 4 últimos Shorts (19 e 20/12) tiveram 8 a 15 views: o feed parou de entregar
 - **Edição nova (decisão do Jonatan em 22/12):** foto INTEIRA, não meio corpo recortado: use `fotoInteira()` (foto completa sobre a mesma foto desfocada) e só use recorte (`fotoCheia`) como 2º plano de rosto;
   **vídeo junto com foto**: pelo menos 2 cenas com clipe (Pixabay/Mixkit/Commons em `clipes` + `VIDSEG`, sempre com `"excluir": ["fans","crowd","flag","people"]`, sem uniforme ou torcida identificável) ou, nos jogos que o Jonatan deixar no Drive, trecho dele;
   2 planos por cena (`planos()`, corte a cada ~2,5 s); placar/marcador pequeno no canto (`bugTV`) em vez de selo; `manchete()` curta no alto; legenda no meio (`LEG_Y` ~1230); fecho com `fechoLeve()` em vez do cartão de CTA.
-  Peças em `resenha/motor3/pecas.js` (v3.2); piloto em `resenha/kit-rfc094/cena.html`.
+  Peças em `resenha/motor3/pecas.js` (v3.2 e v3.3); modelo em `resenha/kit-rfc095/cena.html`.
+- **Grade de formatos (decisão do Jonatan em 22/12, estudo em `resenha/auditoria/estudo-formatos-2026-12-22.md`):**
+  **10:30 = giro do mercado da bola** (3 ou 4 notícias do dia, cada uma com 2 fontes, uma a cada 5 a 7 s, com `transferencia(escA, escB, nome, y, q, t, 'NEGOCIA'|'PROPOSTA'|'OFICIAL')`; título "Mercado da bola DD/MM: …").
+  **18:30 = rodízio**, nunca igual ao 18:30 anterior: quiz de 4 fotos com cronômetro (`grade4` + `cronometro`; só jogadores adultos; resposta conferida em 2 fontes), rodada/tabela em gráfico (`rodadaCards`, `tabela`),
+  série curiosa numerada ("Parte 1", "Parte 2"), "quem é", e jogo grande (prévia/resultado) ou meme quando houver. Sem assunto bom com 2 fontes, o slot fica vazio.
+- **Variação de edição (decisão do Jonatan em 22/12):** todo kit chama `usarEdicao('tv'|'neon'|'jornal'|'raiz')` no `cena.html` antes de `iniciarPecas`, e nunca repete a edição do vídeo anterior (veja o `usarEdicao` do último kit).
+  A edição muda cor, legenda (caixa x contorno), manchete (centro, esquerda sublinhada, faixa inclinada), lado do marcador e o pulo do corte. Varie também a trilha (`estilo` do render: tensa, epica, meme) e a ordem das cenas.
 - **Variar o molde:** rodízio de layouts (A cartão com moldura, B tela cheia com foto inteira e vídeo, C gráfico animado de tabela/placar/comparação, D meme). Nunca o mesmo layout em dois vídeos seguidos.
 - **Título:** no máximo 1 em 5 com 😳; sem sufixo fixo; durações variadas (18 a 40 s).
 - **6 a 8 matérias por kit em `retratos`**, evitando os sites que devolvem 403 (Gazeta Esportiva, brasileirao.com.br, spacemoney); a mesma foto não aparece em duas cenas.
