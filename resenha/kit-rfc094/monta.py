@@ -55,7 +55,7 @@ CFG = {
    "materia": [
     "https://www.gazetaesportiva.com/campeonatos/premier-league/aston-villa-vence-chelsea-com-dois-gols-de-alysson-na-premier-league/",
     "https://www.brasileirao.com.br/chelsea-aston-villa-resultado-gols",
-    "https://www.sergipenewsoficial.com/noticia/aston-villa-bate-o-chelsea-fora-de-casa-pela-premier-league-com-gols-de-alysson"
+    "https://www.spacemoney.com.br/esportes/chelsea-x-aston-villa-resultado-gols-e-melhores-lances-21-12-2026/"
    ],
    "exigir": [
     "villa"
