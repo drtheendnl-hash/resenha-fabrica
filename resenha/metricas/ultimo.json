@@ -1,21 +1,31 @@
 {
- "gerado_em": "2026-12-22T17:58:31+00:00",
+ "gerado_em": "2026-12-23T17:54:39+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "122",
-  "views_total": "93272",
-  "videos": "95"
+  "views_total": "95201",
+  "videos": "96"
  },
  "avisos": [],
  "videos": {
+  "pWeWLNJfrJA": {
+   "titulo": "Mercado da bola: Grêmio, São Paulo e Palmeiras se mexem 🔁 #mercadodabola",
+   "publicado": "2026-12-23T09:05:25Z",
+   "privacidade": "public",
+   "duracao": "PT24S",
+   "views_total": 835,
+   "likes_total": 4,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "NDaRZ9JkHks": {
    "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos",
    "publicado": "2026-12-22T13:30:13Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 661,
-   "likes_total": 16,
+   "views_total": 981,
+   "likes_total": 20,
    "comentarios_total": 1,
    "fonte": "data_api"
   },
@@ -24,7 +34,7 @@
    "publicado": "2026-12-22T10:21:56Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1002,
+   "views_total": 1061,
    "likes_total": 15,
    "comentarios_total": 1,
    "fonte": "data_api"
@@ -89,12 +99,12 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 990,
-    "estimatedMinutesWatched": 145,
+    "views": 1005,
+    "estimatedMinutesWatched": 147,
     "averageViewDuration": 18,
-    "averageViewPercentage": 68.22,
+    "averageViewPercentage": 68.09,
     "subscribersGained": 2,
-    "likes": 24,
+    "likes": 25,
     "comments": 0,
     "shares": 1
    }
@@ -104,17 +114,17 @@
    "publicado": "2026-12-17T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1172,
+   "views_total": 1173,
    "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1149,
-    "estimatedMinutesWatched": 189,
+    "views": 1165,
+    "estimatedMinutesWatched": 191,
     "averageViewDuration": 16,
-    "averageViewPercentage": 60.22,
+    "averageViewPercentage": 59.92999999999999,
     "subscribersGained": 1,
-    "likes": 11,
+    "likes": 12,
     "comments": 0,
     "shares": 0
    }
@@ -129,10 +139,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1076,
-    "estimatedMinutesWatched": 142,
+    "views": 1089,
+    "estimatedMinutesWatched": 143,
     "averageViewDuration": 16,
-    "averageViewPercentage": 65.12,
+    "averageViewPercentage": 64.67,
     "subscribersGained": 0,
     "likes": 11,
     "comments": 0,
@@ -189,10 +199,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1067,
-    "estimatedMinutesWatched": 157,
+    "views": 1071,
+    "estimatedMinutesWatched": 158,
     "averageViewDuration": 16,
-    "averageViewPercentage": 65.95,
+    "averageViewPercentage": 65.98,
     "subscribersGained": 0,
     "likes": 20,
     "comments": 0,
@@ -209,7 +219,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1343,
+    "views": 1342,
     "estimatedMinutesWatched": 224,
     "averageViewDuration": 17,
     "averageViewPercentage": 54.7,
@@ -217,26 +227,6 @@
     "likes": 15,
     "comments": 0,
     "shares": 0
-   }
-  },
-  "24XvMcStWps": {
-   "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts",
-   "publicado": "2026-12-15T14:30:06Z",
-   "privacidade": "public",
-   "duracao": "PT29S",
-   "views_total": 1000,
-   "likes_total": 11,
-   "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1000,
-    "estimatedMinutesWatched": 98,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 40.27,
-    "subscribersGained": 1,
-    "likes": 12,
-    "comments": 0,
-    "shares": 1
    }
   },
   "VfDmS5SagKw": {
@@ -269,15 +259,25 @@
    "comentarios_total": 0,
    "fonte": "data_api"
   },
-  "pWeWLNJfrJA": {
-   "titulo": "Mercado da bola: Grêmio, São Paulo e Palmeiras se mexem 🔁 #mercadodabola",
-   "publicado": "2026-12-22T11:59:29Z",
-   "privacidade": "private",
-   "duracao": "PT24S",
-   "views_total": 0,
-   "likes_total": 0,
+  "24XvMcStWps": {
+   "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts",
+   "publicado": "2026-12-15T14:30:06Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
+   "views_total": 1000,
+   "likes_total": 11,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1000,
+    "estimatedMinutesWatched": 98,
+    "averageViewDuration": 11,
+    "averageViewPercentage": 40.27,
+    "subscribersGained": 1,
+    "likes": 11,
+    "comments": 0,
+    "shares": 1
+   }
   },
   "HJD61u4nrcY": {
    "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
@@ -1049,10 +1049,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 904,
-    "estimatedMinutesWatched": 91,
+    "views": 908,
+    "estimatedMinutesWatched": 92,
     "averageViewDuration": 16,
-    "averageViewPercentage": 84.79,
+    "averageViewPercentage": 85.4,
     "subscribersGained": 1,
     "likes": 8,
     "comments": 0,
@@ -1124,10 +1124,20 @@
    "publicado": "2026-11-27T14:30:07Z",
    "privacidade": "public",
    "duracao": "PT20S",
-   "views_total": 892,
+   "views_total": 893,
    "likes_total": 5,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 892,
+    "estimatedMinutesWatched": 72,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 71,
+    "subscribersGained": 1,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "R281iO3Ad4Y": {
    "titulo": "Por que se chama GOL OLÍMPICO? 🤯⚽ A história de 1924 #curiosidades #futebol #shorts",
@@ -1164,7 +1174,7 @@
    "publicado": "2026-11-25T14:24:14Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 371,
+   "views_total": 372,
    "likes_total": 5,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1177,24 +1187,14 @@
    "views_total": 984,
    "likes_total": 16,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 984,
-    "estimatedMinutesWatched": 214,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 58.71999999999999,
-    "subscribersGained": 4,
-    "likes": 16,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "Buvkteecfl4": {
    "titulo": "Enrolou no lateral? 5 SEGUNDOS e a bola é do adversário ⏱️ #regras #arbitragem #shorts",
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 668,
+   "views_total": 669,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1334,7 +1334,7 @@
    "publicado": "2026-11-18T22:30:21Z",
    "privacidade": "public",
    "duracao": "PT35S",
-   "views_total": 1369,
+   "views_total": 1370,
    "likes_total": 18,
    "comentarios_total": 0,
    "fonte": "data_api"

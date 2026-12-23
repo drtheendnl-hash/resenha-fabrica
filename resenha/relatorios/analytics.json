@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-22T17:58:31+00:00",
+ "gerado_em": "2026-12-23T17:54:39+00:00",
  "periodo": {
-  "startDate": "2026-11-24",
-  "endDate": "2026-12-21"
+  "startDate": "2026-11-25",
+  "endDate": "2026-12-22"
  },
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "122",
-  "views_total": "93272",
-  "videos": "95"
+  "views_total": "95201",
+  "videos": "96"
  },
  "por_dia": [
-  {
-   "day": "2026-11-24",
-   "views": 1510,
-   "estimatedMinutesWatched": 254,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 59.06,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0
-  },
   {
    "day": "2026-11-25",
    "views": 812,
@@ -301,10 +289,10 @@
   },
   {
    "day": "2026-12-18",
-   "views": 2151,
+   "views": 2142,
    "estimatedMinutesWatched": 282,
    "averageViewDuration": 17,
-   "averageViewPercentage": 66.26,
+   "averageViewPercentage": 66.29,
    "likes": 33,
    "comments": 0,
    "shares": 1,
@@ -322,18 +310,30 @@
    "shares": 0,
    "subscribersGained": 0,
    "subscribersLost": 0
+  },
+  {
+   "day": "2026-12-20",
+   "views": 83,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.9,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 61090,
-   "estimatedMinutesWatched": 10173,
+   "views": 59654,
+   "estimatedMinutesWatched": 9931,
    "averageViewDuration": 18,
-   "averageViewPercentage": 61.57,
-   "likes": 925,
-   "comments": 43,
+   "averageViewPercentage": 61.63000000000001,
+   "likes": 911,
+   "comments": 42,
    "shares": 12,
-   "subscribersGained": 99,
+   "subscribersGained": 97,
    "subscribersLost": 15
   }
  ],
@@ -379,7 +379,7 @@
   },
   {
    "video": "sBGwr17CIc4",
-   "views": 1343,
+   "views": 1342,
    "estimatedMinutesWatched": 224,
    "averageViewDuration": 17,
    "averageViewPercentage": 54.7,
@@ -482,6 +482,19 @@
    "titulo": "Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileirao #shorts"
   },
   {
+   "video": "q9Eubchg2Fc",
+   "views": 1165,
+   "estimatedMinutesWatched": 191,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 59.92999999999999,
+   "likes": 12,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts"
+  },
+  {
    "video": "4HnakTfubl8",
    "views": 1158,
    "estimatedMinutesWatched": 204,
@@ -519,19 +532,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts"
-  },
-  {
-   "video": "q9Eubchg2Fc",
-   "views": 1149,
-   "estimatedMinutesWatched": 189,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 60.22,
-   "likes": 11,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts"
   },
   {
    "video": "2moXjn0L4lE",
@@ -651,6 +651,19 @@
    "titulo": "Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts"
   },
   {
+   "video": "Fm-n0y-t6WY",
+   "views": 1089,
+   "estimatedMinutesWatched": 143,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 64.67,
+   "likes": 11,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras"
+  },
+  {
    "video": "kJlsMQRlhtw",
    "views": 1080,
    "estimatedMinutesWatched": 181,
@@ -677,19 +690,6 @@
    "titulo": "Final da Copa do Brasil em JOGO ÚNICO pela 1ª vez 🏆 #copadobrasil #shorts"
   },
   {
-   "video": "Fm-n0y-t6WY",
-   "views": 1076,
-   "estimatedMinutesWatched": 142,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 65.12,
-   "likes": 11,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras"
-  },
-  {
    "video": "HgIFDuWRHwo",
    "views": 1073,
    "estimatedMinutesWatched": 139,
@@ -704,10 +704,10 @@
   },
   {
    "video": "CrNv91XjYyM",
-   "views": 1067,
-   "estimatedMinutesWatched": 157,
+   "views": 1071,
+   "estimatedMinutesWatched": 158,
    "averageViewDuration": 16,
-   "averageViewPercentage": 65.95,
+   "averageViewPercentage": 65.98,
    "likes": 20,
    "comments": 0,
    "shares": 0,
@@ -898,12 +898,25 @@
    "titulo": "Palmeiras vence o Toluca e está a um jogo da final 😮 #palmeiras #shorts"
   },
   {
+   "video": "7wX8NGfTf_4",
+   "views": 1005,
+   "estimatedMinutesWatched": 147,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 68.09,
+   "likes": 25,
+   "comments": 0,
+   "shares": 1,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick"
+  },
+  {
    "video": "24XvMcStWps",
    "views": 1000,
    "estimatedMinutesWatched": 98,
    "averageViewDuration": 11,
    "averageViewPercentage": 40.27,
-   "likes": 12,
+   "likes": 11,
    "comments": 0,
    "shares": 1,
    "subscribersGained": 1,
@@ -922,32 +935,6 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts"
-  },
-  {
-   "video": "7wX8NGfTf_4",
-   "views": 990,
-   "estimatedMinutesWatched": 145,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 68.22,
-   "likes": 24,
-   "comments": 0,
-   "shares": 1,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick"
-  },
-  {
-   "video": "x0l8fzUgi08",
-   "views": 984,
-   "estimatedMinutesWatched": 214,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 58.71999999999999,
-   "likes": 16,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 4,
-   "subscribersLost": 0,
-   "titulo": "TIRARAM O TÍTULO… E DEVOLVERAM! 🏆 Senegal x Marrocos + Champions pegando fogo #shorts"
   },
   {
    "video": "6-zVhKKv668",
@@ -977,33 +964,46 @@
   },
   {
    "video": "l6egsmQcDj8",
-   "views": 904,
-   "estimatedMinutesWatched": 91,
+   "views": 908,
+   "estimatedMinutesWatched": 92,
    "averageViewDuration": 16,
-   "averageViewPercentage": 84.79,
+   "averageViewPercentage": 85.4,
    "likes": 8,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts"
+  },
+  {
+   "video": "1_kE97mbdXE",
+   "views": 892,
+   "estimatedMinutesWatched": 72,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 71,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Tipos de GOLEIRO na pelada 🧤😂 Qual é o seu? #pelada #futebol #shorts"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 57962,
-   "estimatedMinutesWatched": 9648
+   "views": 56616,
+   "estimatedMinutesWatched": 9425
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2783,
-   "estimatedMinutesWatched": 452
+   "views": 2705,
+   "estimatedMinutesWatched": 432
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 128,
-   "estimatedMinutesWatched": 26
+   "views": 124,
+   "estimatedMinutesWatched": 27
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -1013,7 +1013,7 @@
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "views": 59,
-   "estimatedMinutesWatched": 9
+   "estimatedMinutesWatched": 10
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -1027,7 +1027,7 @@
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
-   "views": 5,
+   "views": 6,
    "estimatedMinutesWatched": 1
   },
   {
