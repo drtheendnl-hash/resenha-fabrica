@@ -27,11 +27,11 @@ CFG = {
   "wl2": {"materia": ["https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430", "https://www.bahianoticias.com.br/esportes/bahia/34392-bahia-avanca-por-contratacao-de-wagner-leonardo-ex-capitao-do-vitoria-e-zagueiro-do-gremio"], "exigir": ["wagner leonardo"]},
   "cl": {"materia": ["https://www.flashscore.pt/noticias/futebol-serie-a-santos-faz-proposta-por-claudinho-al-sadd-que-sonha-em-jogar-na-vila/WbVwxZ9s/"], "exigir": ["claudinho"]},
   "cl2": {"materia": ["https://www.365scores.com/pt-br/news/magazine/al-sadd-dificulta-saida-claudinho-santos/"], "exigir": ["claudinho"]},
-  "am": {"materia": ["https://www.espn.com.br/futebol/gremio/artigo/_/id/17665153/gremio-faz-oferta-renovacao-amuzu-avalia-futuro-diante-interesse-outros-clubes-brasileiros"], "exigir": ["amuzu"]}
+  "am": {"materia": ["https://www.espn.com.br/futebol/gremio/artigo/_/id/17665153/gremio-faz-oferta-renovacao-amuzu-avalia-futuro-diante-interesse-outros-clubes-brasileiros"], "exigir": ["amuzu"], "q": "Francis Amuzu"}
  },
  "clipes": {
   "0": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},
-  "3": {"buscas": [{"q": "soccer ball kick slow motion", "exigir": ["ball", "soccer", "football"], "excluir": ["fans", "crowd", "flag", "people", "child", "children", "kid", "kids", "boy", "girl", "young"]}], "reserva": ["mixkit:bola"]}
+  "3": {"buscas": [], "reserva": ["mixkit:bola"]}
  },
  "cta": {"tipo": "seguir", "fala": "Qual desses movimentos é o mais forte? Comenta aí e segue o Resenha."},
  "publicar": {
