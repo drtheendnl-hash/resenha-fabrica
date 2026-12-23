@@ -3,7 +3,7 @@
 Fontes (conferidas em 23/12/2026, madrugada):
   - Wagner Leonardo (Grêmio) -> Bahia, "perto", a custo zero: Flashscore 22/12 (https://www.flashscore.com.br/noticias/bahia-acerta-contratacao-de-wagner-leonardo-idolo-do-vitoria/tjpqaEdT/, diz "acerta/fechou"); A Tarde 21-22/12 (https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430, "próximo de fechar", custo zero); Bahia Notícias 21/12 (https://www.bahianoticias.com.br/esportes/bahia/34392-bahia-avanca-por-contratacao-de-wagner-leonardo-ex-capitao-do-vitoria-e-zagueiro-do-gremio, "muito perto", custo zero). Fontes discordam do estágio (acerta x perto): usamos "perto" (mais cauteloso, sem anúncio oficial). Observação para o revisor.
   - Claudinho (Al-Sadd) -> Santos, proposta de empréstimo com opção de compra e Al-Sadd faz jogo duro: Flashscore (https://www.flashscore.pt/noticias/futebol-serie-a-santos-faz-proposta-por-claudinho-al-sadd-que-sonha-em-jogar-na-vila/WbVwxZ9s/, informação da ESPN); 365Scores 22/12 18h15 (https://www.365scores.com/pt-br/news/magazine/al-sadd-dificulta-saida-claudinho-santos/); Flashscore mercado ao vivo 22/12 15h15 (ESPN: Al-Sadd não pretende liberá-lo).
-  - Amuzu (Grêmio), proposta de renovação por dois anos: Flashscore mercado ao vivo 22/12 9h30 (ESPN); Portal do Gremista 22/12 (https://portaldogremista.com.br/gremio-amuzu-aproximam-renovacao-nova-proposta/, informação da GZH: Grêmio ofereceu dois anos, estafe mandou contraproposta).
+  - Amuzu (Grêmio), proposta de renovação por dois anos: ESPN 21/12 (https://www.espn.com.br/futebol/gremio/artigo/_/id/17665153/gremio-faz-oferta-renovacao-amuzu-avalia-futuro-diante-interesse-outros-clubes-brasileiros: "oficializou proposta de renovação por mais dois anos"); Portal do Gremista 22/12 (https://portaldogremista.com.br/gremio-amuzu-aproximam-renovacao-nova-proposta/, informação da GZH: Grêmio ofereceu dois anos, estafe mandou contraproposta).
   - NÃO usados (1 fonte ou divergem): duração de contrato de Wagner Leonardo (só Flashscore), valor de qualquer negócio, nacionalidade de Amuzu (fontes divergem), prazo 31/12 de Amuzu (1 fonte).
 """
 import json, pathlib, sys
@@ -27,11 +27,11 @@ CFG = {
   "wl2": {"materia": ["https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430", "https://www.bahianoticias.com.br/esportes/bahia/34392-bahia-avanca-por-contratacao-de-wagner-leonardo-ex-capitao-do-vitoria-e-zagueiro-do-gremio"], "exigir": ["wagner leonardo"]},
   "cl": {"materia": ["https://www.flashscore.pt/noticias/futebol-serie-a-santos-faz-proposta-por-claudinho-al-sadd-que-sonha-em-jogar-na-vila/WbVwxZ9s/"], "exigir": ["claudinho"]},
   "cl2": {"materia": ["https://www.365scores.com/pt-br/news/magazine/al-sadd-dificulta-saida-claudinho-santos/"], "exigir": ["claudinho"]},
-  "am": {"materia": ["https://portaldogremista.com.br/gremio-amuzu-aproximam-renovacao-nova-proposta/", "https://portaldogremista.com.br/gremio-hoje-noticias-mercado-22-dezembro-2026/"], "exigir": ["amuzu"]}
+  "am": {"materia": ["https://www.espn.com.br/futebol/gremio/artigo/_/id/17665153/gremio-faz-oferta-renovacao-amuzu-avalia-futuro-diante-interesse-outros-clubes-brasileiros"], "exigir": ["amuzu"]}
  },
  "clipes": {
   "0": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},
-  "3": {"buscas": [{"q": "soccer ball kick slow motion", "exigir": ["ball", "soccer", "football"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:bola"]}
+  "3": {"buscas": [{"q": "soccer ball kick slow motion", "exigir": ["ball", "soccer", "football"], "excluir": ["fans", "crowd", "flag", "people", "child", "children", "kid", "kids", "boy", "girl", "young"]}], "reserva": ["mixkit:bola"]}
  },
  "cta": {"tipo": "seguir", "fala": "Qual desses movimentos é o mais forte? Comenta aí e segue o Resenha."},
  "publicar": {
