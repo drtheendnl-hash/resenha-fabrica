@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-23T17:54:39+00:00",
+ "gerado_em": "2026-12-24T17:45:01+00:00",
  "periodo": {
-  "startDate": "2026-11-25",
-  "endDate": "2026-12-22"
+  "startDate": "2026-11-26",
+  "endDate": "2026-12-23"
  },
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "122",
-  "views_total": "95201",
-  "videos": "96"
+  "inscritos": "124",
+  "views_total": "96258",
+  "videos": "98"
  },
  "por_dia": [
-  {
-   "day": "2026-11-25",
-   "views": 812,
-   "estimatedMinutesWatched": 124,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 59.85,
-   "likes": 12,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0
-  },
   {
    "day": "2026-11-26",
    "views": 895,
@@ -322,18 +310,30 @@
    "shares": 0,
    "subscribersGained": 0,
    "subscribersLost": 0
+  },
+  {
+   "day": "2026-12-21",
+   "views": 52,
+   "estimatedMinutesWatched": 7,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 90,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 59654,
-   "estimatedMinutesWatched": 9931,
+   "views": 58894,
+   "estimatedMinutesWatched": 9814,
    "averageViewDuration": 18,
-   "averageViewPercentage": 61.63000000000001,
-   "likes": 911,
+   "averageViewPercentage": 61.67,
+   "likes": 901,
    "comments": 42,
    "shares": 12,
-   "subscribersGained": 97,
+   "subscribersGained": 95,
    "subscribersLost": 15
   }
  ],
@@ -457,7 +457,7 @@
   },
   {
    "video": "YoH9Qkkp45Y",
-   "views": 1187,
+   "views": 1188,
    "estimatedMinutesWatched": 156,
    "averageViewDuration": 13,
    "averageViewPercentage": 55.60000000000001,
@@ -483,10 +483,10 @@
   },
   {
    "video": "q9Eubchg2Fc",
-   "views": 1165,
-   "estimatedMinutesWatched": 191,
+   "views": 1172,
+   "estimatedMinutesWatched": 193,
    "averageViewDuration": 16,
-   "averageViewPercentage": 59.92999999999999,
+   "averageViewPercentage": 60.089999999999996,
    "likes": 12,
    "comments": 0,
    "shares": 0,
@@ -587,7 +587,7 @@
   },
   {
    "video": "zLiqPobQQR4",
-   "views": 1116,
+   "views": 1119,
    "estimatedMinutesWatched": 171,
    "averageViewDuration": 15,
    "averageViewPercentage": 60.95,
@@ -652,10 +652,10 @@
   },
   {
    "video": "Fm-n0y-t6WY",
-   "views": 1089,
+   "views": 1091,
    "estimatedMinutesWatched": 143,
    "averageViewDuration": 16,
-   "averageViewPercentage": 64.67,
+   "averageViewPercentage": 64.56,
    "likes": 11,
    "comments": 0,
    "shares": 0,
@@ -730,10 +730,10 @@
   },
   {
    "video": "Uz1fEuMplPs",
-   "views": 1054,
-   "estimatedMinutesWatched": 215,
+   "views": 1055,
+   "estimatedMinutesWatched": 216,
    "averageViewDuration": 20,
-   "averageViewPercentage": 57.47,
+   "averageViewPercentage": 57.550000000000004,
    "likes": 16,
    "comments": 0,
    "shares": 0,
@@ -755,6 +755,19 @@
    "titulo": "Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts"
   },
   {
+   "video": "3ArdlPhszHE",
+   "views": 1044,
+   "estimatedMinutesWatched": 202,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 77.29,
+   "likes": 15,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "titulo": "Santos e Athletico vão jogar a Pré-Libertadores 😬 #libertadores #shorts"
+  },
+  {
    "video": "TFeIAbEPtaY",
    "views": 1044,
    "estimatedMinutesWatched": 158,
@@ -766,19 +779,6 @@
    "subscribersGained": 5,
    "subscribersLost": 0,
    "titulo": "O gol do tetra, versão resenha 😂 Palmeiras 1x0 Estudiantes #palmeiras #shorts"
-  },
-  {
-   "video": "3ArdlPhszHE",
-   "views": 1043,
-   "estimatedMinutesWatched": 202,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 77.29,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "Santos e Athletico vão jogar a Pré-Libertadores 😬 #libertadores #shorts"
   },
   {
    "video": "HJD61u4nrcY",
@@ -831,6 +831,19 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "O ex-Botafogo que o Fla queria decidiu o título 😳 #river #shorts"
+  },
+  {
+   "video": "7wX8NGfTf_4",
+   "views": 1025,
+   "estimatedMinutesWatched": 150,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 68.09,
+   "likes": 26,
+   "comments": 0,
+   "shares": 1,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick"
   },
   {
    "video": "RjvsgElfwYA",
@@ -896,19 +909,6 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Palmeiras vence o Toluca e está a um jogo da final 😮 #palmeiras #shorts"
-  },
-  {
-   "video": "7wX8NGfTf_4",
-   "views": 1005,
-   "estimatedMinutesWatched": 147,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 68.09,
-   "likes": 25,
-   "comments": 0,
-   "shares": 1,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick"
   },
   {
    "video": "24XvMcStWps",
@@ -977,7 +977,7 @@
   },
   {
    "video": "1_kE97mbdXE",
-   "views": 892,
+   "views": 893,
    "estimatedMinutesWatched": 72,
    "averageViewDuration": 14,
    "averageViewPercentage": 71,
@@ -992,28 +992,28 @@
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 56616,
-   "estimatedMinutesWatched": 9425
+   "views": 55917,
+   "estimatedMinutesWatched": 9315
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2705,
-   "estimatedMinutesWatched": 432
+   "views": 2665,
+   "estimatedMinutesWatched": 427
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 124,
-   "estimatedMinutesWatched": 27
+   "views": 106,
+   "estimatedMinutesWatched": 25
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 107,
+   "views": 106,
    "estimatedMinutesWatched": 20
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 59,
-   "estimatedMinutesWatched": 10
+   "views": 56,
+   "estimatedMinutesWatched": 9
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -1027,8 +1027,8 @@
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
-   "views": 6,
-   "estimatedMinutesWatched": 1
+   "views": 7,
+   "estimatedMinutesWatched": 2
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
