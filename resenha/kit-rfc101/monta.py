@@ -20,8 +20,8 @@ LINHAS = [
  "Já o Grêmio queria Luiz Araújo, mas o Flamengo recuou, e o negócio não está acertado."
 ]
 CFG = {
- "escudos": ["pal", "cam", "san", "gre", "fla"],
- "escudos_wiki": {"cfc": "Coritiba Foot Ball Club"},
+ "escudos": ["pal", "cam", "gre", "fla"],
+ "escudos_wiki": {"cfc": "Coritiba Foot Ball Club", "san": "Santos Futebol Clube"},
  "quando": "2026-12-24T10:30:00-03:00",
  "retratos": {
   "al1": {"materia": ["https://br.bolavip.com/mercado-da-bola/atletico-mg-recebe-proposta-do-palmeiras-pelo-volante-alexsander"], "exigir": ["alexsander"]},
