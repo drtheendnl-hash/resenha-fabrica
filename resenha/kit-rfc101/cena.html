@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc101 — giro do mercado 24/12 (edição tv). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Palmeiras, Santos e Grêmio mexeram no mercado. Qual é o negócio mais difícil de fechar?", "difícil"], ["O Palmeiras fez proposta ao Atlético-MG pelo volante Alexsander: dinheiro e dois jogadores, Emiliano Martínez e Felipe Anderson.", "proposta"], ["O Santos voltou a atacar por Jacy, zagueiro do Coritiba. O Coritiba avalia a proposta e tenta renovar o contrato dele.", "avalia"], ["Já o Grêmio queria Luiz Araújo, mas o Flamengo recuou, e o negócio não está acertado.", "recuou"]];
+usarEdicao('tv');
+const BUG='MERCADO · 24/12';
+function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(47,107,255,.35)');}veuLeve();bugTV(BUG);manchete('MERCADO DA BOLA',380,p(u,0,.12),K.am,124);manchete('3 NEGÓCIOS',540,p(u,.08,.22),K.giz,100);
+  escudo('pal',W/2-280,860,170,p(u,.3,.45));escudo('san',W/2,860,170,p(u,.38,.53));escudo('gre',W/2+280,860,170,p(u,.46,.61));}
+function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('al1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('al2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('PALMEIRAS FEZ PROPOSTA',370,p(u,0,.12),K.am,92);transferencia('cam','pal','Alexsander',760,p(u,.08,.5),t,'PROPOSTA');}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('ja1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('ja2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('SANTOS VOLTA A ATACAR',370,p(u,0,.12),K.am,96);transferencia('cfc','san','Jacy',760,p(u,.08,.5),t,'PROPOSTA');}
+function c3(t,l,u){if(!temVideo()){fundo(t,'rgba(57,255,136,.25)');}veuLeve();bugTV(BUG);manchete('FLAMENGO RECUOU',370,p(u,0,.12),K.am,110);transferencia('fla','gre','Luiz Araújo',760,p(u,.08,.5),t,'RECUOU');}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){X.fillStyle=K.noite;X.fillRect(0,0,W,H);fotoInteira('ja3',u,{z0:1,z1:1.08,y:H*.6});veuLeve();fechoLeve(t,u,'QUAL NEGÓCIO É O MAIS DIFÍCIL?');rodape();};
+iniciarPecas(["al1","al2","ja1","ja2","ja3","pal","cam","san","cfc","gre","fla"]);
+</script></body></html>
