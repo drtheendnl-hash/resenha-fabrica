@@ -22,6 +22,12 @@ def cred():
                     token_uri="https://oauth2.googleapis.com/token")
     c.refresh(Request()); return c
 
+def poe_capa(yt, vid, capa):
+    try:
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(capa))).execute(); print("capa definida:", vid); return True
+    except Exception as e:  # canal sem telefone validado não aceita capa própria (youtube.com/verify); o vídeo continua no ar
+        print(f"::warning::capa não definida ({type(e).__name__}: {e})"); return False
+
 def main():
     if not os.environ.get("RFC_YT_REFRESH_TOKEN"):
         print("::warning::Canal Resenha FC não conectado (secret RFC_YT_REFRESH_TOKEN ausente)."); return
@@ -32,6 +38,8 @@ def main():
     print(f"Conexão ok: canal {canal} (Resenha FC)")
     for f in sorted((RAIZ / "resenha" / "publicar").glob("*.json")):
         r = json.loads(f.read_text(encoding="utf-8"))
+        if r.get("youtube_id") and r.get("capa") and not r.get("capa_ok"):  # vídeo já enviado, capa ainda faltando: tenta de novo
+            r["capa_ok"] = poe_capa(yt, r["youtube_id"], RAIZ / r["capa"]); f.write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); continue
         if r.get("status") != "pronto": continue
         longo = r.get("tipo") == "longo"; capa = None
         if longo:
@@ -58,11 +66,7 @@ def main():
         resp = None
         while resp is None: _, resp = envio.next_chunk()
         vid = resp["id"]; print(f"{r['id']}: https://youtu.be/{vid} ({status['privacyStatus']})")
-        if capa:
-            try:
-                yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(capa))).execute(); print("capa definida")
-            except Exception as e:  # sem capa o vídeo continua valendo; dá para pôr pelo Studio
-                print(f"::warning::capa não definida ({type(e).__name__}: {e})")
+        if capa: r["capa_ok"] = poe_capa(yt, vid, capa)
         if r.get("comentario"):
             try:
                 yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid,

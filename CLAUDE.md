@@ -78,6 +78,7 @@ Os 4 últimos Shorts (19 e 20/12) tiveram 8 a 15 views: o feed parou de entregar
 
 - `resenha/kit-<id>/` — um Short (roteiro, cenas, clipes, efeitos, dados de publicação).
 - `resenha/motor3/` — motor (render, mix, plano, clipes). `LEIAME.md` explica.
+- `resenha/motor-longo/` + `resenha/longo-NNN/` — vídeo longo deitado (8 a 10 min). `LEIAME.md` explica. Só com pedido do Jonatan, e só vai ao ar depois que ele assiste e dá o ok.
 - `resenha/escudos/` — escudos reais (`<chave>_w.png`); chaves novas entram em `escudos_wiki` no kit.
 - `resenha/publicar.py` + workflow `resenha-publicar.yml` — YouTube Data API.
 - `resenha/analytics.py` + `resenha-analytics.yml` — métricas diárias em `resenha/metricas/` e retenção em `resenha/relatorios/`.
