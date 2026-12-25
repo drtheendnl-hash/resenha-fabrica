@@ -2,12 +2,12 @@
 Lê resenha/publicar/<id>.json:
   {"id": "rfc025", "video": "resenha/publicar/rfc025.mp4", "titulo": "...", "descricao": "...",
    "tags": [...], "quando": "agora" | "2026-11-20T11:30:00-03:00", "comentario": "...", "status": "pronto"}
-Vídeo longo (deitado): "tipo": "longo", "release": {"tag": "...", "video": "x.mp4", "capa": "x.jpg"} no lugar de "video";
-o arquivo vem da Release (o repositório não aceita arquivo grande), o título vai sem #shorts e a capa é enviada junto.
+Vídeo longo (deitado): "tipo": "longo", "partes": ["resenha/publicar/x.mp4.00", ...], "capa": "resenha/publicar/x-capa.jpg" no lugar de
+"video"; o arquivo vem cortado em pedaços de menos de 100 MB (limite do GitHub) e é remontado aqui, o título vai sem #shorts e a capa vai junto.
 Só envia status "pronto"; ao terminar grava status "publicado"/"agendado" e youtube_id no mesmo JSON.
 Secrets: RFC_YT_CLIENT_ID, RFC_YT_CLIENT_SECRET, RFC_YT_REFRESH_TOKEN (conta do canal Resenha FC,
 escopos youtube.force-ssl e yt-analytics.readonly)."""
-import datetime as dt, json, os, pathlib, subprocess, sys
+import datetime as dt, hashlib, json, os, pathlib, sys
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
 from googleapiclient.discovery import build
@@ -35,10 +35,12 @@ def main():
         if r.get("status") != "pronto": continue
         longo = r.get("tipo") == "longo"; capa = None
         if longo:
-            rel = r["release"]; dest = pathlib.Path("/tmp") / r["id"]; dest.mkdir(exist_ok=True)
-            for a in filter(None, (rel["video"], rel.get("capa"))):
-                subprocess.run(["gh", "release", "download", rel["tag"], "--dir", str(dest), "--pattern", a, "--clobber"], check=True, cwd=RAIZ)
-            video = dest / rel["video"]; capa = dest / rel["capa"] if rel.get("capa") else None
+            video = pathlib.Path("/tmp") / f"{r['id']}.mp4"; h = hashlib.sha256()
+            with video.open("wb") as o:
+                for x in r["partes"]:
+                    b = (RAIZ / x).read_bytes(); o.write(b); h.update(b)
+            if h.hexdigest() != r["sha256"]: sys.exit(f"{f.name}: o vídeo remontado não confere. Nada enviado.")
+            capa = RAIZ / r["capa"] if r.get("capa") else None
         else:
             video = RAIZ / r["video"]
         status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}

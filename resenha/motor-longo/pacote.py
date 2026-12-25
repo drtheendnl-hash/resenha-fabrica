@@ -1,5 +1,6 @@
-"""Pacote de publicação do longo: python3 pacote.py <roteiro> <trabalho> <cand.json> → resenha/publicar/<id>.json e creditos.md"""
-import importlib.util, json, pathlib, re, sys
+"""Pacote de publicação do longo: python3 pacote.py <roteiro> <trabalho> <cand.json> [video.mp4 capa.jpg]
+→ creditos.md e resenha/publicar/<id>.json (com o vídeo cortado em pedaços de 90 MB, que o publicar.py remonta)"""
+import hashlib, importlib.util, json, pathlib, re, shutil, sys
 from urllib.parse import urlparse
 rot = pathlib.Path(sys.argv[1]).resolve(); W = pathlib.Path(sys.argv[2]); cand = json.loads(pathlib.Path(sys.argv[3]).read_text())
 sp = importlib.util.spec_from_file_location("roteiro", rot / "roteiro.py"); R = importlib.util.module_from_spec(sp); sp.loader.exec_module(R)
@@ -15,5 +16,10 @@ dom = {urlparse(cand[k]["url"]).netloc.replace("www.", "") for k in usadas}; sit
 (rot / "creditos.md").write_text("# Créditos das fotos\n\nFoto principal das matérias citadas; crédito ao veículo e ao autor indicado na página.\n\n" + "\n".join(f"- {k}: {cand[k]['url']}" for k in usadas) + "\n")
 cap = "\n".join(f"{int(c['ini']) // 60}:{int(c['ini']) % 60:02d} {'Abertura' if not c['titulo'] else c['titulo']}" for c in TP["caps"])
 desc = P["texto"].replace("{capitulos}", cap).replace("{fotos}", ", ".join(sites)); assert len(desc) < 4900, len(desc)
-D = dict(id=P["id"], tipo="longo", release=dict(tag=P["id"], video=f"{P['id']}.mp4", capa=f"{P['id']}-capa.jpg"), titulo=P["titulo"], descricao=desc, tags=P["tags"], quando=P["quando"], comentario=P["comentario"], status="aguardando")
-out = rot.parent / "publicar" / f"{P['id']}.json"; out.parent.mkdir(exist_ok=True); out.write_text(json.dumps(D, ensure_ascii=False, indent=1) + "\n"); print(desc); print(len(desc), "caracteres;", len(usadas), "fotos")
+D = dict(id=P["id"], tipo="longo", partes=[], sha256="", capa=f"resenha/publicar/{P['id']}-capa.jpg", titulo=P["titulo"], descricao=desc, tags=P["tags"], quando=P["quando"], comentario=P["comentario"], status="aguardando")
+out = rot.parent / "publicar" / f"{P['id']}.json"; out.parent.mkdir(exist_ok=True)
+if len(sys.argv) > 5:
+    b = pathlib.Path(sys.argv[4]).read_bytes(); t = 90_000_000; D["sha256"] = hashlib.sha256(b).hexdigest()
+    for i in range(0, len(b), t): x = out.parent / f"{P['id']}.mp4.{i // t:02d}"; x.write_bytes(b[i:i + t]); D["partes"].append(f"resenha/publicar/{x.name}")
+    shutil.copy(sys.argv[5], out.parent / f"{P['id']}-capa.jpg")
+out.write_text(json.dumps(D, ensure_ascii=False, indent=1) + "\n"); print(desc); print(len(desc), "caracteres;", len(usadas), "fotos")

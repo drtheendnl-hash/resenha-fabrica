@@ -12,5 +12,5 @@ Primeiro uso: `resenha/longo-001` (Retrospectiva 2026, 10min10, 25/12/2026). Rod
 7. **Conferência**: links de `motor.js`, `cenas.js` e `cena.html` dentro de `w/`; `node render.mjs $PWD/w stills 12.5 40 ...` antes do render.
 8. **Render**: `node render.mjs $PWD/w video c0 c1 ...` (um arquivo por capítulo; dá para rodar dois processos). Para mudar uma cena, apague só o `w/seg/<capítulo>.mp4`.
 9. **Som e emenda**: `bash junta.sh <roteiro> w saida.mp4` (voz na frente, trilha gerada por código cerca de 16 dB abaixo, -14 LUFS).
-10. **Capa e pacote**: `node capa.mjs w <roteiro>/capa.js capa.jpg` e `python3 pacote.py <roteiro> w cand.json`.
-11. **Publicação**: vídeo e capa numa Release com o nome do id; na branch `resenha/<id>`, `resenha/publicar/<id>.json` com `"tipo": "longo"`. Só vira `"pronto"` com o ok do Jonatan.
+10. **Capa e pacote**: `node capa.mjs w <roteiro>/capa.js capa.jpg` e `python3 pacote.py <roteiro> w cand.json saida.mp4 capa.jpg`.
+11. **Publicação**: na branch `resenha/<id>`, os pedaços do vídeo, a capa e `resenha/publicar/<id>.json` com `"tipo": "longo"` (a sessão não cria Release; o GitHub recusa arquivo acima de 100 MB). Só vira `"pronto"` com o ok do Jonatan.
