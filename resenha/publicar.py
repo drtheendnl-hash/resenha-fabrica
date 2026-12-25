@@ -2,10 +2,12 @@
 Lê resenha/publicar/<id>.json:
   {"id": "rfc025", "video": "resenha/publicar/rfc025.mp4", "titulo": "...", "descricao": "...",
    "tags": [...], "quando": "agora" | "2026-11-20T11:30:00-03:00", "comentario": "...", "status": "pronto"}
+Vídeo longo (deitado): "tipo": "longo", "release": {"tag": "...", "video": "x.mp4", "capa": "x.jpg"} no lugar de "video";
+o arquivo vem da Release (o repositório não aceita arquivo grande), o título vai sem #shorts e a capa é enviada junto.
 Só envia status "pronto"; ao terminar grava status "publicado"/"agendado" e youtube_id no mesmo JSON.
 Secrets: RFC_YT_CLIENT_ID, RFC_YT_CLIENT_SECRET, RFC_YT_REFRESH_TOKEN (conta do canal Resenha FC,
 escopos youtube.force-ssl e yt-analytics.readonly)."""
-import datetime as dt, json, os, pathlib, sys
+import datetime as dt, json, os, pathlib, subprocess, sys
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
 from googleapiclient.discovery import build
@@ -31,7 +33,14 @@ def main():
     for f in sorted((RAIZ / "resenha" / "publicar").glob("*.json")):
         r = json.loads(f.read_text(encoding="utf-8"))
         if r.get("status") != "pronto": continue
-        video = RAIZ / r["video"]
+        longo = r.get("tipo") == "longo"; capa = None
+        if longo:
+            rel = r["release"]; dest = pathlib.Path("/tmp") / r["id"]; dest.mkdir(exist_ok=True)
+            for a in filter(None, (rel["video"], rel.get("capa"))):
+                subprocess.run(["gh", "release", "download", rel["tag"], "--dir", str(dest), "--pattern", a, "--clobber"], check=True, cwd=RAIZ)
+            video = dest / rel["video"]; capa = dest / rel["capa"] if rel.get("capa") else None
+        else:
+            video = RAIZ / r["video"]
         status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
         if r.get("quando", "agora") == "agora":
             status["privacyStatus"] = "public"
@@ -39,14 +48,19 @@ def main():
             q = dt.datetime.fromisoformat(r["quando"])
             if q.tzinfo is None: sys.exit(f"{f.name}: informe o fuso em 'quando'")
             status.update(privacyStatus="private", publishAt=q.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-        titulo = r["titulo"] if "#shorts" in (r["titulo"] + r["descricao"]).lower() else r["titulo"] + " #shorts"
+        titulo = r["titulo"] if longo or "#shorts" in (r["titulo"] + r["descricao"]).lower() else r["titulo"] + " #shorts"
         corpo = {"snippet": {"title": titulo[:100], "description": r["descricao"].replace("<", "‹").replace(">", "›"),
                              "tags": r.get("tags", []), "categoryId": "17", "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
                  "status": status}
-        envio = yt.videos().insert(part="snippet,status", body=corpo, media_body=MediaFileUpload(str(video), chunksize=-1, resumable=True))
+        envio = yt.videos().insert(part="snippet,status", body=corpo, media_body=MediaFileUpload(str(video), chunksize=32 * 1024 * 1024 if longo else -1, resumable=True))
         resp = None
         while resp is None: _, resp = envio.next_chunk()
-        vid = resp["id"]; print(f"{r['id']}: https://youtube.com/shorts/{vid} ({status['privacyStatus']})")
+        vid = resp["id"]; print(f"{r['id']}: https://youtu.be/{vid} ({status['privacyStatus']})")
+        if capa:
+            try:
+                yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(capa))).execute(); print("capa definida")
+            except Exception as e:  # sem capa o vídeo continua valendo; dá para pôr pelo Studio
+                print(f"::warning::capa não definida ({type(e).__name__}: {e})")
         if r.get("comentario"):
             try:
                 yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid,
