@@ -1,21 +1,41 @@
 {
- "gerado_em": "2026-12-24T17:45:01+00:00",
+ "gerado_em": "2026-12-25T17:46:02+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "124",
-  "views_total": "96258",
-  "videos": "98"
+  "inscritos": "126",
+  "views_total": "98143",
+  "videos": "100"
  },
  "avisos": [],
  "videos": {
+  "ZhGuUnyVVTc": {
+   "titulo": "Mercado da bola 25/12: Palmeiras, Grêmio e Inter 🔁 #mercadodabola",
+   "publicado": "2026-12-25T13:30:33Z",
+   "privacidade": "public",
+   "duracao": "PT32S",
+   "views_total": 506,
+   "likes_total": 7,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "VfDmS5SagKw": {
+   "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz",
+   "publicado": "2026-12-25T09:05:07Z",
+   "privacidade": "public",
+   "duracao": "PT21S",
+   "views_total": 1008,
+   "likes_total": 15,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "prBIvigEpjY": {
    "titulo": "Mercado da bola 24/12: Palmeiras, Santos e Grêmio 🔁 #mercadodabola",
    "publicado": "2026-12-24T13:30:37Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 208,
-   "likes_total": 2,
+   "views_total": 768,
+   "likes_total": 8,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,7 +44,7 @@
    "publicado": "2026-12-24T09:05:36Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 878,
+   "views_total": 955,
    "likes_total": 16,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -34,8 +54,8 @@
    "publicado": "2026-12-23T09:05:25Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 893,
-   "likes_total": 4,
+   "views_total": 1029,
+   "likes_total": 5,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -44,20 +64,40 @@
    "publicado": "2026-12-22T13:30:13Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1010,
-   "likes_total": 20,
+   "views_total": 1033,
+   "likes_total": 22,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 980,
+    "estimatedMinutesWatched": 141,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 69.45,
+    "subscribersGained": 2,
+    "likes": 19,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "Wy5K7TewNQA": {
    "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson",
    "publicado": "2026-12-22T10:21:56Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1083,
+   "views_total": 1087,
    "likes_total": 15,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1063,
+    "estimatedMinutesWatched": 144,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 57.02,
+    "subscribersGained": 0,
+    "likes": 15,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "SpBE1OqCPnQ": {
    "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
@@ -119,10 +159,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1025,
-    "estimatedMinutesWatched": 150,
+    "views": 1031,
+    "estimatedMinutesWatched": 151,
     "averageViewDuration": 18,
-    "averageViewPercentage": 68.09,
+    "averageViewPercentage": 67.89,
     "subscribersGained": 2,
     "likes": 26,
     "comments": 0,
@@ -139,10 +179,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1172,
+    "views": 1173,
     "estimatedMinutesWatched": 193,
     "averageViewDuration": 16,
-    "averageViewPercentage": 60.089999999999996,
+    "averageViewPercentage": 60.03000000000001,
     "subscribersGained": 1,
     "likes": 12,
     "comments": 0,
@@ -168,6 +208,26 @@
     "comments": 0,
     "shares": 0
    }
+  },
+  "0MuTGRPoTYE": {
+   "titulo": "Boxing Day amanhã: os 7 jogos e horários da Premier League ⚽ #premierleague",
+   "publicado": "2026-12-25T08:31:17Z",
+   "privacidade": "private",
+   "duracao": "PT30S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "3c9BA3sUhhM": {
+   "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol",
+   "publicado": "2026-12-22T11:59:59Z",
+   "privacidade": "private",
+   "duracao": "PT20S",
+   "views_total": 0,
+   "likes_total": 0,
+   "comentarios_total": 0,
+   "fonte": "data_api"
   },
   "geH_jvRBloY": {
    "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts",
@@ -208,26 +268,6 @@
     "comments": 1,
     "shares": 0
    }
-  },
-  "VfDmS5SagKw": {
-   "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz",
-   "publicado": "2026-12-22T12:14:08Z",
-   "privacidade": "private",
-   "duracao": "PT21S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
-  "3c9BA3sUhhM": {
-   "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol",
-   "publicado": "2026-12-22T11:59:59Z",
-   "privacidade": "private",
-   "duracao": "PT20S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
   },
   "CrNv91XjYyM": {
    "titulo": "Reviravolta: saída de Yuri Alberto é suspensa 😳 #corinthians #shorts",
@@ -294,7 +334,7 @@
    "publicado": "2026-12-14T21:45:17Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1031,
+   "views_total": 1032,
    "likes_total": 16,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -534,15 +574,15 @@
    "publicado": "2026-12-09T23:05:24Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 1094,
+   "views_total": 1095,
    "likes_total": 22,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1093,
+    "views": 1094,
     "estimatedMinutesWatched": 216,
     "averageViewDuration": 17,
-    "averageViewPercentage": 54.09,
+    "averageViewPercentage": 54.02,
     "subscribersGained": 2,
     "likes": 22,
     "comments": 1,
@@ -684,7 +724,7 @@
    "publicado": "2026-12-07T14:30:04Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1044,
+   "views_total": 1045,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -849,10 +889,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1114,
-    "estimatedMinutesWatched": 173,
+    "views": 1115,
+    "estimatedMinutesWatched": 174,
     "averageViewDuration": 18,
-    "averageViewPercentage": 66,
+    "averageViewPercentage": 66.04,
     "subscribersGained": 0,
     "likes": 13,
     "comments": 0,
@@ -984,7 +1024,7 @@
    "publicado": "2026-11-30T23:22:15Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1044,
+   "views_total": 1045,
    "likes_total": 24,
    "comentarios_total": 3,
    "fonte": "data_api",
@@ -1137,17 +1177,7 @@
    "views_total": 893,
    "likes_total": 5,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 893,
-    "estimatedMinutesWatched": 72,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 71,
-    "subscribersGained": 1,
-    "likes": 5,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "R281iO3Ad4Y": {
    "titulo": "Por que se chama GOL OLÍMPICO? 🤯⚽ A história de 1924 #curiosidades #futebol #shorts",
@@ -1167,17 +1197,7 @@
    "views_total": 1020,
    "likes_total": 9,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1020,
-    "estimatedMinutesWatched": 255,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 67.23,
-    "subscribersGained": 0,
-    "likes": 9,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "4EkMwStS2GQ": {
    "titulo": "Gol DIRETO de lateral vale? NÃO! 🚫⚽ #regras #arbitragem #shorts",
@@ -1224,7 +1244,7 @@
    "publicado": "2026-11-23T15:14:17Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1262,
+   "views_total": 1264,
    "likes_total": 20,
    "comentarios_total": 3,
    "fonte": "data_api"
@@ -1244,7 +1264,7 @@
    "publicado": "2026-11-22T17:50:24Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1339,
+   "views_total": 1341,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1486,16 +1506,6 @@
    "duracao": "PT28S",
    "views_total": 1230,
    "likes_total": 14,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
-  "SUwArx4-Oqg": {
-   "titulo": "Palmeiras x Vasco: as 2 polêmicas da semifinal 🟥✋ #palmeiras #vasco #copadobrasil",
-   "publicado": "2026-11-12T10:51:26Z",
-   "privacidade": "public",
-   "duracao": "PT44S",
-   "views_total": 367,
-   "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api"
   },

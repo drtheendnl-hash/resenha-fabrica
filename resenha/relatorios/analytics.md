@@ -1,15 +1,15 @@
-# Analytics Resenha FC — 2026-11-26 a 2026-12-23
+# Analytics Resenha FC — 2026-11-27 a 2026-12-24
 
-Gerado em 2026-12-24T17:45:01+00:00. 124 inscritos, 98 vídeos.
+Gerado em 2026-12-25T17:46:02+00:00. 126 inscritos, 100 vídeos.
 
 ## Resumo do período
 
-- Visualizações: 58894
-- Minutos assistidos: 9814
+- Visualizações: 60054
+- Minutos assistidos: 9878
 - Duração média de visualização (s): 18
-- Percentual médio assistido: 61.67
-- Inscritos ganhos / perdidos: 95 / 15
-- Curtidas / comentários / compartilhamentos: 901 / 42 / 12
+- Percentual médio assistido: 61.55
+- Inscritos ganhos / perdidos: 96 / 16
+- Curtidas / comentários / compartilhamentos: 925 / 44 / 12
 
 ## Vídeos por visualizações
 
@@ -26,7 +26,7 @@ Gerado em 2026-12-24T17:45:01+00:00. 124 inscritos, 98 vídeos.
 | Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts | 1195 | 51.95000000000001 | 15 | 4 |
 | Gabriel Jesus sai do banco e mete 2 pelo Barça 😳 #barcelona #shorts | 1188 | 55.60000000000001 | 13 | 3 |
 | Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileir | 1187 | 45.41 | 25 | 1 |
-| Richarlison pede pra jogar no Vasco 👀 #vasco #shorts | 1172 | 60.089999999999996 | 16 | 1 |
+| Richarlison pede pra jogar no Vasco 👀 #vasco #shorts | 1173 | 60.03000000000001 | 16 | 1 |
 | Palmeiras PENTA da Copa do Brasil: 2 x 1 no Grêmio 🏆 #copadobrasil #sh | 1158 | 67.83 | 18 | 1 |
 | Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shor | 1156 | 69.6 | 20 | 2 |
 | Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts | 1151 | 58.86 | 18 | 0 |
@@ -35,22 +35,22 @@ Gerado em 2026-12-24T17:45:01+00:00. 124 inscritos, 98 vídeos.
 | Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shor | 1134 | 70.07 | 18 | 1 |
 | Flamengo campeão está SEM técnico 😳 #flamengo #shorts | 1133 | 69.89 | 20 | 2 |
 | Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo #shorts | 1119 | 60.95 | 15 | 1 |
+| Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts | 1115 | 66.04 | 18 | 0 |
 | Palmeiras pega os "BRASILEIROS" da África amanhã 😳 #palmeiras #shorts | 1115 | 52.35999999999999 | 16 | 0 |
-| Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts | 1114 | 66 | 18 | 0 |
 | A final da Copa do Brasil, versão resenha 😂 Palmeiras 2x1 Grêmio #palm | 1111 | 56.89999999999999 | 15 | 8 |
-| Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts | 1093 | 54.09 | 17 | 2 |
+| Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts | 1094 | 54.02 | 17 | 2 |
 | Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras | 1091 | 64.56 | 16 | 0 |
 
 ## Origem do tráfego
 
-- SHORTS: 55917 views
-- YT_SEARCH: 2665 views
-- SUBSCRIBER: 106 views
-- YT_CHANNEL: 106 views
-- YT_OTHER_PAGE: 56 views
+- SHORTS: 57035 views
+- YT_SEARCH: 2740 views
+- SUBSCRIBER: 112 views
+- YT_CHANNEL: 66 views
+- YT_OTHER_PAGE: 58 views
 - NO_LINK_OTHER: 17 views
 - EXT_URL: 12 views
 - PLAYLIST: 7 views
-- NOTIFICATION: 5 views
+- NOTIFICATION: 4 views
 - RELATED_VIDEO: 2 views
 - SOUND_PAGE: 1 views
