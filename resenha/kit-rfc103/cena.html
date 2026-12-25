@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc103 — prévia Boxing Day (rodada em gráfico, edição raiz). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,1,2,3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Amanhã tem Boxing Day na Premier League, com sete jogos num dia só. Qual você não perde?", "sete"], ["O dia abre às nove e meia, com Aston Villa e Leeds. Ao meio-dia entram Ipswich e Brentford, e Everton e Sunderland.", "meio-dia"], ["Também ao meio-dia: Tottenham e Bournemouth, e Fulham e Brighton.", "meio-dia"], ["Às duas e meia, o Hull recebe o Liverpool. E às cinco, Newcastle e Manchester City fecham a rodada. Horário de Brasília.", "cinco"]];
+usarEdicao('raiz');
+const BUG='BOXING DAY · 26/12';
+function c0(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV(BUG);manchete('BOXING DAY',400,p(u,0,.12),K.am,150);manchete('7 JOGOS · AMANHÃ',580,p(u,.08,.22),K.giz,92);
+  escudo('liv',W/2-280,900,170,p(u,.3,.45));escudo('mci',W/2,900,170,p(u,.38,.53));escudo('new',W/2+280,900,170,p(u,.46,.61));}
+function c1(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV(BUG);manchete('9H30 E MEIO-DIA',330,p(u,0,.1),K.am,104);
+  rodadaCards([['avl','ASTON VILLA','lee','LEEDS'],['ips','IPSWICH','bre','BRENTFORD'],['eve','EVERTON','sun','SUNDERLAND']],560,u,170);}
+function c2(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV(BUG);manchete('MEIO-DIA',330,p(u,0,.1),K.am,120);
+  rodadaCards([['tot','TOTTENHAM','bou','BOURNEMOUTH'],['ful','FULHAM','bri','BRIGHTON']],600,u,190);}
+function c3(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV(BUG);manchete('14H30 E 17H',330,p(u,0,.1),K.am,120);
+  rodadaCards([['hul','HULL CITY','liv','LIVERPOOL'],['new','NEWCASTLE','mci','MAN. CITY']],600,u,190);}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){fundo(t,'rgba(47,107,255,.35)');escudo('liv',W/2-280,900,170,p(u,0,.1));escudo('mci',W/2,900,170,p(u,.05,.15));escudo('new',W/2+280,900,170,p(u,.1,.2));fechoLeve(t,u,'QUAL JOGO VOCÊ NÃO PERDE?');rodape();};
+iniciarPecas(["liv","new","mci","avl","lee","ips","bre","eve","sun","tot","bou","ful","bri","hul"]);
+</script></body></html>
