@@ -18,7 +18,6 @@ jobs:
       - run: pip install google-api-python-client google-auth
       - run: python resenha/publicar.py
         env:
-          GH_TOKEN: ${{ github.token }}
           RFC_YT_CLIENT_ID: ${{ secrets.RFC_YT_CLIENT_ID }}
           RFC_YT_CLIENT_SECRET: ${{ secrets.RFC_YT_CLIENT_SECRET }}
           RFC_YT_REFRESH_TOKEN: ${{ secrets.RFC_YT_REFRESH_TOKEN }}
