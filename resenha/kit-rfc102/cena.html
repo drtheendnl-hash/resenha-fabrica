@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc102 — giro do mercado 25/12 (edição jornal). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Palmeiras, Grêmio e Inter mexeram no mercado. Qual desses negócios chama mais atenção?", "atenção"], ["O Palmeiras acertou com o Bragantino a vinda do atacante Lucas Barbosa, e Erick Belé vai no negócio. Faltam exames e assinatura.", "acertou"], ["O Grêmio acertou o empréstimo de Jajá, do Remo, por uma temporada, segundo Venê Casagrande. Falta o exame e a assinatura.", "empréstimo"], ["E o Inter está perto de fechar com Dadá Belmonte, do CRB, por empréstimo de um ano, com opção de compra.", "perto"]];
+usarEdicao('jornal');
+const BUG='MERCADO · 25/12';
+function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}veuLeve();bugTV(BUG);manchete('MERCADO DA BOLA',380,p(u,0,.12),K.am,124);manchete('3 NEGÓCIOS',540,p(u,.08,.22),K.giz,100);
+  escudo('pal',W/2-280,860,170,p(u,.3,.45));escudo('gre',W/2,860,170,p(u,.38,.53));escudo('int',W/2+280,860,170,p(u,.46,.61));}
+function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('bb1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('bb2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('PALMEIRAS ACERTOU',370,p(u,0,.12),K.am,100);transferencia('rbb','pal','Lucas Barbosa',760,p(u,.08,.5),t,'ACERTO');}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('ja1',uu,{z0:1,z1:1.06})],[.35,uu=>fotoInteira('ja2',uu,{z0:1.02,z1:1.1})],[.7,uu=>fotoInteira('ja3',uu,{z0:1,z1:1.07})]]);veuLeve();bugTV(BUG);manchete('GRÊMIO ACERTOU',370,p(u,0,.12),K.am,104);transferencia('rem','gre','Jajá',760,p(u,.08,.5),t,'EMPRÉSTIMO');}
+function c3(t,l,u){planos(u,[[0,uu=>{}],[.4,uu=>fotoInteira('da1',uu,{z0:1,z1:1.08})]]);veuLeve();bugTV(BUG);manchete('INTER PERTO',370,p(u,0,.12),K.am,110);transferencia('crb','int','Dadá Belmonte',760,p(u,.08,.5),t,'PERTO');}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){fundo(t,'rgba(255,65,51,.3)');escudo('pal',W/2-280,900,170,p(u,0,.1));escudo('gre',W/2,900,170,p(u,.05,.15));escudo('int',W/2+280,900,170,p(u,.1,.2));fechoLeve(t,u,'QUAL NEGÓCIO TE SURPREENDEU?');rodape();};
+iniciarPecas(["bb1","bb2","ja1","ja2","ja3","da1","pal","gre","int","rbb","rem","crb"]);
+</script></body></html>
