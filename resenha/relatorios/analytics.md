@@ -1,15 +1,15 @@
-# Analytics Resenha FC — 2026-11-27 a 2026-12-24
+# Analytics Resenha FC — 2026-11-28 a 2026-12-25
 
-Gerado em 2026-12-25T17:46:02+00:00. 126 inscritos, 100 vídeos.
+Gerado em 2026-12-26T16:51:44+00:00. 128 inscritos, 104 vídeos.
 
 ## Resumo do período
 
-- Visualizações: 60054
-- Minutos assistidos: 9878
+- Visualizações: 59296
+- Minutos assistidos: 9834
 - Duração média de visualização (s): 18
-- Percentual médio assistido: 61.55
-- Inscritos ganhos / perdidos: 96 / 16
-- Curtidas / comentários / compartilhamentos: 925 / 44 / 12
+- Percentual médio assistido: 61.84
+- Inscritos ganhos / perdidos: 95 / 16
+- Curtidas / comentários / compartilhamentos: 913 / 43 / 12
 
 ## Vídeos por visualizações
 
@@ -23,7 +23,7 @@ Gerado em 2026-12-25T17:46:02+00:00. 126 inscritos, 100 vídeos.
 | Real meteu 4 no Arsenal com Vini no BANCO 😳 #realmadrid #shorts | 1308 | 68.66 | 20 | 3 |
 | Quem tirou o Palmeiras não segurou o PSG 🏆 #psg #shorts | 1260 | 65.44 | 15 | 3 |
 | Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts | 1231 | 65.88 | 16 | 3 |
-| Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts | 1195 | 51.95000000000001 | 15 | 4 |
+| Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts | 1197 | 51.95000000000001 | 15 | 4 |
 | Gabriel Jesus sai do banco e mete 2 pelo Barça 😳 #barcelona #shorts | 1188 | 55.60000000000001 | 13 | 3 |
 | Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileir | 1187 | 45.41 | 25 | 1 |
 | Richarlison pede pra jogar no Vasco 👀 #vasco #shorts | 1173 | 60.03000000000001 | 16 | 1 |
@@ -43,10 +43,10 @@ Gerado em 2026-12-25T17:46:02+00:00. 126 inscritos, 100 vídeos.
 
 ## Origem do tráfego
 
-- SHORTS: 57035 views
-- YT_SEARCH: 2740 views
-- SUBSCRIBER: 112 views
-- YT_CHANNEL: 66 views
+- SHORTS: 56229 views
+- YT_SEARCH: 2777 views
+- SUBSCRIBER: 113 views
+- YT_CHANNEL: 68 views
 - YT_OTHER_PAGE: 58 views
 - NO_LINK_OTHER: 17 views
 - EXT_URL: 12 views

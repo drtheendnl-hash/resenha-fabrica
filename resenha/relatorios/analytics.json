@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-25T17:46:02+00:00",
+ "gerado_em": "2026-12-26T16:51:44+00:00",
  "periodo": {
-  "startDate": "2026-11-27",
-  "endDate": "2026-12-24"
+  "startDate": "2026-11-28",
+  "endDate": "2026-12-25"
  },
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "126",
-  "views_total": "98143",
-  "videos": "100"
+  "inscritos": "128",
+  "views_total": "100132",
+  "videos": "104"
  },
  "por_dia": [
-  {
-   "day": "2026-11-27",
-   "views": 1700,
-   "estimatedMinutesWatched": 216,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 64.56,
-   "likes": 17,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0
-  },
   {
    "day": "2026-11-28",
    "views": 2758,
@@ -322,18 +310,30 @@
    "shares": 0,
    "subscribersGained": 2,
    "subscribersLost": 1
+  },
+  {
+   "day": "2026-12-23",
+   "views": 942,
+   "estimatedMinutesWatched": 172,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 90.49,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 60054,
-   "estimatedMinutesWatched": 9878,
+   "views": 59296,
+   "estimatedMinutesWatched": 9834,
    "averageViewDuration": 18,
-   "averageViewPercentage": 61.55,
-   "likes": 925,
-   "comments": 44,
+   "averageViewPercentage": 61.84,
+   "likes": 913,
+   "comments": 43,
    "shares": 12,
-   "subscribersGained": 96,
+   "subscribersGained": 95,
    "subscribersLost": 16
   }
  ],
@@ -444,7 +444,7 @@
   },
   {
    "video": "YIVNESd4oPg",
-   "views": 1195,
+   "views": 1197,
    "estimatedMinutesWatched": 131,
    "averageViewDuration": 15,
    "averageViewPercentage": 51.95000000000001,
@@ -664,6 +664,19 @@
    "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras"
   },
   {
+   "video": "Wy5K7TewNQA",
+   "views": 1081,
+   "estimatedMinutesWatched": 146,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 57.29,
+   "likes": 15,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson"
+  },
+  {
    "video": "kJlsMQRlhtw",
    "views": 1080,
    "estimatedMinutesWatched": 181,
@@ -714,19 +727,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "Reviravolta: saída de Yuri Alberto é suspensa 😳 #corinthians #shorts"
-  },
-  {
-   "video": "Wy5K7TewNQA",
-   "views": 1063,
-   "estimatedMinutesWatched": 144,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 57.02,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson"
   },
   {
    "video": "yIJ4OLGNyns",
@@ -911,6 +911,19 @@
    "titulo": "Palmeiras vence o Toluca e está a um jogo da final 😮 #palmeiras #shorts"
   },
   {
+   "video": "NDaRZ9JkHks",
+   "views": 1009,
+   "estimatedMinutesWatched": 145,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 69.09,
+   "likes": 20,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos"
+  },
+  {
    "video": "24XvMcStWps",
    "views": 1000,
    "estimatedMinutesWatched": 98,
@@ -922,32 +935,6 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts"
-  },
-  {
-   "video": "FTxyXyrt3Jo",
-   "views": 993,
-   "estimatedMinutesWatched": 175,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 52.7,
-   "likes": 20,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "FINAL DA LIBERTADORES: Palmeiras x o VELHO FANTASMA de 1968 🏆 #shorts"
-  },
-  {
-   "video": "NDaRZ9JkHks",
-   "views": 980,
-   "estimatedMinutesWatched": 141,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 69.45,
-   "likes": 19,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos"
   },
   {
    "video": "6-zVhKKv668",
@@ -987,27 +974,40 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts"
+  },
+  {
+   "video": "pWeWLNJfrJA",
+   "views": 891,
+   "estimatedMinutesWatched": 165,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 91.53,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Mercado da bola: Grêmio, São Paulo e Palmeiras se mexem 🔁 #mercadodabola"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 57035,
-   "estimatedMinutesWatched": 9384
+   "views": 56229,
+   "estimatedMinutesWatched": 9336
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2740,
-   "estimatedMinutesWatched": 430
+   "views": 2777,
+   "estimatedMinutesWatched": 433
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 112,
+   "views": 113,
    "estimatedMinutesWatched": 26
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 66,
+   "views": 68,
    "estimatedMinutesWatched": 11
   },
   {

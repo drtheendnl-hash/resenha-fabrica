@@ -1,21 +1,61 @@
 {
- "gerado_em": "2026-12-25T17:46:02+00:00",
+ "gerado_em": "2026-12-26T16:51:44+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "126",
-  "views_total": "98143",
-  "videos": "100"
+  "inscritos": "128",
+  "views_total": "100132",
+  "videos": "104"
  },
  "avisos": [],
  "videos": {
+  "i4YlvRVj4TY": {
+   "titulo": "Mercado da bola 26/12: Gabigol, Vasco e Botafogo 🔁 #mercadodabola",
+   "publicado": "2026-12-26T13:30:30Z",
+   "privacidade": "public",
+   "duracao": "PT41S",
+   "views_total": 406,
+   "likes_total": 6,
+   "comentarios_total": 1,
+   "fonte": "data_api"
+  },
+  "3c9BA3sUhhM": {
+   "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol",
+   "publicado": "2026-12-26T09:05:08Z",
+   "privacidade": "public",
+   "duracao": "PT20S",
+   "views_total": 618,
+   "likes_total": 9,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "0MuTGRPoTYE": {
+   "titulo": "Boxing Day amanhã: os 7 jogos e horários da Premier League ⚽ #premierleague",
+   "publicado": "2026-12-25T21:30:10Z",
+   "privacidade": "public",
+   "duracao": "PT30S",
+   "views_total": 237,
+   "likes_total": 4,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "sFJHokWgfM0": {
+   "titulo": "Retrospectiva 2026: o ano mais maluco do futebol brasileiro",
+   "publicado": "2026-12-25T21:28:34Z",
+   "privacidade": "public",
+   "duracao": "PT10M10S",
+   "views_total": 25,
+   "likes_total": 1,
+   "comentarios_total": 2,
+   "fonte": "data_api"
+  },
   "ZhGuUnyVVTc": {
    "titulo": "Mercado da bola 25/12: Palmeiras, Grêmio e Inter 🔁 #mercadodabola",
    "publicado": "2026-12-25T13:30:33Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 506,
-   "likes_total": 7,
+   "views_total": 852,
+   "likes_total": 9,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,7 +64,7 @@
    "publicado": "2026-12-25T09:05:07Z",
    "privacidade": "public",
    "duracao": "PT21S",
-   "views_total": 1008,
+   "views_total": 1034,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -34,8 +74,8 @@
    "publicado": "2026-12-24T13:30:37Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 768,
-   "likes_total": 8,
+   "views_total": 771,
+   "likes_total": 7,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -44,8 +84,8 @@
    "publicado": "2026-12-24T09:05:36Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 955,
-   "likes_total": 16,
+   "views_total": 1031,
+   "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -54,27 +94,37 @@
    "publicado": "2026-12-23T09:05:25Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1029,
+   "views_total": 1034,
    "likes_total": 5,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 891,
+    "estimatedMinutesWatched": 165,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 91.53,
+    "subscribersGained": 1,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "NDaRZ9JkHks": {
    "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos",
    "publicado": "2026-12-22T13:30:13Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1033,
-   "likes_total": 22,
+   "views_total": 1048,
+   "likes_total": 23,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 980,
-    "estimatedMinutesWatched": 141,
+    "views": 1009,
+    "estimatedMinutesWatched": 145,
     "averageViewDuration": 16,
-    "averageViewPercentage": 69.45,
+    "averageViewPercentage": 69.09,
     "subscribersGained": 2,
-    "likes": 19,
+    "likes": 20,
     "comments": 1,
     "shares": 0
    }
@@ -84,15 +134,15 @@
    "publicado": "2026-12-22T10:21:56Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1087,
+   "views_total": 1096,
    "likes_total": 15,
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1063,
-    "estimatedMinutesWatched": 144,
+    "views": 1081,
+    "estimatedMinutesWatched": 146,
     "averageViewDuration": 14,
-    "averageViewPercentage": 57.02,
+    "averageViewPercentage": 57.29,
     "subscribersGained": 0,
     "likes": 15,
     "comments": 1,
@@ -136,6 +186,16 @@
    "duracao": "PT29S",
    "views_total": 15,
    "likes_total": 1,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "aOP3oGm6aTE": {
+   "titulo": "Maior artilheiro do Corinthians no século: você sabe quem é? 🤔 #corinthians",
+   "publicado": "2026-12-26T08:31:40Z",
+   "privacidade": "private",
+   "duracao": "PT22S",
+   "views_total": 0,
+   "likes_total": 0,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -208,26 +268,6 @@
     "comments": 0,
     "shares": 0
    }
-  },
-  "0MuTGRPoTYE": {
-   "titulo": "Boxing Day amanhã: os 7 jogos e horários da Premier League ⚽ #premierleague",
-   "publicado": "2026-12-25T08:31:17Z",
-   "privacidade": "private",
-   "duracao": "PT30S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
-  "3c9BA3sUhhM": {
-   "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol",
-   "publicado": "2026-12-22T11:59:59Z",
-   "privacidade": "private",
-   "duracao": "PT20S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
   },
   "geH_jvRBloY": {
    "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts",
@@ -394,7 +434,7 @@
    "publicado": "2026-12-13T13:07:52Z",
    "privacidade": "public",
    "duracao": "PT28S",
-   "views_total": 1140,
+   "views_total": 1141,
    "likes_total": 11,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -829,7 +869,7 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1195,
+    "views": 1197,
     "estimatedMinutesWatched": 131,
     "averageViewDuration": 15,
     "averageViewPercentage": 51.95000000000001,
@@ -1157,17 +1197,7 @@
    "views_total": 993,
    "likes_total": 20,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 993,
-    "estimatedMinutesWatched": 175,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 52.7,
-    "subscribersGained": 1,
-    "likes": 20,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "1_kE97mbdXE": {
    "titulo": "Tipos de GOLEIRO na pelada 🧤😂 Qual é o seu? #pelada #futebol #shorts",
@@ -1224,7 +1254,7 @@
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 669,
+   "views_total": 670,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1414,7 +1444,7 @@
    "publicado": "2026-11-16T17:50:39Z",
    "privacidade": "public",
    "duracao": "PT38S",
-   "views_total": 1090,
+   "views_total": 1091,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1464,8 +1494,8 @@
    "publicado": "2026-11-14T14:08:53Z",
    "privacidade": "public",
    "duracao": "PT52S",
-   "views_total": 1653,
-   "likes_total": 22,
+   "views_total": 1654,
+   "likes_total": 23,
    "comentarios_total": 3,
    "fonte": "data_api"
   },
@@ -1476,16 +1506,6 @@
    "duracao": "PT47S",
    "views_total": 1070,
    "likes_total": 15,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
-  "hBM6kf-ECBw": {
-   "titulo": "Carlos Miguel pegou 2 e o Palmeiras tá na FINAL 🧤🏆 #palmeiras #copadobrasil",
-   "publicado": "2026-11-13T22:30:31Z",
-   "privacidade": "public",
-   "duracao": "PT36S",
-   "views_total": 943,
-   "likes_total": 7,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -1514,7 +1534,7 @@
    "publicado": "2026-11-11T17:50:13Z",
    "privacidade": "public",
    "duracao": "PT36S",
-   "views_total": 1231,
+   "views_total": 1233,
    "likes_total": 26,
    "comentarios_total": 2,
    "fonte": "data_api"
@@ -1526,6 +1546,16 @@
    "duracao": "PT38S",
    "views_total": 908,
    "likes_total": 9,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
+  "CI-Efl3r5FI": {
+   "titulo": "O pênalti NÃO é a 11 metros 🤯⚽ #curiosidades #futebol",
+   "publicado": "2026-11-09T17:45:42Z",
+   "privacidade": "public",
+   "duracao": "PT29S",
+   "views_total": 1273,
+   "likes_total": 26,
    "comentarios_total": 0,
    "fonte": "data_api"
   }
