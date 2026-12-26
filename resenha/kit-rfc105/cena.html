@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc105 — quiz artilheiro do Corinthians no século (edição tv). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[2,3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Quem é o maior artilheiro do Corinthians neste século? Você tem cinco segundos.", "artilheiro"], ["Tempo! Foi o Yuri Alberto, que está de saída.", "Yuri"], ["Ele fez oitenta e sete gols e passou o Romero, com sessenta e sete, e o Jô, com sessenta e cinco.", "oitenta"], ["O Yuri fica no Corinthians só até o dia quatro de janeiro.", "quatro"]];
+usarEdicao('tv');
+const ROT=['YURI ALBERTO','ROMERO','JÔ','GUERRERO'];
+function c0(t,l,u){grade4(['yu','ro','jo','gu'],ROT,u);cronometro(5,RR[0]+.6,t,p(u,0,.08));
+  manchete('QUEM É O MAIOR ARTILHEIRO?',150,p(u,0,.1),K.giz,64);}
+function c1(t,l,u){grade4(['yu','ro','jo','gu'],ROT,u,[0],p(u,.15,.35));manchete('YURI ALBERTO!',H/2,p(u,.2,.35),K.am,130);}
+function c2(t,l,u){planos(u,[[0,uu=>{}],[.3,uu=>fotoInteira('yu2',uu,{z0:1,z1:1.06})],[.65,uu=>fotoInteira('ro',uu,{z0:1.02,z1:1.08})]]);veuLeve();bugTV('CORINTHIANS · SÉCULO XXI');
+  manchete('87 GOLS',380,p(u,0,.12),K.am,170);manchete(u<.65?'YURI ALBERTO':'ROMERO 67 · JÔ 65',1500,1,K.giz,76);}
+function c3(t,l,u){planos(u,[[0,uu=>{}],[.4,uu=>fotoInteira('yu',uu,{z0:1,z1:1.08})]]);veuLeve();bugTV('CORINTHIANS · SÉCULO XXI');manchete('ATÉ 4 DE JANEIRO',380,p(u,0,.12),K.am,112);}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){grade4(['yu','ro','jo','gu'],null,u,[0],1);X.fillStyle='rgba(0,0,0,.45)';X.fillRect(0,0,W,H);fechoLeve(t,u,'VOCÊ ACERTOU?');rodape();};
+iniciarPecas(["yu","yu2","ro","jo","gu"]);
+</script></body></html>
