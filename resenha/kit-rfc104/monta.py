@@ -30,9 +30,7 @@ CFG = {
   "mo1": {"materia": ["https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/vasco-finaliza-tramites-e-assina-com-mosquera-por-quatro-temporadas/"], "exigir": ["mosquera"]},
   "mo2": {"materia": ["https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html"], "exigir": ["mosquera"]},
   "cv1": {"materia": ["https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-destaque-do-gremio-carlos-vinicius-assina-pre-contrato-com-o-vasco/tKmda4eo/"], "exigir": ["vinícius", "vinicius"]},
-  "cv2": {"materia": ["https://www.lance.com.br/vasco/vasco-tem-pre-contrato-com-carlos-vinicius-para-2027.html"], "exigir": ["vinícius", "vinicius"]},
-  "pe1": {"materia": ["https://www.tupi.fm/esportes/mateo-peralta-no-botafogo-reforco-2027/"], "exigir": ["peralta"]},
-  "pe2": {"materia": ["https://boca.com.br/esportes/botafogo-negocia-mateo-peralta"], "exigir": ["peralta"]}
+  "cv2": {"materia": ["https://www.lance.com.br/vasco/vasco-tem-pre-contrato-com-carlos-vinicius-para-2027.html"], "exigir": ["vinícius", "vinicius"]}
  },
  "clipes": {
   "0": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},
@@ -41,7 +39,7 @@ CFG = {
  "cta": {"tipo": "seguir", "fala": "Qual desses negócios te surpreendeu? Comenta aí e segue o Resenha."},
  "publicar": {
   "titulo": "Mercado da bola 26/12: Gabigol, Vasco e Botafogo 🔁 #mercadodabola",
-  "descricao": "Giro do mercado da bola (26/12/2026): Santos e Cruzeiro seguem sem acordo por Gabigol (o Cruzeiro pede compensação; sem acerto, ele se reapresenta em 2 de janeiro); o Vasco acertou a vinda de Henry Mosquera, do Bragantino, por quatro temporadas; Carlos Vinícius, do Grêmio, assinou pré-contrato de dois anos com o Vasco (segundo o ge); e o Botafogo está perto de assinar com o uruguaio Mateo Peralta, do Danubio. Nenhum desses negócios tinha anúncio oficial até a gravação.\n\nQual negócio te surpreendeu? Comenta 👇\n\nFontes: CNN Brasil (cita Itatiaia), Band (Jogo Aberto), ABC do ABC, Tribuna de Jundiaí, Lance!, Netvasco, Flashscore (ge), Brasileirão.com.br, Tupi (cita Carve Deportiva), Revista Oeste (21 a 25/12/2026).\nFotos: CNN Brasil, ABC do ABC, Lance!, Flashscore, Tupi e Boca (imagens ilustrativas, créditos dos fotógrafos nas matérias).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos; clipes ilustrativos de banco.\n\n#mercadodabola #gabigol #vasco #botafogo #shorts",
+  "descricao": "Giro do mercado da bola (26/12/2026): Santos e Cruzeiro seguem sem acordo por Gabigol (o Cruzeiro pede compensação; sem acerto, ele se reapresenta em 2 de janeiro); o Vasco acertou a vinda de Henry Mosquera, do Bragantino, por quatro temporadas; Carlos Vinícius, do Grêmio, assinou pré-contrato de dois anos com o Vasco (segundo o ge); e o Botafogo está perto de assinar com o uruguaio Mateo Peralta, do Danubio. Nenhum desses negócios tinha anúncio oficial até a gravação.\n\nQual negócio te surpreendeu? Comenta 👇\n\nFontes: CNN Brasil (cita Itatiaia), Band (Jogo Aberto), ABC do ABC, Tribuna de Jundiaí, Lance!, Netvasco, Flashscore (ge), Brasileirão.com.br, Tupi (cita Carve Deportiva), Revista Oeste (21 a 25/12/2026).\nFotos: CNN Brasil, ABC do ABC, Lance!, e Flashscore (imagens ilustrativas, créditos dos fotógrafos nas matérias).\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos; clipes ilustrativos de banco.\n\n#mercadodabola #gabigol #vasco #botafogo #shorts",
   "tags": ["mercado da bola", "gabigol", "vasco", "botafogo", "resenha fc"],
   "comentario": "Qual negócio te surpreendeu? 👇"
  },
