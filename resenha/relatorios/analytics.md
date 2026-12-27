@@ -1,15 +1,15 @@
-# Analytics Resenha FC — 2026-11-28 a 2026-12-25
+# Analytics Resenha FC — 2026-11-29 a 2026-12-26
 
-Gerado em 2026-12-26T16:51:44+00:00. 128 inscritos, 104 vídeos.
+Gerado em 2026-12-27T17:23:04+00:00. 132 inscritos, 106 vídeos.
 
 ## Resumo do período
 
-- Visualizações: 59296
-- Minutos assistidos: 9834
+- Visualizações: 58411
+- Minutos assistidos: 9756
 - Duração média de visualização (s): 18
-- Percentual médio assistido: 61.84
-- Inscritos ganhos / perdidos: 95 / 16
-- Curtidas / comentários / compartilhamentos: 913 / 43 / 12
+- Percentual médio assistido: 62.92
+- Inscritos ganhos / perdidos: 91 / 15
+- Curtidas / comentários / compartilhamentos: 894 / 40 / 12
 
 ## Vídeos por visualizações
 
@@ -31,23 +31,23 @@ Gerado em 2026-12-26T16:51:44+00:00. 128 inscritos, 104 vídeos.
 | Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shor | 1156 | 69.6 | 20 | 2 |
 | Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts | 1151 | 58.86 | 18 | 0 |
 | Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts | 1140 | 67.36 | 18 | 1 |
-| PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #short | 1137 | 58.81000000000001 | 21 | 3 |
 | Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shor | 1134 | 70.07 | 18 | 1 |
 | Flamengo campeão está SEM técnico 😳 #flamengo #shorts | 1133 | 69.89 | 20 | 2 |
 | Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo #shorts | 1119 | 60.95 | 15 | 1 |
 | Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts | 1115 | 66.04 | 18 | 0 |
 | Palmeiras pega os "BRASILEIROS" da África amanhã 😳 #palmeiras #shorts | 1115 | 52.35999999999999 | 16 | 0 |
 | A final da Copa do Brasil, versão resenha 😂 Palmeiras 2x1 Grêmio #palm | 1111 | 56.89999999999999 | 15 | 8 |
-| Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts | 1094 | 54.02 | 17 | 2 |
+| Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts | 1095 | 54.02 | 17 | 2 |
 | Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras | 1091 | 64.56 | 16 | 0 |
+| Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson | 1085 | 57.08 | 14 | 0 |
 
 ## Origem do tráfego
 
-- SHORTS: 56229 views
-- YT_SEARCH: 2777 views
-- SUBSCRIBER: 113 views
-- YT_CHANNEL: 68 views
-- YT_OTHER_PAGE: 58 views
+- SHORTS: 55343 views
+- YT_SEARCH: 2784 views
+- SUBSCRIBER: 116 views
+- YT_CHANNEL: 65 views
+- YT_OTHER_PAGE: 55 views
 - NO_LINK_OTHER: 17 views
 - EXT_URL: 12 views
 - PLAYLIST: 7 views
