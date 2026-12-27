@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc107 — série "nome de verdade" Parte 2 (edição neon). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0, 25.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8], [20.25, 24.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Você sabe o nome de verdade destes craques? Parte dois.", "verdade"], ["Neymar se chama Neymar da Silva Santos Júnior.", "Silva"], ["Gabigol é Gabriel Barbosa Almeida.", "Gabriel"], ["Vini Júnior é Vinícius José Paixão de Oliveira Júnior.", "Vinícius"], ["E o Raphinha? Raphael Dias Belloli.", "Raphael"]];
+usarEdicao('neon');
+function nome(k,a,b,tit,nm){return function(t,l,u){planos(u,[[0,uu=>fotoInteira(a,uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira(b,uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV('PARTE 2');manchete(tit,380,p(u,0,.1),K.am,150);manchete(nm,1500,p(u,.25,.4),K.giz,60);};}
+function c0(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.35)');veuLeve();bugTV('PARTE 2');manchete('NOME DE VERDADE',420,p(u,0,.12),K.am,118);manchete('DOS CRAQUES',580,p(u,.08,.22),K.giz,100);}
+const c1=nome(1,'ne1','ne2','NEYMAR','NEYMAR DA SILVA SANTOS JÚNIOR');
+const c2=nome(2,'ga1','ga2','GABIGOL','GABRIEL BARBOSA ALMEIDA');
+function c3(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.35)');planos(u,[[0,uu=>{}],[.3,uu=>fotoInteira('vi1',uu,{z0:1,z1:1.06})],[.65,uu=>fotoInteira('vi2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV('PARTE 2');manchete('VINI JR.',380,p(u,0,.1),K.am,150);manchete('VINÍCIUS JOSÉ PAIXÃO DE OLIVEIRA JÚNIOR',1500,p(u,.25,.4),K.giz,48);}
+const c4=nome(4,'ra1','ra2','RAPHINHA','RAPHAEL DIAS BELLOLI');
+const CENAS=[c0,c1,c2,c3,c4];
+cenaCTA=function(t,l,u){grade4(['ne1','ga1','vi1','ra1'],['NEYMAR','GABIGOL','VINI JR.','RAPHINHA'],u);X.fillStyle='rgba(0,0,0,.4)';X.fillRect(0,0,W,H);fechoLeve(t,u,'QUAL TE SURPREENDEU?','PARTE 3 VEM AÍ 👀');rodape();};
+iniciarPecas(["ne1","ne2","ga1","ga2","vi1","vi2","ra1","ra2"]);
+</script></body></html>
