@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc106 — giro do mercado 27/12 (edição jornal). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Quem mexe no mercado da bola hoje? São Paulo, Inter e Vasco estão no centro das notícias deste domingo.", "mercado"], ["O São Paulo encaminhou a contratação do zagueiro Kanu, do Bahia, por duas temporadas. Ainda não foi assinado.", "encaminhou"], ["O Inter encaminhou o empréstimo do zagueiro Lyncon, do Vasco, até o fim de dois mil e vinte e sete, segundo o Lance e a Itatiaia.", "empréstimo"], ["E o Vasco negocia a venda do meia Nuno Moreira ao Santos Laguna, do México. Ainda sem anúncio oficial.", "negocia"]];
+usarEdicao('jornal');
+const BUG='MERCADO · 27/12';
+function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}veuLeve();bugTV(BUG);manchete('MERCADO DA BOLA',380,p(u,0,.12),K.am,124);manchete('3 NEGÓCIOS',540,p(u,.08,.22),K.giz,100);
+  escudo('sao',W/2-280,860,170,p(u,.3,.45));escudo('int',W/2,860,170,p(u,.38,.53));escudo('vas',W/2+280,860,170,p(u,.46,.61));}
+function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('ka1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('ka2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('KANU NO SÃO PAULO?',370,p(u,0,.12),K.am,100);transferencia('bah','sao','Kanu',760,p(u,.08,.5),t,'ENCAMINHADO');}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('ly1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('ly2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('INTER ENCAMINHA',370,p(u,0,.12),K.am,104);transferencia('vas','int','Lyncon',760,p(u,.08,.5),t,'EMPRÉSTIMO');}
+function c3(t,l,u){if(!temVideo()){planos(u,[[0,uu=>fotoInteira('nu1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('nu2',uu,{z0:1.02,z1:1.1})]]);}veuLeve();bugTV(BUG);manchete('VASCO NEGOCIA',370,p(u,0,.12),K.am,106);transferencia('vas','sla','Nuno Moreira',760,p(u,.08,.5),t,'NEGOCIA');}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){fundo(t,'rgba(255,65,51,.3)');escudo('sao',W/2-280,900,170,p(u,0,.1));escudo('int',W/2,900,170,p(u,.05,.15));escudo('vas',W/2+280,900,170,p(u,.1,.2));fechoLeve(t,u,'QUAL NEGÓCIO É O MELHOR?');rodape();};
+iniciarPecas(["ka1","ka2","ly1","ly2","nu1","nu2","sao","vas","int","bah","sla"]);
+</script></body></html>
