@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-27T17:23:04+00:00",
+ "gerado_em": "2026-12-28T21:30:06+00:00",
  "periodo": {
-  "startDate": "2026-11-29",
-  "endDate": "2026-12-26"
+  "startDate": "2026-11-30",
+  "endDate": "2026-12-27"
  },
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "132",
-  "views_total": "102385",
-  "videos": "106"
+  "views_total": "104419",
+  "videos": "107"
  },
  "por_dia": [
-  {
-   "day": "2026-11-29",
-   "views": 2164,
-   "estimatedMinutesWatched": 370,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 51.2,
-   "likes": 40,
-   "comments": 4,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0
-  },
   {
    "day": "2026-11-30",
    "views": 3016,
@@ -301,7 +289,7 @@
   },
   {
    "day": "2026-12-23",
-   "views": 942,
+   "views": 937,
    "estimatedMinutesWatched": 172,
    "averageViewDuration": 21,
    "averageViewPercentage": 90.49,
@@ -313,8 +301,8 @@
   },
   {
    "day": "2026-12-24",
-   "views": 1881,
-   "estimatedMinutesWatched": 395,
+   "views": 1872,
+   "estimatedMinutesWatched": 394,
    "averageViewDuration": 23,
    "averageViewPercentage": 88.61,
    "likes": 25,
@@ -322,18 +310,42 @@
    "shares": 0,
    "subscribersGained": 3,
    "subscribersLost": 2
+  },
+  {
+   "day": "2026-12-25",
+   "views": 2129,
+   "estimatedMinutesWatched": 387,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 60.62,
+   "likes": 29,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0
+  },
+  {
+   "day": "2026-12-26",
+   "views": 2978,
+   "estimatedMinutesWatched": 541,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 65.24,
+   "likes": 28,
+   "comments": 2,
+   "shares": 0,
+   "subscribersGained": 6,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 58411,
-   "estimatedMinutesWatched": 9756,
+   "views": 61340,
+   "estimatedMinutesWatched": 10314,
    "averageViewDuration": 18,
-   "averageViewPercentage": 62.92,
-   "likes": 894,
-   "comments": 40,
+   "averageViewPercentage": 63.49,
+   "likes": 911,
+   "comments": 39,
    "shares": 12,
-   "subscribersGained": 91,
+   "subscribersGained": 99,
    "subscribersLost": 15
   }
  ],
@@ -444,7 +456,7 @@
   },
   {
    "video": "YIVNESd4oPg",
-   "views": 1197,
+   "views": 1196,
    "estimatedMinutesWatched": 131,
    "averageViewDuration": 15,
    "averageViewPercentage": 51.95000000000001,
@@ -467,19 +479,6 @@
    "subscribersGained": 3,
    "subscribersLost": 0,
    "titulo": "Gabriel Jesus sai do banco e mete 2 pelo Barça 😳 #barcelona #shorts"
-  },
-  {
-   "video": "ZZk0vyzki9E",
-   "views": 1187,
-   "estimatedMinutesWatched": 256,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 45.41,
-   "likes": 30,
-   "comments": 4,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Corinthians, Grêmio, Mirassol e Inter: quem escapa do Z4? 😬 #brasileirao #shorts"
   },
   {
    "video": "q9Eubchg2Fc",
@@ -535,10 +534,10 @@
   },
   {
    "video": "2moXjn0L4lE",
-   "views": 1140,
-   "estimatedMinutesWatched": 172,
+   "views": 1141,
+   "estimatedMinutesWatched": 173,
    "averageViewDuration": 18,
-   "averageViewPercentage": 67.36,
+   "averageViewPercentage": 67.43,
    "likes": 11,
    "comments": 1,
    "shares": 1,
@@ -625,6 +624,19 @@
    "titulo": "A final da Copa do Brasil, versão resenha 😂 Palmeiras 2x1 Grêmio #palmeiras #shorts"
   },
   {
+   "video": "Wy5K7TewNQA",
+   "views": 1097,
+   "estimatedMinutesWatched": 149,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 57.21000000000001,
+   "likes": 15,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson"
+  },
+  {
    "video": "aia3x2YWqrg",
    "views": 1095,
    "estimatedMinutesWatched": 216,
@@ -649,19 +661,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras"
-  },
-  {
-   "video": "Wy5K7TewNQA",
-   "views": 1085,
-   "estimatedMinutesWatched": 147,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 57.08,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson"
   },
   {
    "video": "kJlsMQRlhtw",
@@ -742,6 +741,19 @@
    "titulo": "Goleiro pegou 3 pênaltis e o Brasil CAIU 😳 #selecaobrasileira #shorts"
   },
   {
+   "video": "NDaRZ9JkHks",
+   "views": 1048,
+   "estimatedMinutesWatched": 149,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 68.16,
+   "likes": 23,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos"
+  },
+  {
    "video": "qHd_NldywgA",
    "views": 1048,
    "estimatedMinutesWatched": 240,
@@ -753,6 +765,19 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts"
+  },
+  {
+   "video": "3ArdlPhszHE",
+   "views": 1045,
+   "estimatedMinutesWatched": 202,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 77.29,
+   "likes": 15,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "titulo": "Santos e Athletico vão jogar a Pré-Libertadores 😬 #libertadores #shorts"
   },
   {
    "video": "TFeIAbEPtaY",
@@ -768,30 +793,56 @@
    "titulo": "O gol do tetra, versão resenha 😂 Palmeiras 1x0 Estudiantes #palmeiras #shorts"
   },
   {
-   "video": "3ArdlPhszHE",
-   "views": 1044,
-   "estimatedMinutesWatched": 202,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 77.29,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0,
-   "titulo": "Santos e Athletico vão jogar a Pré-Libertadores 😬 #libertadores #shorts"
-  },
-  {
    "video": "pWeWLNJfrJA",
-   "views": 1034,
-   "estimatedMinutesWatched": 187,
+   "views": 1043,
+   "estimatedMinutesWatched": 188,
    "averageViewDuration": 20,
-   "averageViewPercentage": 87.18,
+   "averageViewPercentage": 86.65,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Mercado da bola: Grêmio, São Paulo e Palmeiras se mexem 🔁 #mercadodabola"
+  },
+  {
+   "video": "VfDmS5SagKw",
+   "views": 1041,
+   "estimatedMinutesWatched": 171,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 71.14,
+   "likes": 15,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz"
+  },
+  {
+   "video": "udcI9XfZ6m0",
+   "views": 1037,
+   "estimatedMinutesWatched": 205,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 88.53,
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Brasileirão 2027: a 1ª rodada inteira, jogo por jogo 📅 #brasileirao"
+  },
+  {
+   "video": "BOwSNByDBxM",
+   "views": 1032,
+   "estimatedMinutesWatched": 175,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 52.55,
+   "likes": 20,
+   "comments": 3,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Samuel Lino é o craque do Brasileirão 2026 🏆 #flamengo #shorts"
   },
   {
    "video": "HJD61u4nrcY",
@@ -820,19 +871,6 @@
    "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick"
   },
   {
-   "video": "BOwSNByDBxM",
-   "views": 1029,
-   "estimatedMinutesWatched": 175,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 52.55,
-   "likes": 20,
-   "comments": 3,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Samuel Lino é o craque do Brasileirão 2026 🏆 #flamengo #shorts"
-  },
-  {
    "video": "HBarVzKAFcg",
    "views": 1026,
    "estimatedMinutesWatched": 140,
@@ -844,19 +882,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "titulo": "O ex-Botafogo que o Fla queria decidiu o título 😳 #river #shorts"
-  },
-  {
-   "video": "NDaRZ9JkHks",
-   "views": 1025,
-   "estimatedMinutesWatched": 147,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 68.52,
-   "likes": 21,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos"
   },
   {
    "video": "i-1XX9ZFyk4",
@@ -912,7 +937,7 @@
   },
   {
    "video": "24XvMcStWps",
-   "views": 1000,
+   "views": 1001,
    "estimatedMinutesWatched": 98,
    "averageViewDuration": 11,
    "averageViewPercentage": 40.27,
@@ -924,8 +949,21 @@
    "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts"
   },
   {
+   "video": "ZhGuUnyVVTc",
+   "views": 996,
+   "estimatedMinutesWatched": 147,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 62.21,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Mercado da bola 25/12: Palmeiras, Grêmio e Inter 🔁 #mercadodabola"
+  },
+  {
    "video": "6-zVhKKv668",
-   "views": 974,
+   "views": 975,
    "estimatedMinutesWatched": 135,
    "averageViewDuration": 17,
    "averageViewPercentage": 57.31,
@@ -950,75 +988,54 @@
    "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts"
   },
   {
-   "video": "udcI9XfZ6m0",
-   "views": 948,
-   "estimatedMinutesWatched": 189,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 87.91,
-   "likes": 16,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Brasileirão 2027: a 1ª rodada inteira, jogo por jogo 📅 #brasileirao"
-  },
-  {
-   "video": "l6egsmQcDj8",
-   "views": 908,
-   "estimatedMinutesWatched": 92,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 85.4,
+   "video": "i4YlvRVj4TY",
+   "views": 884,
+   "estimatedMinutesWatched": 213,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 69,
    "likes": 8,
-   "comments": 0,
+   "comments": 1,
    "shares": 0,
-   "subscribersGained": 1,
+   "subscribersGained": 4,
    "subscribersLost": 0,
-   "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts"
-  },
-  {
-   "video": "xpLF2vJeRuU",
-   "views": 869,
-   "estimatedMinutesWatched": 88,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 64.82,
-   "likes": 6,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "titulo": "Corinthians perto de vender André ao Napoli por € 10 milhões 💰 #corinthians"
+   "titulo": "Mercado da bola 26/12: Gabigol, Vasco e Botafogo 🔁 #mercadodabola"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 55343,
-   "estimatedMinutesWatched": 9265
+   "views": 58137,
+   "estimatedMinutesWatched": 9708
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2784,
-   "estimatedMinutesWatched": 427
+   "views": 2876,
+   "estimatedMinutesWatched": 451
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 116,
-   "estimatedMinutesWatched": 27
+   "views": 130,
+   "estimatedMinutesWatched": 29
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 65,
-   "estimatedMinutesWatched": 11
+   "views": 74,
+   "estimatedMinutesWatched": 12
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 55,
+   "views": 59,
    "estimatedMinutesWatched": 10
+  },
+  {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 22,
+   "estimatedMinutesWatched": 75
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
    "views": 17,
-   "estimatedMinutesWatched": 7
+   "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -1027,18 +1044,13 @@
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
-   "views": 7,
+   "views": 9,
    "estimatedMinutesWatched": 2
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
-   "views": 4,
-   "estimatedMinutesWatched": 1
-  },
-  {
-   "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 2,
-   "estimatedMinutesWatched": 0
+   "views": 3,
+   "estimatedMinutesWatched": 11
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",

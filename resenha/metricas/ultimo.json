@@ -1,21 +1,31 @@
 {
- "gerado_em": "2026-12-27T17:23:04+00:00",
+ "gerado_em": "2026-12-28T21:30:06+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "132",
-  "views_total": "102385",
-  "videos": "106"
+  "views_total": "104419",
+  "videos": "107"
  },
  "avisos": [],
  "videos": {
+  "DCh2I04atN8": {
+   "titulo": "Nome de verdade dos craques (Parte 2): Neymar, Gabigol, Vini Jr. 🪪 #futebol",
+   "publicado": "2026-12-27T21:30:27Z",
+   "privacidade": "public",
+   "duracao": "PT21S",
+   "views_total": 658,
+   "likes_total": 8,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "a6gjrVmOEHs": {
    "titulo": "Mercado da bola 27/12: Kanu, Lyncon e Nuno Moreira 🔁 #mercadodabola",
    "publicado": "2026-12-27T13:30:15Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 140,
-   "likes_total": 0,
+   "views_total": 431,
+   "likes_total": 3,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,8 +34,8 @@
    "publicado": "2026-12-26T21:30:05Z",
    "privacidade": "public",
    "duracao": "PT22S",
-   "views_total": 876,
-   "likes_total": 6,
+   "views_total": 998,
+   "likes_total": 5,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -34,17 +44,27 @@
    "publicado": "2026-12-26T13:30:30Z",
    "privacidade": "public",
    "duracao": "PT41S",
-   "views_total": 887,
+   "views_total": 954,
    "likes_total": 8,
    "comentarios_total": 1,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 884,
+    "estimatedMinutesWatched": 213,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 69,
+    "subscribersGained": 4,
+    "likes": 8,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "3c9BA3sUhhM": {
    "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol",
    "publicado": "2026-12-26T09:05:08Z",
    "privacidade": "public",
    "duracao": "PT20S",
-   "views_total": 761,
+   "views_total": 762,
    "likes_total": 10,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -54,7 +74,7 @@
    "publicado": "2026-12-25T21:30:10Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 395,
+   "views_total": 413,
    "likes_total": 6,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -64,7 +84,7 @@
    "publicado": "2026-12-25T21:28:34Z",
    "privacidade": "public",
    "duracao": "PT10M10S",
-   "views_total": 36,
+   "views_total": 59,
    "likes_total": 1,
    "comentarios_total": 2,
    "fonte": "data_api"
@@ -74,27 +94,47 @@
    "publicado": "2026-12-25T13:30:33Z",
    "privacidade": "public",
    "duracao": "PT32S",
-   "views_total": 995,
+   "views_total": 996,
    "likes_total": 9,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 996,
+    "estimatedMinutesWatched": 147,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 62.21,
+    "subscribersGained": 1,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "VfDmS5SagKw": {
    "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz",
    "publicado": "2026-12-25T09:05:07Z",
    "privacidade": "public",
    "duracao": "PT21S",
-   "views_total": 1045,
+   "views_total": 1056,
    "likes_total": 15,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 1041,
+    "estimatedMinutesWatched": 171,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 71.14,
+    "subscribersGained": 1,
+    "likes": 15,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "prBIvigEpjY": {
    "titulo": "Mercado da bola 24/12: Palmeiras, Santos e Grêmio 🔁 #mercadodabola",
    "publicado": "2026-12-24T13:30:37Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 776,
+   "views_total": 787,
    "likes_total": 7,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -104,17 +144,17 @@
    "publicado": "2026-12-24T09:05:36Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1046,
+   "views_total": 1055,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 948,
-    "estimatedMinutesWatched": 189,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 87.91,
+    "views": 1037,
+    "estimatedMinutesWatched": 205,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 88.53,
     "subscribersGained": 2,
-    "likes": 16,
+    "likes": 17,
     "comments": 0,
     "shares": 0
    }
@@ -129,10 +169,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1034,
-    "estimatedMinutesWatched": 187,
+    "views": 1043,
+    "estimatedMinutesWatched": 188,
     "averageViewDuration": 20,
-    "averageViewPercentage": 87.18,
+    "averageViewPercentage": 86.65,
     "subscribersGained": 1,
     "likes": 5,
     "comments": 0,
@@ -149,12 +189,12 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1025,
-    "estimatedMinutesWatched": 147,
+    "views": 1048,
+    "estimatedMinutesWatched": 149,
     "averageViewDuration": 16,
-    "averageViewPercentage": 68.52,
+    "averageViewPercentage": 68.16,
     "subscribersGained": 2,
-    "likes": 21,
+    "likes": 23,
     "comments": 1,
     "shares": 0
    }
@@ -169,10 +209,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1085,
-    "estimatedMinutesWatched": 147,
+    "views": 1097,
+    "estimatedMinutesWatched": 149,
     "averageViewDuration": 14,
-    "averageViewPercentage": 57.08,
+    "averageViewPercentage": 57.21000000000001,
     "subscribersGained": 0,
     "likes": 15,
     "comments": 1,
@@ -199,22 +239,12 @@
    "comentarios_total": 0,
    "fonte": "data_api"
   },
-  "DCh2I04atN8": {
-   "titulo": "Nome de verdade dos craques (Parte 2): Neymar, Gabigol, Vini Jr. 🪪 #futebol",
-   "publicado": "2026-12-27T08:30:12Z",
-   "privacidade": "private",
-   "duracao": "PT21S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
-  },
   "72rM7ql8cbU": {
    "titulo": "Jefté, do Palmeiras, é suspenso por 2 anos por doping 🚨 #palmeiras",
    "publicado": "2026-12-19T22:30:24Z",
    "privacidade": "public",
    "duracao": "PT26S",
-   "views_total": 14,
+   "views_total": 15,
    "likes_total": 1,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -237,17 +267,7 @@
    "views_total": 869,
    "likes_total": 6,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 869,
-    "estimatedMinutesWatched": 88,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 64.82,
-    "subscribersGained": 0,
-    "likes": 6,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "7wX8NGfTf_4": {
    "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick",
@@ -334,7 +354,7 @@
    "publicado": "2026-12-16T18:06:48Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1260,
+   "views_total": 1262,
    "likes_total": 18,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -399,7 +419,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1000,
+    "views": 1001,
     "estimatedMinutesWatched": 98,
     "averageViewDuration": 11,
     "averageViewPercentage": 40.27,
@@ -454,7 +474,7 @@
    "publicado": "2026-12-13T20:45:22Z",
    "privacidade": "public",
    "duracao": "PT24S",
-   "views_total": 1188,
+   "views_total": 1189,
    "likes_total": 17,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -479,10 +499,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1140,
-    "estimatedMinutesWatched": 172,
+    "views": 1141,
+    "estimatedMinutesWatched": 173,
     "averageViewDuration": 18,
-    "averageViewPercentage": 67.36,
+    "averageViewPercentage": 67.43,
     "subscribersGained": 1,
     "likes": 11,
     "comments": 1,
@@ -614,7 +634,7 @@
    "publicado": "2026-12-10T22:30:36Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 1308,
+   "views_total": 1310,
    "likes_total": 25,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -634,7 +654,7 @@
    "publicado": "2026-12-10T14:30:26Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1133,
+   "views_total": 1134,
    "likes_total": 29,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -674,7 +694,7 @@
    "publicado": "2026-12-09T19:25:41Z",
    "privacidade": "public",
    "duracao": "PT36S",
-   "views_total": 1014,
+   "views_total": 1015,
    "likes_total": 20,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -694,7 +714,7 @@
    "publicado": "2026-12-09T14:30:07Z",
    "privacidade": "public",
    "duracao": "PT31S",
-   "views_total": 1019,
+   "views_total": 1021,
    "likes_total": 7,
    "comentarios_total": 1,
    "fonte": "data_api",
@@ -714,7 +734,7 @@
    "publicado": "2026-12-09T10:50:31Z",
    "privacidade": "public",
    "duracao": "PT27S",
-   "views_total": 1111,
+   "views_total": 1112,
    "likes_total": 13,
    "comentarios_total": 2,
    "fonte": "data_api",
@@ -809,7 +829,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1044,
+    "views": 1045,
     "estimatedMinutesWatched": 202,
     "averageViewDuration": 20,
     "averageViewPercentage": 77.29,
@@ -909,7 +929,7 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1197,
+    "views": 1196,
     "estimatedMinutesWatched": 131,
     "averageViewDuration": 15,
     "averageViewPercentage": 51.95000000000001,
@@ -949,7 +969,7 @@
    "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1029,
+    "views": 1032,
     "estimatedMinutesWatched": 175,
     "averageViewDuration": 16,
     "averageViewPercentage": 52.55,
@@ -1089,7 +1109,7 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 974,
+    "views": 975,
     "estimatedMinutesWatched": 135,
     "averageViewDuration": 17,
     "averageViewPercentage": 57.31,
@@ -1157,17 +1177,7 @@
    "views_total": 1187,
    "likes_total": 30,
    "comentarios_total": 8,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1187,
-    "estimatedMinutesWatched": 256,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 45.41,
-    "subscribersGained": 1,
-    "likes": 30,
-    "comments": 4,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "l6egsmQcDj8": {
    "titulo": "3 lances em que NÃO EXISTE impedimento 🚩❌ Você sabia? #regras #impedimento #shorts",
@@ -1177,24 +1187,14 @@
    "views_total": 908,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 908,
-    "estimatedMinutesWatched": 92,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 85.4,
-    "subscribersGained": 1,
-    "likes": 8,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "ph7xnLZqCnQ": {
    "titulo": "PALMEIRAS TETRA! 1x0 no Estudiantes e o fantasma de 1968 caiu 🏆 #shorts",
    "publicado": "2026-11-28T22:50:38Z",
    "privacidade": "public",
    "duracao": "PT37S",
-   "views_total": 1137,
+   "views_total": 1138,
    "likes_total": 23,
    "comentarios_total": 2,
    "fonte": "data_api"
@@ -1274,7 +1274,7 @@
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 671,
+   "views_total": 672,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
