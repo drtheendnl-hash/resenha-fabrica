@@ -23,12 +23,11 @@ CFG = {
  "escudos_wiki": {"cea": "Ceará Sporting Club"},
  "quando": "2026-12-28T10:30:00-03:00",
  "retratos": {
-  "ad1": {"materia": ["https://www.terra.com.br/esportes/futebol/mercado-da-bola/sao-paulo-se-acerta-com-vasco-e-encaminha-a-contratacao-de-adson,e30cbb4cac6f0b2fdb57b8980bcf84fahvoc022o.html"], "exigir": ["adson"]},
-  "ad2": {"materia": ["https://br.bolavip.com/sao-paulo/sao-paulo-contratacao-adson", "https://netvasco.com.br/n/398983/vasco-acerta-emprestimo-de-adson-ao-sao-paulo"], "exigir": ["adson"]},
+  "ad1": {"materia": ["https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17680070/sao-paulo-chega-acordo-vasco-acerta-contratacao-adson-ex-corinthians", "https://netvasco.com.br/n/398983/vasco-acerta-emprestimo-de-adson-ao-sao-paulo"], "exigir": ["adson"]},
+  "ad2": {"materia": ["https://br.bolavip.com/sao-paulo/sao-paulo-contratacao-adson"], "exigir": ["adson"]},
   "ja1": {"materia": ["https://www.netvasco.com.br/n/398955/botafogo-acerta-a-contratacao-de-jair-ex-vasco"], "exigir": ["jair"]},
   "ja2": {"materia": ["https://www.terra.com.br/esportes/futebol/mercado-da-bola/botafogo-acerta-a-contratacao-de-jair-do-vasco,eae34a8d720fc765f507cde9cf5f69526jkbo6s6.html", "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco"], "exigir": ["jair"]},
-  "me1": {"materia": ["https://diariodonordeste.verdesmares.com.br/jogada/ceara-encaminha-venda-de-melk-ao-gremio-e-deve-manter-pelo-menos-20-dos-direitos-do-jogador-1.3814177"], "exigir": ["melk"]},
-  "me2": {"materia": ["https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/24/melk-tem-negociacao-avancada-com-o-gremio-e-costura-acordo-com-o-ceara.html", "https://boca.com.br/esportes/gremio-avanca-na-contratacao-do-meia-atacante-melk"], "exigir": ["melk"]}
+  "me1": {"materia": ["https://diariodonordeste.verdesmares.com.br/jogada/ceara-encaminha-venda-de-melk-ao-gremio-e-deve-manter-pelo-menos-20-dos-direitos-do-jogador-1.3814177"], "exigir": ["melk"]}
  },
  "clipes": {
   "0": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},

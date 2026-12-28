@@ -19,8 +19,8 @@ function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}veuLeve();bugT
   escudo('sao',W/2-280,860,170,p(u,.3,.45));escudo('bot',W/2,860,170,p(u,.38,.53));escudo('gre',W/2+280,860,170,p(u,.46,.61));}
 function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('ad1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('ad2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('ADSON NO SÃO PAULO?',370,p(u,0,.12),K.am,100);transferencia('vas','sao','Adson',760,p(u,.08,.5),t,'EMPRÉSTIMO');}
 function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('ja1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('ja2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('JAIR NO BOTAFOGO',370,p(u,0,.12),K.am,104);transferencia('vas','bot','Jair',760,p(u,.08,.5),t,'ACERTADO');}
-function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('me1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('me2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('MELK NO GRÊMIO?',370,p(u,0,.12),K.am,106);transferencia('cea','gre','Melk',760,p(u,.08,.5),t,'ENCAMINHADO');}
+function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('me1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoCheia('me1',uu,{z0:1,z1:1.08,fx0:.53,fy0:0,fx1:.53,fy1:0})]]);veuLeve();bugTV(BUG);manchete('MELK NO GRÊMIO?',370,p(u,0,.12),K.am,106);transferencia('cea','gre','Melk',760,p(u,.08,.5),t,'ENCAMINHADO');}
 const CENAS=[c0,c1,c2,c3];
 cenaCTA=function(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}escudo('sao',W/2-280,1010,170,p(u,0,.1));escudo('bot',W/2,1010,170,p(u,.05,.15));escudo('gre',W/2+280,1010,170,p(u,.1,.2));fechoLeve(t,u,'QUAL TE ASSUSTA MAIS?');rodape();};
-iniciarPecas(["ad1","ad2","ja1","ja2","me1","me2","sao","vas","bot","gre","cea"]);
+iniciarPecas(["ad1","ad2","ja1","ja2","me1","sao","vas","bot","gre","cea"]);
 </script></body></html>
