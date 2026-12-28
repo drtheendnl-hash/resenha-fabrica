@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc109 — Brasileirão 2027, 1ª rodada (rodada em gráfico, edição jornal). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,4];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Contra quem o seu time estreia no Brasileirão de dois mil e vinte e sete? A CBF já divulgou a primeira rodada.", "estreia"], ["A bola rola nos dias vinte e sete e vinte e oito de janeiro. Tem Fluminense e Mirassol, Vasco e Corinthians, Palmeiras e Fortaleza, São Paulo e Bahia, e Novorizontino e Coritiba.", "janeiro"], ["E ainda Atlético-MG e Juventude, Grêmio e Bragantino, Athletico e Santos, Vitória e Cruzeiro, e Vila Nova e Flamengo.", "ainda"], ["O campeonato termina em primeiro de dezembro. Dias e horários de cada jogo a CBF ainda vai confirmar.", "dezembro"]];
+usarEdicao('jornal');
+const BUG='BRASILEIRÃO 2027';
+function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}veuLeve();bugTV(BUG);manchete('BRASILEIRÃO 2027',380,p(u,0,.12),K.am,118);manchete('1ª RODADA',540,p(u,.08,.22),K.giz,120);
+  escudo('flu',W/2-280,860,170,p(u,.3,.45));escudo('vas',W/2,860,170,p(u,.38,.53));escudo('pal',W/2+280,860,170,p(u,.46,.61));}
+function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('ta1',uu,{z0:1,z1:1.06})]]);veuLeve();bugTV(BUG);manchete('27 E 28 DE JANEIRO',330,p(u,0,.1),K.am,100);
+  rodadaCards([['flu','FLUMINENSE  ','mir','MIRASSOL'],['vas','VASCO','cor','CORINTHIANS  '],['pal','PALMEIRAS','for','FORTALEZA'],['sao','SÃO PAULO','bah','BAHIA'],['nov','NOVORIZONTINO    ','cfc','CORITIBA']],520,u,140);}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('ta2',uu,{z0:1,z1:1.06})]]);veuLeve();bugTV(BUG);manchete('E TEM MAIS',330,p(u,0,.1),K.am,110);
+  rodadaCards([['cam','ATLÉTICO-MG  ','juv','JUVENTUDE'],['gre','GRÊMIO','rbb','BRAGANTINO  '],['cap','ATHLETICO','san','SANTOS'],['vit','VITÓRIA','cru','CRUZEIRO'],['vnv','VILA NOVA','fla','FLAMENGO']],520,u,140);}
+function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('ta3',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('ta4',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('FIM: 1º DE DEZEMBRO',370,p(u,0,.12),K.am,100);manchete('HORÁRIOS: A CONFIRMAR',540,p(u,.1,.25),K.giz,84);}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}escudo('flu',W/2-280,1010,170,p(u,0,.1));escudo('vas',W/2,1010,170,p(u,.05,.15));escudo('pal',W/2+280,1010,170,p(u,.1,.2));fechoLeve(t,u,'QUAL ESTREIA É A PIOR?');rodape();};
+iniciarPecas(["ta1","ta2","ta3","ta4","flu","vas","cor","pal","sao","cam","gre","rbb","vit","fla","bah","mir","for","nov","cfc","juv","cap","san","cru","vnv"]);
+</script></body></html>
