@@ -33,6 +33,8 @@ CFG = {
   },
   "jo2": {
    "materia": [
+    "https://www.mixvale.com.br/2026/12/16/josue-meia-portugues-renova-com-o-coritiba-ate-o-fim-de-2027/",
+    "https://www.sergipenewsoficial.com/noticia/coritiba-renova-com-josue-e-meia-aponta-metas-para-a-temporada-de-2027",
     "https://www.band.com.br/esportes/futebol/coritiba-renova-com-josue-ate-2027-e-surpreende-torcida-com-video"
    ],
    "exigir": [
@@ -50,15 +52,9 @@ CFG = {
   },
   "ca": {
    "materia": [
+    "https://netfla.com.br/noticias/carrascal-e-quem-precisa-de-menos-minutos-para-dar-assistencia-no-brasileirao",
+    "https://www.flamengorj.com.br/noticia/carrascal-melhor-media-assistencias-brasileirao-gremio/",
     "https://tmc.com.br/esporte/carrascal-vive-temporada-mais-produtiva-da-carreira-e-se-destaca-pelo-flamengo/"
-   ],
-   "exigir": [
-    "carrascal"
-   ]
-  },
-  "ca2": {
-   "materia": [
-    "https://netfla.com.br/noticias/carrascal-e-quem-precisa-de-menos-minutos-para-dar-assistencia-no-brasileirao"
    ],
    "exigir": [
     "carrascal"
@@ -66,15 +62,8 @@ CFG = {
   },
   "li": {
    "materia": [
-    "https://www.espn.com.br/futebol/bola-de-prata/artigo/_/id/17594140/flamengo-tem-samuel-lino-como-melhor-do-brasileirao-e-domina-premio-espn-bola-de-prata-veja-a-selecao"
-   ],
-   "exigir": [
-    "lino"
-   ]
-  },
-  "li2": {
-   "materia": [
-    "https://netfla.com.br/noticias/samuel-lino-conquista-a-bola-de-ouro-e-flamengo-chega-a-oito-vencedores"
+    "https://netfla.com.br/noticias/samuel-lino-conquista-a-bola-de-ouro-e-flamengo-chega-a-oito-vencedores",
+    "https://www.flamengo.com.br/noticias/futebol/samuel-lino-e-eleito-bola-de-ouro-e-flamengo-amplia-recorde-historico-na-premiacao"
    ],
    "exigir": [
     "lino"
