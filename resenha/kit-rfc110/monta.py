@@ -4,6 +4,7 @@ Fontes (lidas em 29/12/2026, madrugada; todas 2026):
   - Gabigol (Cruzeiro → Santos), novo empréstimo até o fim de 2027, Santos assume os custos, NÃO oficial: Lance 28/12 15h41 (https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html, "encaminha"); O Tempo 28/12 (https://www.otempo.com.br/sports/cruzeiro/2026/12/28/cruzeiro-cede-em-negociacao-e-gabigol-permanecera-emprestado-ao-santos-em-2027, cita ESPN); CNN Brasil 28/12 13h45 (https://cnnbrasil.com.br/esportes/futebol/santos/cruzeiro-e-santos-se-aproximam-de-acordo-por-permanencia-de-gabigol-na-vila-belmiro, ESPN e Itatiaia); Sportbuzz 28/12 13h45 (https://sportbuzz.com.br/futebol/2026/12/28/gabigol-santos-e-cruzeiro-avancam-por-novo-acordo/, ESPN). Observação ao revisor: o status varia (O Tempo mais firme; Lance, CNN e Sportbuzz "encaminha/se aproximam"); valores divergem (Lance R$ 3 mi/mês; Sportbuzz R$ 35 mi/ano via ge); a fala NÃO usa valor, só "avançam" e "segundo a ESPN".
   - David Neres (Napoli → Palmeiras), proposta de 12 milhões de euros, informada por Gianluca Di Marzio (Sky Sport Itália); clubes não confirmaram, relatos divergem se foi entregue: Portal do Palestra 28/12 12h58 (https://portaldopalestra.com.br/palmeiras-oferta-david-neres-napoli-atacante-duvida-janeiro-2027/); Bolavip 28/12 13h37 (https://br.bolavip.com/mercado-da-bola/palmeiras-oferta-12-milhoes-euros-david-neres); Sopa Cultural 28/12 (https://sopacultural.com/mercado-da-bola-hoje-28-dezembro-rochet-gabigol-david-neres-sao-paulo/). Observação ao revisor: a conversão em reais varia (70 a 74 mi) e não vai na fala; fala usa "teria feito" e "os clubes não confirmaram". O Jogo (PT) e A Bola não puderam ser lidos.
   - Rochet (Inter → Inter Miami), 18 meses, até junho de 2028, sem custo (contrato com o Inter termina 31/12), NÃO oficial: Infobae 28/12 (https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/, "encaminhado", cita imprensa uruguaia); SpaceMoney 28/12 21h09 (https://www.spacemoney.com.br/esportes/sergio-rochet-inter-miami); Zona Mista 29/12 00h29 (https://zonamista.com.br/de-saida-do-inter-rochet-acerta-com-o-inter-miami-para-jogar-com-messi-e-suarez/, Diego Dominguez e El Pais). Observação ao revisor: a SpaceMoney afirma "acerta" no título mas o corpo diz "relatado"; a fala diz "deve deixar" e "não anunciado".
+  - Rochet: sem foto (a og:image da Zona Mista era uma imagem genérica do Inter, identidade não confirmada); cena com clipe de banco + escudos.
   - NÃO usados: valores em reais, salários, Lucas Rodrigues (Goiás x Vasco, sem acordo), Gazeta Esportiva 29/12 (a página é de 2025, descartada).
 """
 import json, pathlib, sys
@@ -66,22 +67,6 @@ CFG = {
    "exigir": [
     "neres"
    ]
-  },
-  "ro1": {
-   "materia": [
-    "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/"
-   ],
-   "exigir": [
-    "rochet"
-   ]
-  },
-  "ro2": {
-   "materia": [
-    "https://zonamista.com.br/de-saida-do-inter-rochet-acerta-com-o-inter-miami-para-jogar-com-messi-e-suarez/"
-   ],
-   "exigir": [
-    "rochet"
-   ]
   }
  },
  "clipes": {
@@ -114,6 +99,28 @@ CFG = {
       "soccer",
       "football",
       "ball"
+     ],
+     "excluir": [
+      "fans",
+      "crowd",
+      "flag",
+      "people"
+     ]
+    }
+   ],
+   "reserva": [
+    "mixkit:bola"
+   ]
+  },
+  "3": {
+   "buscas": [
+    {
+     "q": "goalkeeper gloves soccer training",
+     "exigir": [
+      "goalkeeper",
+      "soccer",
+      "football",
+      "gloves"
      ],
      "excluir": [
       "fans",

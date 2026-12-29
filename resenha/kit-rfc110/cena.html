@@ -7,7 +7,7 @@
 const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
 const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
 const IMP=/*IMP*/[]/*FIMIMP*/;
-const VIDSEG=[0,4];
+const VIDSEG=[0,3,4];
 const FOTOS=[];
 const TRANS=["corte", "corte", "corte", "corte"];
 window.PUNCH=false;
@@ -19,8 +19,8 @@ function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(47,107,255,.3)');}veuLeve();bug
   escudo('san',W/2-280,860,170,p(u,.3,.45));escudo('pal',W/2,860,170,p(u,.38,.53));escudo('int',W/2+280,860,170,p(u,.46,.61));}
 function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('gb1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('gb2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('GABIGOL FICA NO SANTOS?',370,p(u,0,.12),K.am,92);transferencia('cru','san','Gabigol',760,p(u,.08,.5),t,'EMPRÉSTIMO');}
 function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('nr1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('nr2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('NERES NO PALMEIRAS?',370,p(u,0,.12),K.am,100);transferencia('nap','pal','Neres',760,p(u,.08,.5),t,'PROPOSTA');}
-function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('ro1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('ro2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('ROCHET SAI DO INTER?',370,p(u,0,.12),K.am,100);transferencia('int','imi','Rochet',760,p(u,.08,.5),t,'ENCAMINHADO');}
+function c3(t,l,u){if(!temVideo()){fundo(t,'rgba(47,107,255,.3)');}veuLeve();bugTV(BUG);manchete('ROCHET SAI DO INTER?',370,p(u,0,.12),K.am,100);transferencia('int','imi','Rochet',760,p(u,.08,.5),t,'ENCAMINHADO');}
 const CENAS=[c0,c1,c2,c3];
 cenaCTA=function(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}escudo('san',W/2-280,1010,170,p(u,0,.1));escudo('pal',W/2,1010,170,p(u,.05,.15));escudo('int',W/2+280,1010,170,p(u,.1,.2));fechoLeve(t,u,'NERES VALE 12 MI €?');rodape();};
-iniciarPecas(["gb1","gb2","nr1","nr2","ro1","ro2","san","pal","int","cru","nap","imi"]);
+iniciarPecas(["gb1","gb2","nr1","nr2","san","pal","int","cru","nap","imi"]);
 </script></body></html>
