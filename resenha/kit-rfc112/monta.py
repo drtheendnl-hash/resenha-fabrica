@@ -5,7 +5,7 @@ Fontes (lidas em 30/12/2026, madrugada; todas 2026):
   - André (Corinthians → Napoli), venda encaminhada por cerca de 11 mi €, assinatura pendente, NÃO oficial: Gazeta Esportiva 28/12 15h18 (https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-venda-andre-napoli-66-milhoes/); Goal 28/12 (https://www.goal.com/br/not%C3%ADcias/corinthians-encaminha-venda-andre-napoli-11-milhoes-euros/bltc78c614da9b469d9); Lance 08/12 (https://www.lance.com.br/corinthians/corinthians-encaminha-venda-de-andre-para-o-napoli.html, primeira notícia, ESPN; usada também como foto). Observação ao revisor: o Flashscore/UOL (sem data legível) fala em 15 mi fixos + 5 de bônus, fase anterior; Gazeta e Goal concordam em 11 mi; a fala diz "cerca de" e "encaminha".
   - João Klauss (Los Angeles Galaxy → Grêmio), OFICIAL desde 28/12, contrato até o fim de 2028: Gazeta Esportiva 28/12 11h57 (https://www.gazetaesportiva.com/times/gremio/gremio-anuncia-retorno-de-joao-klauss-para-2027/); Jornal do Comércio 28/12 18h45 (https://www.jornaldocomercio.com/esportes/2026/12/1275547-gremio-anuncia-joao-klauss-ate-2028-e-se-despede-de-wagner-leonardo.html); Lance 28/12 11h11 (https://www.lance.com.br/gremio/gremio-anuncia-contratacao-de-joao-klauss-para-reforcar-o-ataque.html); O Povo 28/12 (https://www.opovo.com.br/esportes/futebol/2026/12/28/gremio-anuncia-a-contratacao-do-atacante-joao-klauss-para-2027.html).
   - NÃO usados: Danilo/Palmeiras (matérias de 16 a 22/12, sem fato novo), Gabigol (já no rfc110), valores em reais, salários.
-  - Fotos: só das matérias acima (trava exigir pelo nome); conferir rosto na conferência.
+  - Fotos extras: Metrópoles, Itatiaia (Klauss), Flashscore (André 28/12, UOL), NetVasco (Adson). Fotos: só das matérias acima (trava exigir pelo nome); conferir rosto na conferência.
 """
 import json, pathlib, sys
 
@@ -25,11 +25,11 @@ CFG = {
  "quando": "2026-12-30T10:30:00-03:00",
  "retratos": {
   "ad1": {"materia": ["https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html"], "exigir": ["adson"]},
-  "ad2": {"materia": ["https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/sao-paulo-encaminha-contratacao-de-adson-atacante-do-vasco/", "https://www.netvasco.com.br/n/398983/vasco-acerta-emprestimo-de-adson-ao-sao-paulo"], "exigir": ["adson"]},
+  "ad2": {"materia": ["https://www.netvasco.com.br/n/398983/vasco-acerta-emprestimo-de-adson-ao-sao-paulo"], "exigir": ["adson"]},
   "an1": {"materia": ["https://www.lance.com.br/corinthians/corinthians-encaminha-venda-de-andre-para-o-napoli.html"], "exigir": ["andré", "andre"]},
-  "an2": {"materia": ["https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-venda-andre-napoli-66-milhoes/"], "exigir": ["andré", "andre"]},
-  "kl1": {"materia": ["https://www.lance.com.br/gremio/gremio-anuncia-contratacao-de-joao-klauss-para-reforcar-o-ataque.html"], "exigir": ["klauss"]},
-  "kl2": {"materia": ["https://www.jornaldocomercio.com/esportes/2026/12/1275547-gremio-anuncia-joao-klauss-ate-2028-e-se-despede-de-wagner-leonardo.html", "https://www.opovo.com.br/esportes/futebol/2026/12/28/gremio-anuncia-a-contratacao-do-atacante-joao-klauss-para-2027.html"], "exigir": ["klauss"]}
+  "an2": {"materia": ["https://www.flashscore.com.br/noticias/corinthians-ajusta-detalhes-e-encaminha-venda-de-andre-ao-napoli/2ZHRk5M0/"], "exigir": ["andré", "andre"]},
+  "kl1": {"materia": ["https://www.metropoles.com/esportes/gremio-anuncia-joao-klauss-veja-lances-do-atacante-no-la-galaxy-da-mls", "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/gremio/gremio-anuncia-a-contratacao-do-atacante-joao-klauss/"], "exigir": ["klauss"]},
+  "kl2": {"materia": ["https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/gremio/substituto-de-carlos-vinicius-gremio-fecha-com-reforco-e-reabre-disputa-no-ataque/", "https://www.bnews.com.br/noticias/esporte/de-volta-ao-brasil-gremio-acerta-retorno-de-artilheiro-prata-da-casa-que-atuou-na-europa.html"], "exigir": ["klauss"]}
  },
  "clipes": {
   "0": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},
