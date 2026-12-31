@@ -1,21 +1,31 @@
 {
- "gerado_em": "2026-12-30T18:27:17+00:00",
+ "gerado_em": "2026-12-31T18:46:20+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "132",
-  "views_total": "105234",
-  "videos": "108"
+  "inscritos": "133",
+  "views_total": "106146",
+  "videos": "110"
  },
  "avisos": [],
  "videos": {
+  "CvOCJGKUdOM": {
+   "titulo": "Quem foi o garçom do Brasileirão 2026? Quiz de 5 segundos ⏱️ #brasileirao",
+   "publicado": "2026-12-30T21:30:14Z",
+   "privacidade": "public",
+   "duracao": "PT25S",
+   "views_total": 994,
+   "likes_total": 11,
+   "comentarios_total": 0,
+   "fonte": "data_api"
+  },
   "pkLkUmCxGkU": {
    "titulo": "Mercado da bola 30/12: Adson, André e Klauss 🔁 #mercadodabola",
    "publicado": "2026-12-30T13:30:29Z",
    "privacidade": "public",
    "duracao": "PT36S",
-   "views_total": 384,
-   "likes_total": 5,
+   "views_total": 821,
+   "likes_total": 7,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,8 +34,8 @@
    "publicado": "2026-12-29T13:30:03Z",
    "privacidade": "public",
    "duracao": "PT37S",
-   "views_total": 681,
-   "likes_total": 1,
+   "views_total": 821,
+   "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -37,32 +47,52 @@
    "views_total": 680,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 681,
+    "estimatedMinutesWatched": 89,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 84.28,
+    "subscribersGained": 1,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "a6gjrVmOEHs": {
    "titulo": "Mercado da bola 27/12: Kanu, Lyncon e Nuno Moreira 🔁 #mercadodabola",
    "publicado": "2026-12-27T13:30:15Z",
    "privacidade": "public",
    "duracao": "PT33S",
-   "views_total": 505,
+   "views_total": 509,
    "likes_total": 4,
    "comentarios_total": 0,
-   "fonte": "data_api"
+   "fonte": "data_api",
+   "analytics_28d": {
+    "views": 483,
+    "estimatedMinutesWatched": 115,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 102.58,
+    "subscribersGained": 1,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "aOP3oGm6aTE": {
    "titulo": "Maior artilheiro do Corinthians no século: você sabe quem é? 🤔 #corinthians",
    "publicado": "2026-12-26T21:30:05Z",
    "privacidade": "public",
    "duracao": "PT22S",
-   "views_total": 1000,
+   "views_total": 1002,
    "likes_total": 5,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 951,
-    "estimatedMinutesWatched": 145,
+    "views": 998,
+    "estimatedMinutesWatched": 151,
     "averageViewDuration": 14,
-    "averageViewPercentage": 64.85,
+    "averageViewPercentage": 64.27,
     "subscribersGained": 1,
     "likes": 5,
     "comments": 1,
@@ -79,11 +109,11 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 941,
-    "estimatedMinutesWatched": 243,
-    "averageViewDuration": 31,
-    "averageViewPercentage": 75.7,
-    "subscribersGained": 4,
+    "views": 956,
+    "estimatedMinutesWatched": 247,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 75.45,
+    "subscribersGained": 5,
     "likes": 8,
     "comments": 1,
     "shares": 0
@@ -124,7 +154,7 @@
    "publicado": "2026-12-25T21:28:34Z",
    "privacidade": "public",
    "duracao": "PT10M10S",
-   "views_total": 65,
+   "views_total": 66,
    "likes_total": 1,
    "comentarios_total": 2,
    "fonte": "data_api"
@@ -159,10 +189,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1051,
-    "estimatedMinutesWatched": 173,
+    "views": 1056,
+    "estimatedMinutesWatched": 174,
     "averageViewDuration": 14,
-    "averageViewPercentage": 71.13,
+    "averageViewPercentage": 71.17,
     "subscribersGained": 2,
     "likes": 15,
     "comments": 0,
@@ -174,7 +204,7 @@
    "publicado": "2026-12-24T13:30:37Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 787,
+   "views_total": 785,
    "likes_total": 7,
    "comentarios_total": 0,
    "fonte": "data_api",
@@ -248,16 +278,6 @@
     "comments": 1,
     "shares": 0
    }
-  },
-  "CvOCJGKUdOM": {
-   "titulo": "Quem foi o garçom do Brasileirão 2026? Quiz de 5 segundos ⏱️ #brasileirao",
-   "publicado": "2026-12-30T08:26:45Z",
-   "privacidade": "private",
-   "duracao": "PT25S",
-   "views_total": 0,
-   "likes_total": 0,
-   "comentarios_total": 0,
-   "fonte": "data_api"
   },
   "Wy5K7TewNQA": {
    "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson",
@@ -385,7 +405,7 @@
    "privacidade": "public",
    "duracao": "PT25S",
    "views_total": 1093,
-   "likes_total": 11,
+   "likes_total": 10,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
@@ -429,10 +449,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1260,
-    "estimatedMinutesWatched": 206,
+    "views": 1262,
+    "estimatedMinutesWatched": 207,
     "averageViewDuration": 15,
-    "averageViewPercentage": 65.44,
+    "averageViewPercentage": 65.56,
     "subscribersGained": 3,
     "likes": 18,
     "comments": 1,
@@ -549,10 +569,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1188,
+    "views": 1189,
     "estimatedMinutesWatched": 156,
     "averageViewDuration": 13,
-    "averageViewPercentage": 55.60000000000001,
+    "averageViewPercentage": 55.67999999999999,
     "subscribersGained": 3,
     "likes": 17,
     "comments": 0,
@@ -709,10 +729,10 @@
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1308,
-    "estimatedMinutesWatched": 227,
+    "views": 1310,
+    "estimatedMinutesWatched": 228,
     "averageViewDuration": 20,
-    "averageViewPercentage": 68.66,
+    "averageViewPercentage": 68.62,
     "subscribersGained": 3,
     "likes": 25,
     "comments": 0,
@@ -729,10 +749,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1133,
+    "views": 1134,
     "estimatedMinutesWatched": 213,
     "averageViewDuration": 20,
-    "averageViewPercentage": 69.89,
+    "averageViewPercentage": 69.92,
     "subscribersGained": 2,
     "likes": 29,
     "comments": 1,
@@ -769,10 +789,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1014,
-    "estimatedMinutesWatched": 190,
+    "views": 1015,
+    "estimatedMinutesWatched": 191,
     "averageViewDuration": 20,
-    "averageViewPercentage": 55.81,
+    "averageViewPercentage": 55.88000000000001,
     "subscribersGained": 1,
     "likes": 20,
     "comments": 1,
@@ -789,10 +809,10 @@
    "comentarios_total": 1,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1019,
-    "estimatedMinutesWatched": 102,
+    "views": 1021,
+    "estimatedMinutesWatched": 103,
     "averageViewDuration": 15,
-    "averageViewPercentage": 50.75999999999999,
+    "averageViewPercentage": 50.95,
     "subscribersGained": 1,
     "likes": 7,
     "comments": 1,
@@ -809,10 +829,10 @@
    "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1111,
+    "views": 1112,
     "estimatedMinutesWatched": 185,
     "averageViewDuration": 15,
-    "averageViewPercentage": 56.89999999999999,
+    "averageViewPercentage": 56.95,
     "subscribersGained": 8,
     "likes": 13,
     "comments": 1,
@@ -895,7 +915,7 @@
    "privacidade": "public",
    "duracao": "PT27S",
    "views_total": 1047,
-   "likes_total": 15,
+   "likes_total": 14,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
@@ -935,7 +955,7 @@
    "privacidade": "public",
    "duracao": "PT29S",
    "views_total": 1156,
-   "likes_total": 14,
+   "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
@@ -975,7 +995,7 @@
    "privacidade": "public",
    "duracao": "PT31S",
    "views_total": 1151,
-   "likes_total": 19,
+   "likes_total": 18,
    "comentarios_total": 0,
    "fonte": "data_api",
    "analytics_28d": {
@@ -995,7 +1015,7 @@
    "privacidade": "public",
    "duracao": "PT30S",
    "views_total": 1196,
-   "likes_total": 12,
+   "likes_total": 11,
    "comentarios_total": 2,
    "fonte": "data_api",
    "analytics_28d": {
@@ -1099,13 +1119,13 @@
    "comentarios_total": 3,
    "fonte": "data_api",
    "analytics_28d": {
-    "views": 1048,
-    "estimatedMinutesWatched": 240,
+    "views": 951,
+    "estimatedMinutesWatched": 225,
     "averageViewDuration": 25,
-    "averageViewPercentage": 78.13,
+    "averageViewPercentage": 79.48,
     "subscribersGained": 2,
     "likes": 16,
-    "comments": 3,
+    "comments": 2,
     "shares": 1
    }
   },
@@ -1117,17 +1137,7 @@
    "views_total": 1078,
    "likes_total": 15,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1078,
-    "estimatedMinutesWatched": 195,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 68.12,
-    "subscribersGained": 1,
-    "likes": 15,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "0USrwxNe-MI": {
    "titulo": "Quarta decide tudo: quem escapa do Z4? 😬 #brasileirao #shorts",
@@ -1137,17 +1147,7 @@
    "views_total": 1018,
    "likes_total": 9,
    "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1018,
-    "estimatedMinutesWatched": 155,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 56.02,
-    "subscribersGained": 1,
-    "likes": 9,
-    "comments": 2,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "UgHve2TTVmc": {
    "titulo": "4 times, 1 vaga na Libertadores: quem leva? 👀 #brasileirao #shorts",
@@ -1304,7 +1304,7 @@
    "publicado": "2026-11-24T15:27:30Z",
    "privacidade": "public",
    "duracao": "PT30S",
-   "views_total": 674,
+   "views_total": 675,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1324,7 +1324,7 @@
    "publicado": "2026-11-23T15:14:17Z",
    "privacidade": "public",
    "duracao": "PT29S",
-   "views_total": 1264,
+   "views_total": 1265,
    "likes_total": 20,
    "comentarios_total": 3,
    "fonte": "data_api"
@@ -1494,7 +1494,7 @@
    "publicado": "2026-11-16T17:50:39Z",
    "privacidade": "public",
    "duracao": "PT38S",
-   "views_total": 1091,
+   "views_total": 1092,
    "likes_total": 15,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -1535,7 +1535,7 @@
    "privacidade": "public",
    "duracao": "PT39S",
    "views_total": 779,
-   "likes_total": 11,
+   "likes_total": 10,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -1545,7 +1545,7 @@
    "privacidade": "public",
    "duracao": "PT28S",
    "views_total": 1230,
-   "likes_total": 14,
+   "likes_total": 13,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -1555,7 +1555,7 @@
    "privacidade": "public",
    "duracao": "PT36S",
    "views_total": 1234,
-   "likes_total": 26,
+   "likes_total": 25,
    "comentarios_total": 2,
    "fonte": "data_api"
   },

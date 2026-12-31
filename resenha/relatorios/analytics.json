@@ -1,28 +1,16 @@
 {
- "gerado_em": "2026-12-30T18:27:17+00:00",
+ "gerado_em": "2026-12-31T18:46:20+00:00",
  "periodo": {
-  "startDate": "2026-12-02",
-  "endDate": "2026-12-29"
+  "startDate": "2026-12-03",
+  "endDate": "2026-12-30"
  },
  "canal": {
   "titulo": "Resenha FC",
-  "inscritos": "132",
-  "views_total": "105234",
-  "videos": "108"
+  "inscritos": "133",
+  "views_total": "106146",
+  "videos": "110"
  },
  "por_dia": [
-  {
-   "day": "2026-12-02",
-   "views": 2339,
-   "estimatedMinutesWatched": 375,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 58.41,
-   "likes": 29,
-   "comments": 3,
-   "shares": 0,
-   "subscribersGained": 3,
-   "subscribersLost": 0
-  },
   {
    "day": "2026-12-03",
    "views": 3230,
@@ -313,7 +301,7 @@
   },
   {
    "day": "2026-12-27",
-   "views": 1132,
+   "views": 1127,
    "estimatedMinutesWatched": 260,
    "averageViewDuration": 32,
    "averageViewPercentage": 98.01,
@@ -322,18 +310,30 @@
    "shares": 0,
    "subscribersGained": 3,
    "subscribersLost": 3
+  },
+  {
+   "day": "2026-12-28",
+   "views": 397,
+   "estimatedMinutesWatched": 73,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 46.42,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0
   }
  ],
  "total": [
   {
-   "views": 57698,
-   "estimatedMinutesWatched": 9767,
+   "views": 55751,
+   "estimatedMinutesWatched": 9465,
    "averageViewDuration": 18,
-   "averageViewPercentage": 64.13,
-   "likes": 819,
-   "comments": 36,
+   "averageViewPercentage": 64.19,
+   "likes": 792,
+   "comments": 33,
    "shares": 8,
-   "subscribersGained": 92,
+   "subscribersGained": 89,
    "subscribersLost": 18
   }
  ],
@@ -392,10 +392,10 @@
   },
   {
    "video": "57jHDz6AjG4",
-   "views": 1308,
-   "estimatedMinutesWatched": 227,
+   "views": 1310,
+   "estimatedMinutesWatched": 228,
    "averageViewDuration": 20,
-   "averageViewPercentage": 68.66,
+   "averageViewPercentage": 68.62,
    "likes": 25,
    "comments": 0,
    "shares": 0,
@@ -405,10 +405,10 @@
   },
   {
    "video": "2WfyAjpizFI",
-   "views": 1260,
-   "estimatedMinutesWatched": 206,
+   "views": 1262,
+   "estimatedMinutesWatched": 207,
    "averageViewDuration": 15,
-   "averageViewPercentage": 65.44,
+   "averageViewPercentage": 65.56,
    "likes": 18,
    "comments": 1,
    "shares": 0,
@@ -444,10 +444,10 @@
   },
   {
    "video": "YoH9Qkkp45Y",
-   "views": 1188,
+   "views": 1189,
    "estimatedMinutesWatched": 156,
    "averageViewDuration": 13,
-   "averageViewPercentage": 55.60000000000001,
+   "averageViewPercentage": 55.67999999999999,
    "likes": 17,
    "comments": 0,
    "shares": 0,
@@ -521,6 +521,19 @@
    "titulo": "Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts"
   },
   {
+   "video": "Ca9xYUxCwsI",
+   "views": 1134,
+   "estimatedMinutesWatched": 213,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 69.92,
+   "likes": 29,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo #shorts"
+  },
+  {
    "video": "gaX-XJzDkFA",
    "views": 1134,
    "estimatedMinutesWatched": 160,
@@ -532,19 +545,6 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shorts"
-  },
-  {
-   "video": "Ca9xYUxCwsI",
-   "views": 1133,
-   "estimatedMinutesWatched": 213,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 69.89,
-   "likes": 29,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo #shorts"
   },
   {
    "video": "zLiqPobQQR4",
@@ -587,10 +587,10 @@
   },
   {
    "video": "Sr18vsCoaYE",
-   "views": 1111,
+   "views": 1112,
    "estimatedMinutesWatched": 185,
    "averageViewDuration": 15,
-   "averageViewPercentage": 56.89999999999999,
+   "averageViewPercentage": 56.95,
    "likes": 13,
    "comments": 1,
    "shares": 1,
@@ -651,19 +651,6 @@
    "titulo": "Corinthians ainda pode ser REBAIXADO fora de campo 😳 #corinthians #shorts"
   },
   {
-   "video": "eich-0a0Bg4",
-   "views": 1078,
-   "estimatedMinutesWatched": 195,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 68.12,
-   "likes": 15,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Final da Copa do Brasil em JOGO ÚNICO pela 1ª vez 🏆 #copadobrasil #shorts"
-  },
-  {
    "video": "HgIFDuWRHwo",
    "views": 1073,
    "estimatedMinutesWatched": 139,
@@ -703,6 +690,19 @@
    "titulo": "Palmeiras FORA: o goleiro que parou o Verdão 😳 #palmeiras #shorts"
   },
   {
+   "video": "VfDmS5SagKw",
+   "views": 1056,
+   "estimatedMinutesWatched": 174,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 71.17,
+   "likes": 15,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz"
+  },
+  {
    "video": "Uz1fEuMplPs",
    "views": 1055,
    "estimatedMinutesWatched": 216,
@@ -729,19 +729,6 @@
    "titulo": "Brasileirão 2027: a 1ª rodada inteira, jogo por jogo 📅 #brasileirao"
   },
   {
-   "video": "VfDmS5SagKw",
-   "views": 1051,
-   "estimatedMinutesWatched": 173,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 71.13,
-   "likes": 15,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz"
-  },
-  {
    "video": "NDaRZ9JkHks",
    "views": 1048,
    "estimatedMinutesWatched": 149,
@@ -753,19 +740,6 @@
    "subscribersGained": 2,
    "subscribersLost": 0,
    "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos"
-  },
-  {
-   "video": "qHd_NldywgA",
-   "views": 1048,
-   "estimatedMinutesWatched": 240,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 78.13,
-   "likes": 16,
-   "comments": 3,
-   "shares": 1,
-   "subscribersGained": 2,
-   "subscribersLost": 0,
-   "titulo": "Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts"
   },
   {
    "video": "3ArdlPhszHE",
@@ -846,6 +820,19 @@
    "titulo": "O ex-Botafogo que o Fla queria decidiu o título 😳 #river #shorts"
   },
   {
+   "video": "iqRHfSRCHkE",
+   "views": 1021,
+   "estimatedMinutesWatched": 103,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 50.95,
+   "likes": 7,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Tite deixa o Botafogo após 11 jogos e 8 pontos 😳 #botafogo #shorts"
+  },
+  {
    "video": "i-1XX9ZFyk4",
    "views": 1020,
    "estimatedMinutesWatched": 132,
@@ -859,37 +846,11 @@
    "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts"
   },
   {
-   "video": "iqRHfSRCHkE",
-   "views": 1019,
-   "estimatedMinutesWatched": 102,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 50.75999999999999,
-   "likes": 7,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Tite deixa o Botafogo após 11 jogos e 8 pontos 😳 #botafogo #shorts"
-  },
-  {
-   "video": "0USrwxNe-MI",
-   "views": 1018,
-   "estimatedMinutesWatched": 155,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 56.02,
-   "likes": 9,
-   "comments": 2,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Quarta decide tudo: quem escapa do Z4? 😬 #brasileirao #shorts"
-  },
-  {
    "video": "XukThzBsA34",
-   "views": 1014,
-   "estimatedMinutesWatched": 190,
+   "views": 1015,
+   "estimatedMinutesWatched": 191,
    "averageViewDuration": 20,
-   "averageViewPercentage": 55.81,
+   "averageViewPercentage": 55.88000000000001,
    "likes": 20,
    "comments": 1,
    "shares": 0,
@@ -911,6 +872,19 @@
    "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts"
   },
   {
+   "video": "aOP3oGm6aTE",
+   "views": 998,
+   "estimatedMinutesWatched": 151,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 64.27,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Maior artilheiro do Corinthians no século: você sabe quem é? 🤔 #corinthians"
+  },
+  {
    "video": "ZhGuUnyVVTc",
    "views": 996,
    "estimatedMinutesWatched": 148,
@@ -924,30 +898,30 @@
    "titulo": "Mercado da bola 25/12: Palmeiras, Grêmio e Inter 🔁 #mercadodabola"
   },
   {
-   "video": "aOP3oGm6aTE",
-   "views": 951,
-   "estimatedMinutesWatched": 145,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 64.85,
-   "likes": 5,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "titulo": "Maior artilheiro do Corinthians no século: você sabe quem é? 🤔 #corinthians"
-  },
-  {
    "video": "i4YlvRVj4TY",
-   "views": 941,
-   "estimatedMinutesWatched": 243,
-   "averageViewDuration": 31,
-   "averageViewPercentage": 75.7,
+   "views": 956,
+   "estimatedMinutesWatched": 247,
+   "averageViewDuration": 30,
+   "averageViewPercentage": 75.45,
    "likes": 8,
    "comments": 1,
    "shares": 0,
-   "subscribersGained": 4,
+   "subscribersGained": 5,
    "subscribersLost": 0,
    "titulo": "Mercado da bola 26/12: Gabigol, Vasco e Botafogo 🔁 #mercadodabola"
+  },
+  {
+   "video": "qHd_NldywgA",
+   "views": 951,
+   "estimatedMinutesWatched": 225,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 79.48,
+   "likes": 16,
+   "comments": 2,
+   "shares": 1,
+   "subscribersGained": 2,
+   "subscribersLost": 0,
+   "titulo": "Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts"
   },
   {
    "video": "xpLF2vJeRuU",
@@ -987,38 +961,64 @@
    "subscribersGained": 1,
    "subscribersLost": 0,
    "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol"
+  },
+  {
+   "video": "DCh2I04atN8",
+   "views": 681,
+   "estimatedMinutesWatched": 89,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 84.28,
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Nome de verdade dos craques (Parte 2): Neymar, Gabigol, Vini Jr. 🪪 #futebol"
+  },
+  {
+   "video": "a6gjrVmOEHs",
+   "views": 483,
+   "estimatedMinutesWatched": 115,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 102.58,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "titulo": "Mercado da bola 27/12: Kanu, Lyncon e Nuno Moreira 🔁 #mercadodabola"
   }
  ],
  "origem_trafego": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 54611,
-   "estimatedMinutesWatched": 9137
+   "views": 52750,
+   "estimatedMinutesWatched": 8837
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2775,
-   "estimatedMinutesWatched": 438
+   "views": 2681,
+   "estimatedMinutesWatched": 426
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 136,
-   "estimatedMinutesWatched": 27
+   "views": 135,
+   "estimatedMinutesWatched": 30
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 62,
-   "estimatedMinutesWatched": 9
+   "views": 72,
+   "estimatedMinutesWatched": 13
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 51,
+   "views": 47,
    "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 27,
-   "estimatedMinutesWatched": 119
+   "views": 30,
+   "estimatedMinutesWatched": 123
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
