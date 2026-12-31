@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc114 — giro do mercado 31/12 (edição neon). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,4];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Quem está saindo e quem está chegando no mercado da bola? Corinthians e Botafogo estão nas notícias.", "chegando"], ["O Corinthians negocia a venda do atacante Gui Negão ao Erzurumspor, da Turquia, segundo o Lance e a Gazeta Esportiva. Não é oficial.", "negocia"], ["O Botafogo acertou o empréstimo do lateral argentino Benedetti, do Estudiantes, segundo o Lance e o Diário do Rio. Também não é oficial.", "acertou"], ["E já é oficial: o Botafogo anunciou o volante Jair, ex-Vasco, com contrato até o fim de dois mil e vinte e oito.", "oficial"]];
+usarEdicao('neon');
+const BUG='MERCADO · 31/12';
+function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(47,107,255,.3)');}veuLeve();bugTV(BUG);manchete('MERCADO DA BOLA',380,p(u,0,.12),K.am,124);manchete('3 MOVIMENTOS',540,p(u,.08,.22),K.giz,100);
+  escudo('cor',W/2-170,860,170,p(u,.3,.45));escudo('bot',W/2+170,860,170,p(u,.38,.53));}
+function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('gn1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('gn2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('GUI NEGÃO VAI EMBORA?',370,p(u,0,.12),K.am,100);transferencia('cor','erz','Gui Negão',760,p(u,.08,.5),t,'NEGOCIA');}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('bn1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('bn2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('LATERAL NOVO NO BOTAFOGO?',370,p(u,0,.12),K.am,92);transferencia('est','bot','Benedetti',760,p(u,.08,.5),t,'EMPRÉSTIMO');}
+function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('jr1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('jr2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('JAIR É DO BOTAFOGO',370,p(u,0,.12),K.am,100);transferencia('vas','bot','Jair',760,p(u,.08,.5),t,'OFICIAL');}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}escudo('vas',W/2-280,1010,170,p(u,0,.1));escudo('bot',W/2,1010,170,p(u,.05,.15));escudo('cor',W/2+280,1010,170,p(u,.1,.2));fechoLeve(t,u,'JAIR VAI AJUDAR?');rodape();};
+iniciarPecas(["gn1","gn2","bn1","bn2","jr1","jr2","cor","bot","vas","erz","est"]);
+</script></body></html>
