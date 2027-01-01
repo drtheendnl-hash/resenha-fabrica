@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc116 — estaduais 2027, formato gráfico (edição tv). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,1,2,3];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Já sabe quando começa o estadual do seu time? O Mineiro abre neste domingo, dia três de janeiro.", "quando"], ["O Paulistão começa no sábado, dia nove: o Corinthians recebe o Novorizontino às dezesseis horas, e o Palmeiras visita o Capivariano às vinte e trinta.", "sábado"], ["No domingo, o Santos recebe o Guarani às dezesseis horas, e o São Paulo enfrenta o Mirassol às vinte e trinta.", "domingo"], ["E o Carioca só começa na quarta, dia treze de janeiro. As datas podem mudar.", "treze"]];
+usarEdicao('tv');
+const BUG='ESTADUAIS 2027';
+function c0(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV(BUG);manchete('ESTADUAIS 2027',400,p(u,0,.12),K.am,130);manchete('MINEIRO ABRE DIA 3',580,p(u,.1,.25),K.giz,84);
+  escudo('cru',W/2-150,900,190,p(u,.3,.45));escudo('cam',W/2+150,900,190,p(u,.38,.53));}
+function c1(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV('PAULISTÃO · SÁBADO 9/01');manchete('SÁBADO · 9/01',360,p(u,0,.1),K.am,110);
+  rodadaCards([['cor','CORINTHIANS','nvz','NOVORIZONTINO'],['cpv','CAPIVARIANO','pal','PALMEIRAS']],620,u,170);}
+function c2(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV('PAULISTÃO · DOMINGO 10/01');manchete('DOMINGO · 10/01',360,p(u,0,.1),K.am,110);
+  rodadaCards([['san','SANTOS','gua','GUARANI'],['sao','SÃO PAULO','mir','MIRASSOL']],620,u,170);}
+function c3(t,l,u){if(!temVideo())fundo(t,'rgba(47,107,255,.3)');veuLeve();bugTV('CARIOCA');manchete('CARIOCA · 13/01',400,p(u,0,.12),K.am,110);manchete('QUARTA-FEIRA',560,p(u,.1,.25),K.giz,84);
+  escudo('fla',W/2-330,900,160,p(u,.3,.42));escudo('vas',W/2-110,900,160,p(u,.36,.48));escudo('bot',W/2+110,900,160,p(u,.42,.54));escudo('flu',W/2+330,900,160,p(u,.48,.6));}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){if(!temVideo())fundo(t,'rgba(255,65,51,.35)');escudo('cor',W/2-280,1010,170,p(u,0,.1));escudo('pal',W/2,1010,170,p(u,.05,.15));escudo('san',W/2+280,1010,170,p(u,.1,.2));fechoLeve(t,u,'QUAL ESTREIA VOCÊ NÃO PERDE?');rodape();};
+iniciarPecas(["cor","pal","sao","fla","vas","bot","flu","cam","cru","nvz","cpv","san","gua","mir"]);
+</script></body></html>
