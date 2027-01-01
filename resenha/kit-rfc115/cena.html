@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../base.js"></script><script src="../pecas.js"></script>
+<script>
+// rfc115 — giro do mercado 01/01 (edição raiz). Fontes no monta.py.
+const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
+const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
+const IMP=/*IMP*/[]/*FIMIMP*/;
+const VIDSEG=[0,4];
+const FOTOS=[];
+const TRANS=["corte", "corte", "corte", "corte"];
+window.PUNCH=false;
+window.LEG_Y=()=>1230;
+const LEG=[["Quem chega e quem volta no mercado da bola? Botafogo e Flamengo estão nas notícias.", "volta"], ["É oficial: o Botafogo anunciou o atacante Túlio Eduardo, de vinte e dois anos, ex-Chapecoense, com contrato até dezembro de dois mil e trinta.", "oficial"], ["O Cruzeiro oficializou a saída do lateral Matías Viña, que volta ao Flamengo, segundo o Lance e a Gazeta Esportiva.", "volta"], ["E o Botafogo está de olho no meia Crystopher, destaque do CRB, segundo o Lance e o TNH1. Ainda não há proposta oficial.", "olho"]];
+usarEdicao('raiz');
+const BUG='MERCADO · 01/01';
+function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(47,107,255,.3)');}veuLeve();bugTV(BUG);manchete('MERCADO DA BOLA',380,p(u,0,.12),K.am,124);manchete('3 MOVIMENTOS',540,p(u,.08,.22),K.giz,100);
+  escudo('bot',W/2-170,860,170,p(u,.3,.45));escudo('fla',W/2+170,860,170,p(u,.38,.53));}
+function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('tl1',uu,{z0:1,z1:1.06})],[.55,uu=>fotoInteira('tl2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('TÚLIO É DO BOTAFOGO',370,p(u,0,.12),K.am,100);transferencia('cha','bot','Túlio Eduardo',760,p(u,.08,.5),t,'OFICIAL');}
+function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('vn1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoCheia('vn1',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV(BUG);manchete('VIÑA VOLTA AO FLA',370,p(u,0,.12),K.am,100);transferencia('cru','fla','Matías Viña',760,p(u,.08,.5),t,'OFICIAL');}
+function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('cy1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoCheia('cy1',uu,{z0:1.05,z1:1.15})]]);veuLeve();bugTV(BUG);manchete('MEIA NA MIRA DO BOTAFOGO',370,p(u,0,.12),K.am,90);transferencia('boa','bot','Crystopher',760,p(u,.08,.5),t,'INTERESSE');}
+const CENAS=[c0,c1,c2,c3];
+cenaCTA=function(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}escudo('fla',W/2-280,1010,170,p(u,0,.1));escudo('bot',W/2,1010,170,p(u,.05,.15));escudo('cru',W/2+280,1010,170,p(u,.1,.2));fechoLeve(t,u,'QUEM RENDE MAIS?');rodape();};
+iniciarPecas(["tl1","tl2","vn1","cy1","bot","fla","cru","cha","boa"]);
+</script></body></html>
