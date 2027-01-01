@@ -1,21 +1,23 @@
 {
- "gerado_em": "2026-12-31T18:46:20+00:00",
+ "gerado_em": "2027-01-01T18:52:04+00:00",
  "nivel": "analytics",
  "canal": {
   "titulo": "Resenha FC",
   "inscritos": "133",
-  "views_total": "106146",
+  "views_total": "107587",
   "videos": "110"
  },
- "avisos": [],
+ "avisos": [
+  "por_video: HttpError: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&metrics=views%2CestimatedMinutesWatched%2CaverageViewDur"
+ ],
  "videos": {
   "CvOCJGKUdOM": {
    "titulo": "Quem foi o garçom do Brasileirão 2026? Quiz de 5 segundos ⏱️ #brasileirao",
    "publicado": "2026-12-30T21:30:14Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 994,
-   "likes_total": 11,
+   "views_total": 1061,
+   "likes_total": 12,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -24,8 +26,8 @@
    "publicado": "2026-12-30T13:30:29Z",
    "privacidade": "public",
    "duracao": "PT36S",
-   "views_total": 821,
-   "likes_total": 7,
+   "views_total": 973,
+   "likes_total": 9,
    "comentarios_total": 0,
    "fonte": "data_api"
   },
@@ -34,7 +36,7 @@
    "publicado": "2026-12-29T13:30:03Z",
    "privacidade": "public",
    "duracao": "PT37S",
-   "views_total": 821,
+   "views_total": 829,
    "likes_total": 4,
    "comentarios_total": 0,
    "fonte": "data_api"
@@ -47,17 +49,7 @@
    "views_total": 680,
    "likes_total": 8,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 681,
-    "estimatedMinutesWatched": 89,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 84.28,
-    "subscribersGained": 1,
-    "likes": 8,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "a6gjrVmOEHs": {
    "titulo": "Mercado da bola 27/12: Kanu, Lyncon e Nuno Moreira 🔁 #mercadodabola",
@@ -67,57 +59,27 @@
    "views_total": 509,
    "likes_total": 4,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 483,
-    "estimatedMinutesWatched": 115,
-    "averageViewDuration": 33,
-    "averageViewPercentage": 102.58,
-    "subscribersGained": 1,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "aOP3oGm6aTE": {
    "titulo": "Maior artilheiro do Corinthians no século: você sabe quem é? 🤔 #corinthians",
    "publicado": "2026-12-26T21:30:05Z",
    "privacidade": "public",
    "duracao": "PT22S",
-   "views_total": 1002,
+   "views_total": 1004,
    "likes_total": 5,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 998,
-    "estimatedMinutesWatched": 151,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 64.27,
-    "subscribersGained": 1,
-    "likes": 5,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "i4YlvRVj4TY": {
    "titulo": "Mercado da bola 26/12: Gabigol, Vasco e Botafogo 🔁 #mercadodabola",
    "publicado": "2026-12-26T13:30:30Z",
    "privacidade": "public",
    "duracao": "PT41S",
-   "views_total": 957,
+   "views_total": 958,
    "likes_total": 8,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 956,
-    "estimatedMinutesWatched": 247,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 75.45,
-    "subscribersGained": 5,
-    "likes": 8,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "3c9BA3sUhhM": {
    "titulo": "O nome de verdade desses craques (Parte 1) 🪪 #futebol",
@@ -127,17 +89,7 @@
    "views_total": 764,
    "likes_total": 10,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 761,
-    "estimatedMinutesWatched": 90,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 80.76,
-    "subscribersGained": 1,
-    "likes": 10,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "0MuTGRPoTYE": {
    "titulo": "Boxing Day amanhã: os 7 jogos e horários da Premier League ⚽ #premierleague",
@@ -167,17 +119,7 @@
    "views_total": 997,
    "likes_total": 9,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 996,
-    "estimatedMinutesWatched": 148,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 62.45,
-    "subscribersGained": 1,
-    "likes": 9,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "VfDmS5SagKw": {
    "titulo": "QUIZ: quem foi o artilheiro do Brasileirão 2026? ⏱️ #quiz",
@@ -187,17 +129,7 @@
    "views_total": 1058,
    "likes_total": 15,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1056,
-    "estimatedMinutesWatched": 174,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 71.17,
-    "subscribersGained": 2,
-    "likes": 15,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "prBIvigEpjY": {
    "titulo": "Mercado da bola 24/12: Palmeiras, Santos e Grêmio 🔁 #mercadodabola",
@@ -207,17 +139,7 @@
    "views_total": 785,
    "likes_total": 7,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 787,
-    "estimatedMinutesWatched": 185,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 94.29,
-    "subscribersGained": 1,
-    "likes": 7,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "udcI9XfZ6m0": {
    "titulo": "Brasileirão 2027: a 1ª rodada inteira, jogo por jogo 📅 #brasileirao",
@@ -227,17 +149,7 @@
    "views_total": 1055,
    "likes_total": 17,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1055,
-    "estimatedMinutesWatched": 208,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 88.82,
-    "subscribersGained": 2,
-    "likes": 17,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "pWeWLNJfrJA": {
    "titulo": "Mercado da bola: Grêmio, São Paulo e Palmeiras se mexem 🔁 #mercadodabola",
@@ -247,17 +159,7 @@
    "views_total": 1040,
    "likes_total": 5,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1039,
-    "estimatedMinutesWatched": 188,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 86.65,
-    "subscribersGained": 1,
-    "likes": 5,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "NDaRZ9JkHks": {
    "titulo": "Neymar fica no Santos até o fim de 2027 ✍️ #neymar #santos",
@@ -267,37 +169,17 @@
    "views_total": 1049,
    "likes_total": 23,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1048,
-    "estimatedMinutesWatched": 149,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 68.16,
-    "subscribersGained": 2,
-    "likes": 23,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "Wy5K7TewNQA": {
    "titulo": "Alysson faz 2 e o Aston Villa vence o Chelsea 🔥 #alysson",
    "publicado": "2026-12-22T10:21:56Z",
    "privacidade": "public",
    "duracao": "PT25S",
-   "views_total": 1097,
+   "views_total": 1098,
    "likes_total": 15,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1096,
-    "estimatedMinutesWatched": 149,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 57.25,
-    "subscribersGained": 0,
-    "likes": 15,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "SpBE1OqCPnQ": {
    "titulo": "Raphinha faz 2 em 6 minutos e o Barça vence com 10 🔥 #raphinha",
@@ -347,17 +229,7 @@
    "views_total": 869,
    "likes_total": 6,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 869,
-    "estimatedMinutesWatched": 88,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 64.82,
-    "subscribersGained": 0,
-    "likes": 6,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "7wX8NGfTf_4": {
    "titulo": "Milan pode pagar até 80 milhões de euros por Endrick 💰 #endrick",
@@ -367,17 +239,7 @@
    "views_total": 1031,
    "likes_total": 26,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1031,
-    "estimatedMinutesWatched": 151,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 67.89,
-    "subscribersGained": 2,
-    "likes": 26,
-    "comments": 0,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "q9Eubchg2Fc": {
    "titulo": "Richarlison pede pra jogar no Vasco 👀 #vasco #shorts",
@@ -387,17 +249,7 @@
    "views_total": 1173,
    "likes_total": 12,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1173,
-    "estimatedMinutesWatched": 193,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 60.03000000000001,
-    "subscribersGained": 1,
-    "likes": 12,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "Fm-n0y-t6WY": {
    "titulo": "Palmeiras sobe a oferta por Danilo: 20 milhões de euros 💰 #palmeiras",
@@ -407,17 +259,7 @@
    "views_total": 1093,
    "likes_total": 10,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1091,
-    "estimatedMinutesWatched": 143,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 64.56,
-    "subscribersGained": 0,
-    "likes": 11,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "geH_jvRBloY": {
    "titulo": "Faltam 15 dias e Neymar ainda não renovou 😳 #santos #shorts",
@@ -427,17 +269,7 @@
    "views_total": 1232,
    "likes_total": 19,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1231,
-    "estimatedMinutesWatched": 192,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 65.88,
-    "subscribersGained": 3,
-    "likes": 19,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "2WfyAjpizFI": {
    "titulo": "Quem tirou o Palmeiras não segurou o PSG 🏆 #psg #shorts",
@@ -447,17 +279,7 @@
    "views_total": 1264,
    "likes_total": 18,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1262,
-    "estimatedMinutesWatched": 207,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 65.56,
-    "subscribersGained": 3,
-    "likes": 18,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "CrNv91XjYyM": {
    "titulo": "Reviravolta: saída de Yuri Alberto é suspensa 😳 #corinthians #shorts",
@@ -467,17 +289,7 @@
    "views_total": 1072,
    "likes_total": 20,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1071,
-    "estimatedMinutesWatched": 158,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 65.98,
-    "subscribersGained": 0,
-    "likes": 20,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "sBGwr17CIc4": {
    "titulo": "Quem eliminou o Palmeiras encara o PSG amanhã 😬 #psg #shorts",
@@ -487,17 +299,7 @@
    "views_total": 1343,
    "likes_total": 15,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1342,
-    "estimatedMinutesWatched": 224,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 54.7,
-    "subscribersGained": 3,
-    "likes": 15,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "24XvMcStWps": {
    "titulo": "Bruno Guimarães marca e o Arsenal goleia o Bournemouth 😳 #arsenal #shorts",
@@ -507,17 +309,7 @@
    "views_total": 1001,
    "likes_total": 11,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1001,
-    "estimatedMinutesWatched": 98,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 40.27,
-    "subscribersGained": 1,
-    "likes": 11,
-    "comments": 0,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "HJD61u4nrcY": {
    "titulo": "Golaço de Vini Jr. e o Real mete 5 no Osasuna 😳 #realmadrid #shorts",
@@ -527,17 +319,7 @@
    "views_total": 1032,
    "likes_total": 16,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1032,
-    "estimatedMinutesWatched": 117,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 53.63,
-    "subscribersGained": 4,
-    "likes": 16,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "HgIFDuWRHwo": {
    "titulo": "Inter escolhe o técnico: Jair Ventura 😳 #internacional #shorts",
@@ -547,17 +329,7 @@
    "views_total": 1074,
    "likes_total": 9,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1073,
-    "estimatedMinutesWatched": 139,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 56.58,
-    "subscribersGained": 2,
-    "likes": 9,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "YoH9Qkkp45Y": {
    "titulo": "Gabriel Jesus sai do banco e mete 2 pelo Barça 😳 #barcelona #shorts",
@@ -567,17 +339,7 @@
    "views_total": 1189,
    "likes_total": 17,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1189,
-    "estimatedMinutesWatched": 156,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 55.67999999999999,
-    "subscribersGained": 3,
-    "likes": 17,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "2moXjn0L4lE": {
    "titulo": "Justiça libera Yuri Alberto do Corinthians 😳 #corinthians #shorts",
@@ -587,17 +349,7 @@
    "views_total": 1142,
    "likes_total": 11,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1141,
-    "estimatedMinutesWatched": 173,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 67.43,
-    "subscribersGained": 1,
-    "likes": 11,
-    "comments": 1,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "HBarVzKAFcg": {
    "titulo": "O ex-Botafogo que o Fla queria decidiu o título 😳 #river #shorts",
@@ -607,17 +359,7 @@
    "views_total": 1028,
    "likes_total": 13,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1026,
-    "estimatedMinutesWatched": 140,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 54.49,
-    "subscribersGained": 0,
-    "likes": 13,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "gaX-XJzDkFA": {
    "titulo": "Ganso deixa o Flu após 341 jogos. E agora, Santos? 😳 #fluminense #shorts",
@@ -627,17 +369,7 @@
    "views_total": 1135,
    "likes_total": 20,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1134,
-    "estimatedMinutesWatched": 160,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 70.07,
-    "subscribersGained": 1,
-    "likes": 20,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "yIJ4OLGNyns": {
    "titulo": "Palmeiras FORA: o goleiro que parou o Verdão 😳 #palmeiras #shorts",
@@ -647,17 +379,7 @@
    "views_total": 1064,
    "likes_total": 9,
    "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1063,
-    "estimatedMinutesWatched": 220,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 66.83,
-    "subscribersGained": 0,
-    "likes": 9,
-    "comments": 3,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "zLiqPobQQR4": {
    "titulo": "Flamengo contrata o técnico que ele ELIMINOU 😳 #flamengo #shorts",
@@ -667,17 +389,7 @@
    "views_total": 1120,
    "likes_total": 22,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1119,
-    "estimatedMinutesWatched": 171,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 60.95,
-    "subscribersGained": 1,
-    "likes": 22,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "sNjeC0SNM_8": {
    "titulo": "Palmeiras pega os \"BRASILEIROS\" da África amanhã 😳 #palmeiras #shorts",
@@ -687,17 +399,7 @@
    "views_total": 1116,
    "likes_total": 11,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1115,
-    "estimatedMinutesWatched": 190,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 52.35999999999999,
-    "subscribersGained": 0,
-    "likes": 11,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "kJlsMQRlhtw": {
    "titulo": "Corinthians ainda pode ser REBAIXADO fora de campo 😳 #corinthians #shorts",
@@ -707,17 +409,7 @@
    "views_total": 1080,
    "likes_total": 17,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1080,
-    "estimatedMinutesWatched": 181,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 67.12,
-    "subscribersGained": 3,
-    "likes": 17,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "57jHDz6AjG4": {
    "titulo": "Real meteu 4 no Arsenal com Vini no BANCO 😳 #realmadrid #shorts",
@@ -727,17 +419,7 @@
    "views_total": 1310,
    "likes_total": 25,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1310,
-    "estimatedMinutesWatched": 228,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 68.62,
-    "subscribersGained": 3,
-    "likes": 25,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "Ca9xYUxCwsI": {
    "titulo": "Flamengo campeão está SEM técnico 😳 #flamengo #shorts",
@@ -747,17 +429,7 @@
    "views_total": 1135,
    "likes_total": 29,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1134,
-    "estimatedMinutesWatched": 213,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 69.92,
-    "subscribersGained": 2,
-    "likes": 29,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "aia3x2YWqrg": {
    "titulo": "Palmeiras 2x1 Toluca, versão resenha 😂 #palmeiras #shorts",
@@ -767,17 +439,7 @@
    "views_total": 1095,
    "likes_total": 22,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1095,
-    "estimatedMinutesWatched": 216,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 54.02,
-    "subscribersGained": 2,
-    "likes": 22,
-    "comments": 1,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "XukThzBsA34": {
    "titulo": "Palmeiras vence o Toluca e está a um jogo da final 😮 #palmeiras #shorts",
@@ -787,17 +449,7 @@
    "views_total": 1015,
    "likes_total": 20,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1015,
-    "estimatedMinutesWatched": 191,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 55.88000000000001,
-    "subscribersGained": 1,
-    "likes": 20,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "iqRHfSRCHkE": {
    "titulo": "Tite deixa o Botafogo após 11 jogos e 8 pontos 😳 #botafogo #shorts",
@@ -807,17 +459,7 @@
    "views_total": 1021,
    "likes_total": 7,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1021,
-    "estimatedMinutesWatched": 103,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 50.95,
-    "subscribersGained": 1,
-    "likes": 7,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "Sr18vsCoaYE": {
    "titulo": "A final da Copa do Brasil, versão resenha 😂 Palmeiras 2x1 Grêmio #palmeiras #shorts",
@@ -827,17 +469,7 @@
    "views_total": 1112,
    "likes_total": 13,
    "comentarios_total": 2,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1112,
-    "estimatedMinutesWatched": 185,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 56.95,
-    "subscribersGained": 8,
-    "likes": 13,
-    "comments": 1,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "-llyaHJ-IJM": {
    "titulo": "Palmeiras x Toluca amanhã: se perder, acabou 😬 #palmeiras #shorts",
@@ -847,17 +479,7 @@
    "views_total": 2132,
    "likes_total": 40,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 2132,
-    "estimatedMinutesWatched": 500,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 62.21,
-    "subscribersGained": 3,
-    "likes": 40,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "Uz1fEuMplPs": {
    "titulo": "Goleiro pegou 3 pênaltis e o Brasil CAIU 😳 #selecaobrasileira #shorts",
@@ -867,17 +489,7 @@
    "views_total": 1055,
    "likes_total": 16,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1055,
-    "estimatedMinutesWatched": 216,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 57.550000000000004,
-    "subscribersGained": 1,
-    "likes": 16,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "5Iu8uKFszRc": {
    "titulo": "Palmeiras x Toluca amanhã: se perder, acabou 😬 #palmeiras #shorts",
@@ -917,17 +529,7 @@
    "views_total": 1047,
    "likes_total": 14,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1047,
-    "estimatedMinutesWatched": 202,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 77.33,
-    "subscribersGained": 3,
-    "likes": 15,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "4HnakTfubl8": {
    "titulo": "Palmeiras PENTA da Copa do Brasil: 2 x 1 no Grêmio 🏆 #copadobrasil #shorts",
@@ -937,17 +539,7 @@
    "views_total": 1158,
    "likes_total": 34,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1158,
-    "estimatedMinutesWatched": 204,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 67.83,
-    "subscribersGained": 1,
-    "likes": 34,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "mtYBGJl2ntM": {
    "titulo": "Pra pegar o PSG, o Palmeiras precisa ganhar 2 jogos 🌍 #palmeiras #shorts",
@@ -957,17 +549,7 @@
    "views_total": 1156,
    "likes_total": 13,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1156,
-    "estimatedMinutesWatched": 206,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 69.6,
-    "subscribersGained": 2,
-    "likes": 14,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "F5SAsijwG8A": {
    "titulo": "Final é amanhã: Palmeiras pode alcançar o Grêmio 🏆 #copadobrasil #shorts",
@@ -977,17 +559,7 @@
    "views_total": 1375,
    "likes_total": 15,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1375,
-    "estimatedMinutesWatched": 274,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 80.42,
-    "subscribersGained": 1,
-    "likes": 15,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "J0yGGDbSoXo": {
    "titulo": "Neymar LIGOU pro Ganso: volta ao Santos? 📞 #santos #shorts",
@@ -997,17 +569,7 @@
    "views_total": 1151,
    "likes_total": 18,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1151,
-    "estimatedMinutesWatched": 205,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 58.86,
-    "subscribersGained": 0,
-    "likes": 19,
-    "comments": 0,
-    "shares": 2
-   }
+   "fonte": "data_api"
   },
   "YIVNESd4oPg": {
    "titulo": "Galo empata aos 48 e leva o título nos pênaltis 😱 #sub20 #shorts",
@@ -1017,17 +579,7 @@
    "views_total": 1196,
    "likes_total": 11,
    "comentarios_total": 2,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1196,
-    "estimatedMinutesWatched": 131,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 51.95000000000001,
-    "subscribersGained": 4,
-    "likes": 12,
-    "comments": 3,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "i-1XX9ZFyk4": {
    "titulo": "Final da Copa do Brasil vale R$ 78 MILHÕES 💰 #copadobrasil #shorts",
@@ -1037,17 +589,7 @@
    "views_total": 1020,
    "likes_total": 13,
    "comentarios_total": 1,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1020,
-    "estimatedMinutesWatched": 132,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 60.64000000000001,
-    "subscribersGained": 3,
-    "likes": 13,
-    "comments": 1,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "BOwSNByDBxM": {
    "titulo": "Samuel Lino é o craque do Brasileirão 2026 🏆 #flamengo #shorts",
@@ -1057,17 +599,7 @@
    "views_total": 1032,
    "likes_total": 20,
    "comentarios_total": 2,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1032,
-    "estimatedMinutesWatched": 175,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 52.55,
-    "subscribersGained": 2,
-    "likes": 20,
-    "comments": 3,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "XhYKjfetzZU": {
    "titulo": "Grêmio já está nos GRUPOS da Libertadores 2027 🤯 #gremio #shorts",
@@ -1077,17 +609,7 @@
    "views_total": 1118,
    "likes_total": 13,
    "comentarios_total": 0,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1115,
-    "estimatedMinutesWatched": 174,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 66.04,
-    "subscribersGained": 0,
-    "likes": 13,
-    "comments": 0,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "stItVYvtM4o": {
    "titulo": "Brasileirão terminou com DOIS artilheiros 😳 #brasileirao #shorts",
@@ -1097,17 +619,7 @@
    "views_total": 1338,
    "likes_total": 20,
    "comentarios_total": 4,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 1338,
-    "estimatedMinutesWatched": 305,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 73.11,
-    "subscribersGained": 1,
-    "likes": 20,
-    "comments": 4,
-    "shares": 0
-   }
+   "fonte": "data_api"
   },
   "qHd_NldywgA": {
    "titulo": "Botafogo e Inter REBAIXADOS na mesma noite 😱 #brasileirao #shorts",
@@ -1117,17 +629,7 @@
    "views_total": 1048,
    "likes_total": 16,
    "comentarios_total": 3,
-   "fonte": "data_api",
-   "analytics_28d": {
-    "views": 951,
-    "estimatedMinutesWatched": 225,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 79.48,
-    "subscribersGained": 2,
-    "likes": 16,
-    "comments": 2,
-    "shares": 1
-   }
+   "fonte": "data_api"
   },
   "eich-0a0Bg4": {
    "titulo": "Final da Copa do Brasil em JOGO ÚNICO pela 1ª vez 🏆 #copadobrasil #shorts",
@@ -1244,7 +746,7 @@
    "publicado": "2026-11-27T22:07:21Z",
    "privacidade": "public",
    "duracao": "PT37S",
-   "views_total": 994,
+   "views_total": 995,
    "likes_total": 20,
    "comentarios_total": 1,
    "fonte": "data_api"
