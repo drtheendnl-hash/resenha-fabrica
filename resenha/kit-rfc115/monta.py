@@ -5,7 +5,7 @@ Fontes (lidas em 01/01/2027, madrugada; todas 2026):
   - Matías Viña (Cruzeiro → volta ao Flamengo), saída OFICIALIZADA pelo Cruzeiro em 29/12: Lance 29/12 (https://www.lance.com.br/futebol-nacional/cruzeiro-confirma-saida-de-matias-vina-que-volta-ao-flamengo.html); Gazeta Esportiva 29/12 (https://www.gazetaesportiva.com/times/cruzeiro/cruzeiro-oficializa-saida-de-vina-que-retorna-ao-flamengo/); Tupi (https://www.tupi.fm/esportes/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo/). A fala NÃO diz que o Flamengo já anunciou.
   - Crystopher (meia, dono Boavista-RJ, destaque do CRB em 2026), INTERESSE do Botafogo, SEM proposta oficial: Lance 28/12 11h31 (https://www.lance.com.br/botafogo/botafogo-intensifica-interesse-em-crystopher-destaque-do-crb-na-serie-b.html); TNH1 24/12 15h32 (https://www.tnh1.com.br/noticia/nid/botafogo-e-sport-entram-na-disputa-com-inter-por-crystopher-ex-crb/). Observação ao revisor: valores divergem entre as matérias (R$ 1,2 mi por 70%, R$ 1,3 mi, cerca de R$ 3 mi); a fala NÃO usa valores nem cita o Inter.
   - NÃO usados: Lucas Barbosa/Palmeiras (já no rfc096, sem fato novo), Gui Negão/Benedetti/Jair (rfc114), Klauss/Adson/André (rfc112), Mosquera/Vasco (fontes discordam: CNN e Itatiaia dizem assinado em 22/12; NetVasco de 29/12 diz que chega em 02/01 para assinar).
-  - Fotos conferidas à mão em 01/01 (baixadas e vistas): Lance e Tupi (Túlio, arte oficial do Botafogo), Tupi (Viña, treino do Flamengo), Lance (Crystopher, CRB, foto Francisco Cedrim).
+  - Fotos conferidas à mão em 01/01 (baixadas e vistas): Lance e Tupi (Túlio, arte oficial do Botafogo), Diário de Pernambuco 08/2026 (Túlio, Chapecoense), Tupi (Viña, treino do Flamengo). Crystopher SEM foto: a matéria do Lance não tem o nome no título (trava falha) e a do TNH1 é foto de dois jogadores; cena com clipe de banco + escudos.
 """
 import json, pathlib, sys
 
@@ -27,16 +27,17 @@ CFG = {
   "tl1": {"materia": ["https://www.lance.com.br/botafogo/botafogo-anuncia-tulio-eduardo-ex-chapecoense-como-reforco-para-2027.html"], "exigir": ["túlio", "tulio"]},
   "tl2": {"materia": ["https://www.tupi.fm/esportes/botafogo-oficializa-a-contratacao-de-tulio-eduardo-destaque-da-chapecoense/"], "exigir": ["túlio", "tulio"]},
   "vn1": {"materia": ["https://www.tupi.fm/esportes/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo/"], "exigir": ["viña", "vina"]},
-  "cy1": {"materia": ["https://www.lance.com.br/botafogo/botafogo-intensifica-interesse-em-crystopher-destaque-do-crb-na-serie-b.html"], "exigir": ["crystopher"]}
+  "tl3": {"materia": ["https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/08/11721136-ex-santa-cruz-tulio-eduardo-vive-recomeco-na-carreira-apos-gol-na-serie-a.html"], "exigir": ["túlio", "tulio", "eduardo"]}
  },
  "clipes": {
   "0": {"buscas": [{"q": "soccer stadium night lights", "exigir": ["stadium", "football", "soccer"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:estadio"]},
+  "3": {"buscas": [{"q": "soccer goal net close up", "exigir": ["soccer", "football", "goal"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:bola"]},
   "4": {"buscas": [{"q": "soccer ball grass field", "exigir": ["soccer", "football", "ball"], "excluir": ["fans", "crowd", "flag", "people"]}], "reserva": ["mixkit:bola"]}
  },
  "cta": {"tipo": "pergunta", "fala": "Quem rende mais em dois mil e vinte e sete: Túlio Eduardo ou Viña? Comenta o nome aí."},
  "publicar": {
   "titulo": "Mercado da bola 01/01: Túlio Eduardo, Viña e Crystopher 🔁 #mercadodabola",
-  "descricao": "Giro do mercado da bola (01/01/2027): o Botafogo anunciou oficialmente o atacante Túlio Eduardo, ex-Chapecoense, com contrato até dezembro de 2030; o Cruzeiro oficializou a saída do lateral Matías Viña, que volta ao Flamengo (segundo Lance e Gazeta Esportiva); e o Botafogo está de olho no meia Crystopher, destaque do CRB, ainda sem proposta oficial (segundo Lance e TNH1).\n\nQuem rende mais em 2027: Túlio Eduardo ou Viña? Comenta o nome 👇\n\nFontes: Lance!, Super Rádio Tupi, Gazeta Esportiva e TNH1 (24 a 30/12/2026).\nFotos: Lance! (fotos: Divulgação e Francisco Cedrim) e Super Rádio Tupi (Divulgação/Botafogo e foto de arquivo do Flamengo), imagens ilustrativas, créditos nas matérias.\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos; clipes ilustrativos de banco.\n\n#mercadodabola #botafogo #flamengo #shorts",
+  "descricao": "Giro do mercado da bola (01/01/2027): o Botafogo anunciou oficialmente o atacante Túlio Eduardo, ex-Chapecoense, com contrato até dezembro de 2030; o Cruzeiro oficializou a saída do lateral Matías Viña, que volta ao Flamengo (segundo Lance e Gazeta Esportiva); e o Botafogo está de olho no meia Crystopher, destaque do CRB, ainda sem proposta oficial (segundo Lance e TNH1).\n\nQuem rende mais em 2027: Túlio Eduardo ou Viña? Comenta o nome 👇\n\nFontes: Lance!, Super Rádio Tupi, Gazeta Esportiva e TNH1 (24 a 30/12/2026).\nFotos: Lance! e Super Rádio Tupi (Divulgação/Botafogo), Diário de Pernambuco e Super Rádio Tupi (foto de arquivo do Flamengo), imagens ilustrativas, créditos nas matérias.\nRoteiro e narração com apoio de IA; gráficos gerados por código; escudos para fins informativos; clipes ilustrativos de banco.\n\n#mercadodabola #botafogo #flamengo #shorts",
   "tags": ["mercado da bola", "túlio eduardo botafogo", "matías viña", "crystopher", "resenha fc"],
   "comentario": "Quem rende mais em 2027: Túlio Eduardo ou Viña? Comenta o nome 👇"
  },
