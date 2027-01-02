@@ -7,7 +7,7 @@
 const RR=/*RR*/[0.0, 5.0, 10.0, 15.0, 20.0]/*FIM*/;
 const VZ=/*VZ*/[[0.25, 4.8], [5.25, 9.8], [10.25, 14.8], [15.25, 19.8]]/*FIMVZ*/;
 const IMP=/*IMP*/[]/*FIMIMP*/;
-const VIDSEG=[0,4];
+const VIDSEG=[0,3,4];
 const FOTOS=[];
 const TRANS=["corte", "corte", "corte", "corte"];
 window.PUNCH=false;
@@ -19,8 +19,8 @@ function c0(t,l,u){if(!temVideo()){fundo(t,'rgba(47,107,255,.3)');}veuLeve();bug
   escudo('pal',W/2-280,860,170,p(u,.3,.45));escudo('sao',W/2,860,170,p(u,.38,.53));escudo('juv',W/2+280,860,170,p(u,.46,.61));}
 function c1(t,l,u){planos(u,[[0,uu=>fotoInteira('vg1',uu,{z0:1,z1:1.06})],[.36,uu=>fotoInteira('vg2',uu,{z0:1,z1:1.08})],[.68,uu=>fotoInteira('vg3',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('VEIGA ESTÁ DE VOLTA',370,p(u,0,.12),K.am,100);transferencia('ame','pal','Raphael Veiga',760,p(u,.08,.5),t,'DE VOLTA');}
 function c2(t,l,u){planos(u,[[0,uu=>fotoInteira('ad1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('ad2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('SÃO PAULO DESISTE',370,p(u,0,.12),K.am,100);transferencia('vas','sao','Adson',760,p(u,.08,.5),t,'CANCELADO');}
-function c3(t,l,u){planos(u,[[0,uu=>fotoInteira('js1',uu,{z0:1,z1:1.06})],[.5,uu=>fotoInteira('js2',uu,{z0:1.02,z1:1.1})]]);veuLeve();bugTV(BUG);manchete('JÚNIOR SANTOS NA MIRA',370,p(u,0,.12),K.am,96);transferencia('cam','juv','Júnior Santos',760,p(u,.08,.5),t,'ENCAMINHA');}
+function c3(t,l,u){if(!temVideo()){fundo(t,'rgba(47,107,255,.3)');}veuLeve();bugTV(BUG);manchete('JÚNIOR SANTOS NA MIRA',370,p(u,0,.12),K.am,96);transferencia('cam','juv','Júnior Santos',760,p(u,.08,.5),t,'ENCAMINHA');}
 const CENAS=[c0,c1,c2,c3];
 cenaCTA=function(t,l,u){if(!temVideo()){fundo(t,'rgba(255,65,51,.3)');}escudo('pal',W/2,1010,190,p(u,0,.12));fechoLeve(t,u,'VEIGA TITULAR?');rodape();};
-iniciarPecas(["vg1","vg2","vg3","ad1","ad2","js1","js2","pal","sao","vas","ame","cam","juv"]);
+iniciarPecas(["vg1","vg2","vg3","ad1","ad2","pal","sao","vas","ame","cam","juv"]);
 </script></body></html>
